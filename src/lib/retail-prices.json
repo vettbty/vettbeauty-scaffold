@@ -1722,10 +1722,10 @@
   "via": "browser-read"
  },
  "biore-uv-aqua-rich-watery-essence--spf50--pa-----": {
-  "price": 19.99,
-  "at": "Ulta",
-  "checked": "2026-09-27",
-  "url": "https://go.shopmy.us/p-89743379"
+  "price": 13.49,
+  "at": "Stylevana",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127383"
  },
  "biore-uv-aqua-rich-watery-gel--spf50--pa-----": {
   "price": 19.99,
@@ -4108,11 +4108,9 @@
  },
  "dyson-airwrap-co-anda2x-multi-styler-and-dryer-straight-wavy": {
   "price": 749,
-  "currency": "USD",
   "at": "Sephora",
-  "checked": "2026-10-10",
-  "url": "https://www.dyson.com/hair-care/hair-stylers/airwrap-co-anda2x",
-  "via": "sephora-api"
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127290"
  },
  "dyson-airwrap-i-d--multistyler-and-dryer": {
   "price": 649,
@@ -5344,16 +5342,16 @@
   "via": "browser"
  },
  "healing-bird-hyaluron-milk-hair-mist": {
-  "price": 19,
-  "at": "Ulta",
-  "checked": "2026-09-30",
-  "url": "https://go.shopmy.us/p-90524802"
+  "price": 29.5,
+  "at": "Holiholic",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122128129"
  },
  "healing-bird-revive-no-wash-treatment-damage-repair": {
-  "price": 27,
-  "at": "Ulta",
-  "checked": "2026-10-01",
-  "url": "https://go.shopmy.us/p-90768658"
+  "price": 29.95,
+  "at": "Holiholic",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122128119"
  },
  "heart-percent-dote-on-mood-all-cover-lip-base": {
   "price": 12.74,
@@ -6364,16 +6362,16 @@
   "url": "https://go.shopmy.us/p-93193073"
  },
  "jungsaemmool-essential-mool-micro-fitting-mist": {
-  "price": 35,
-  "at": "Ulta",
-  "checked": "2026-09-01",
-  "url": "https://go.shopmy.us/p-83355907"
+  "price": 24.5,
+  "at": "YesStyle",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122128152"
  },
  "jungsaemmool-essential-skin-nuder-cushion--spf50--pa----": {
   "price": 32,
-  "at": "Ulta",
-  "checked": "2026-09-01",
-  "url": "https://go.shopmy.us/p-83149624"
+  "at": "Sephora",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127150"
  },
  "jungsaemmool-lip-pression-metal-serum-gloss--12-colors-": {
   "price": 23.4,
@@ -6568,10 +6566,10 @@
   "via": "browser-read"
  },
  "kiko-milano-3d-hydra-lipgloss": {
-  "price": 15,
-  "at": "Ulta",
-  "checked": "2026-09-21",
-  "url": "https://go.shopmy.us/p-88309201"
+  "price": 14,
+  "at": "Kiko Milano",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127981"
  },
  "kilian-angels--share-eau-de-parfum": {
   "price": 285,
@@ -7301,12 +7299,10 @@
   "via": "browser"
  },
  "lumify-redness-relief-eye-drops": {
-  "price": 18.99,
-  "currency": "USD",
-  "at": "Amazon",
-  "checked": "2026-10-10",
-  "url": "https://www.amazon.com/dp/B07BVYZL88?ref=clp_hp_h_pc&th=1&tag=vettbeauty-20",
-  "via": "browser-read"
+  "price": 29.99,
+  "at": "Ulta",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127308"
  },
  "lummir-light-on-eyes-shadow-palette": {
   "price": 44.89,
@@ -7539,12 +7535,10 @@
   "url": "https://go.shopmy.us/p-93180486"
  },
  "makeprem-pdrn-pore-clay-cleansing-milk": {
-  "price": 24,
-  "currency": "USD",
-  "at": "Ulta",
-  "checked": "2026-10-10",
-  "url": "https://go.shopmy.us/p-92037620",
-  "via": "json-ld"
+  "price": 28,
+  "at": "StyleKorean",
+  "checked": "2026-12-19",
+  "url": "https://www.stylekorean.com/product/pdrn-pore-clay-cleansing-milk-200ml/1770779738"
  },
  "makeprem-safe-me--relief-moisture-cleansing-milk": {
   "price": 21.6,
@@ -7702,16 +7696,16 @@
   "url": "https://go.shopmy.us/p-83354242"
  },
  "manyo-pure---deep-cleansing-foam": {
-  "price": 18,
-  "at": "Ulta",
-  "checked": "2026-09-27",
-  "url": "https://go.shopmy.us/p-89744820"
+  "price": 13.99,
+  "at": "Target",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127025"
  },
  "manyo-pure-cleansing-water-sensitive": {
   "price": 19,
-  "at": "Ulta",
-  "checked": "2026-09-27",
-  "url": "https://go.shopmy.us/p-89744798"
+  "at": "Sephora",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127039"
  },
  "manyo-pure-soybean-cleansing-milk-6-76-fl--oz--200ml-": {
   "price": 21,
@@ -7787,10 +7781,10 @@
   "url": "https://go.shopmy.us/p-88308526"
  },
  "maybelline-super-stay-peel-off-lip-liner": {
-  "price": 12.99,
-  "at": "marie-claire-beauty-awards-2026 (publication data-url, fetched 200)",
-  "checked": "2026-10-11",
-  "url": "https://www.ulta.com/p/super-stay-peel-off-lip-liner-pimprod2060373?sku=2662342"
+  "price": 9.99,
+  "at": "Target",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127276"
  },
  "meaningful-beauty-youth-activating-eye-serum": {
   "price": 60,
@@ -8564,12 +8558,10 @@
   "via": "browser-read"
  },
  "nexxus-air-shape-workable-hold-texture-spray": {
-  "price": 15.97,
-  "currency": "USD",
-  "at": "Amazon",
-  "checked": "2026-10-10",
-  "url": "https://www.amazon.com/dp/B0FWMJL473?tag=vettbeauty-20",
-  "via": "browser-read"
+  "price": 15.99,
+  "at": "Target",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127069"
  },
  "nioxin-age-defense-shampoo": {
   "price": 47,
@@ -9163,10 +9155,10 @@
   "via": "browser"
  },
  "oral-b-io-series-9-ultimate-clean-electric-toothbrush": {
-  "price": 329.99,
-  "at": "Ulta",
-  "checked": "2026-09-25",
-  "url": "https://go.shopmy.us/p-89321518"
+  "price": 214.99,
+  "at": "Target",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127246"
  },
  "oribe-gold-lust-repair---restore-shampoo---conditioner": {
   "price": 53,
@@ -10732,10 +10724,10 @@
   "oy": "https://us.oliveyoung.com/products/UA77119710"
  },
  "skin1004-madagascar-centella-quick-calming-pad": {
-  "price": 25,
-  "at": "Ulta",
-  "checked": "2026-09-01",
-  "url": "https://go.shopmy.us/p-83357701"
+  "price": 19,
+  "at": "iHerb",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127226"
  },
  "skinceuticals-c-e-ferulic": {
   "price": 182,
@@ -11208,9 +11200,9 @@
  },
  "t3-aire-360-ceramic-air-styler-blowout-kit": {
   "price": 349.99,
-  "at": "elle-intl+hbuk-hair-2026 brand-site (shopify suggest)",
-  "checked": "2026-10-01",
-  "url": "https://t3micro.com/products/aire360-dual-voltage"
+  "at": "Bluemercury",
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127302"
  },
  "tab-led-scalp-therapy-headband": {
   "price": 90.3,
@@ -12455,12 +12447,10 @@
   "url": "https://wavytalk.com/products/jet-brush-dual-voltage-hot-air-brush"
  },
  "well-people-expressionist-curling-mascara": {
-  "price": 21,
-  "currency": "USD",
+  "price": 20,
   "at": "Target",
-  "checked": "2026-10-10",
-  "url": "https://www.target.com/p/well-people-expressionist-curling-mascara-black-0-26oz/-/A-1003743771",
-  "via": "browser-read"
+  "checked": "2026-12-19",
+  "url": "https://go.shopmy.us/p-122127355"
  },
  "wella-professionals-ultimate-color-intense-miracle-leave-in-hair-mask": {
   "price": 25,
