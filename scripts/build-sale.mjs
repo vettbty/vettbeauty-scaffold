@@ -1,4 +1,4 @@
-// Joins the price-watch feed (deals-src.json, copied from the main repo) with
+// Joins the price-watch feed (deals-src.json, written by check-prices.mjs) with
 // the site catalogue so sale cards get slugs, cutout images and award badges.
 //
 // The join also carries the fields the sale page filters on — category,
@@ -14,6 +14,9 @@ const products = JSON.parse(fs.readFileSync('./src/lib/products.json', 'utf-8'))
 const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’]/g, '')
   .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const bySig = new Map(products.map(p => [norm(p.brand + ' ' + p.name), p]));
+// check-prices.mjs keys deals by slug; older feeds carried a Supabase id, so
+// the brand + name join stays as the fallback.
+const bySlug = new Map(products.map(p => [p.slug, p]));
 
 // The price checker writes retailer names in whatever case the scraper saw
 // ("ulta" and "Ulta" both occur), which splits one retailer into two buckets
@@ -35,7 +38,7 @@ const buyUrl = (u) => {
 
 const unmatched = [];
 const items = deals.items.map(d => {
-  const p = bySig.get(norm(d.brand + ' ' + d.product));
+  const p = bySlug.get(d.productId) ?? bySig.get(norm(d.brand + ' ' + d.product));
   if (!p) unmatched.push(`${d.brand} ${d.product}`);
   return {
     brand: d.brand, product: d.product, retailer: retailerName(d.retailer),
