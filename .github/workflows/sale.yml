@@ -11,6 +11,8 @@ on:
   schedule:
     - cron: "0 11 * * *" # 6 AM Eastern (7 AM in summer)
   workflow_dispatch: {}
+  push: # TEMPORARY: test run on the PR branch, removed before merge
+    branches: [claude/project-thread-j37osh]
 
 permissions:
   contents: write
@@ -24,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      TARGET: main
+      TARGET: ${{ github.event_name == 'push' && github.ref_name || 'main' }}
     steps:
       - uses: actions/checkout@v4
         with:
