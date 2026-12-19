@@ -38099,7 +38099,7 @@
     "price": null,
     "image": "/cutouts/freshian-egg-like-cream-blush.webp",
     "topAward": "Glowpick Awards (2025)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Makeup",
     "subcategory": "",
     "year": 2026,
@@ -38109,7 +38109,8 @@
     "buyLink": "https://go.shopmy.us/p-93194857",
     "awardsWon": [
       "Glowpick Awards (2025)",
-      "Glowpick Awards (2026)"
+      "Glowpick Awards (2026)",
+      "Olive Young Awards (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/500/500adee0-8c40-11ef-b4dd-51a039999bf2.jpeg",
     "imageCutout": true
@@ -40232,7 +40233,7 @@
     "price": null,
     "image": "/cutouts/numbuzin-no-3-tingle-pore-softening-sheet-mask.webp",
     "topAward": "Glowpick Awards (2025)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Skincare",
     "subcategory": "",
     "year": 2026,
@@ -40242,7 +40243,8 @@
     "buyLink": "https://go.shopmy.us/p-83358199",
     "awardsWon": [
       "Glowpick Awards (2025)",
-      "Glowpick Awards (2026)"
+      "Glowpick Awards (2026)",
+      "Olive Young Awards (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/59c/59cba320-29a0-11f1-be8c-e5fa1a81caf0.jpeg",
     "imageCutout": true
@@ -43537,7 +43539,7 @@
     "price": null,
     "image": "/cutouts/re-brush-concentrated-mouthwash.webp",
     "topAward": "Glowpick Awards (2025)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Wellness",
     "subcategory": "",
     "year": 2026,
@@ -43546,7 +43548,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-93195286",
     "awardsWon": [
-      "Glowpick Awards (2025)"
+      "Glowpick Awards (2025)",
+      "Olive Young Awards (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/364/364b7770-2bf6-11f0-a718-6dd23d049732.jpeg",
     "imageCutout": true
@@ -46644,7 +46647,7 @@
     "price": null,
     "image": "/cutouts/rael-regular-organic-cotton-cover-pads-with-wings.webp",
     "topAward": "Glowpick Awards (2025)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Wellness",
     "subcategory": "",
     "year": 2026,
@@ -46653,7 +46656,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-89608032",
     "awardsWon": [
-      "Glowpick Awards (2025)"
+      "Glowpick Awards (2025)",
+      "Olive Young Awards (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/4ab/4aba33d0-bad6-11f0-9ed7-f369621c68b5.jpeg",
     "imageCutout": true
@@ -53207,7 +53211,7 @@
     "price": null,
     "image": "/cutouts/lily-eve-growturn-exosome-brush-ampoule.webp",
     "topAward": "Glowpick Awards (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Hair",
     "subcategory": "",
     "year": 2026,
@@ -53216,7 +53220,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-95390257",
     "awardsWon": [
-      "Glowpick Awards (2026)"
+      "Glowpick Awards (2026)",
+      "Olive Young Awards (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/f11/f11ade40-e511-11f0-aaf7-6941a4e61366.jpeg",
     "imageCutout": true
@@ -83370,5 +83375,365 @@
     ],
     "imageOriginal": "https://cdn.sanity.io/images/0vv8moc6/newbeauty/a50730ed08776ff52f80c7a0d2aa721416ccd3af-952x1100.jpg?w=900&fit=max&auto=format",
     "imageCutout": true
+  },
+  {
+    "id": "prod-3735",
+    "slug": "rejuran-pore-tightening-toner-pad",
+    "brand": "Rejuran",
+    "name": "Pore Tightening Toner Pad",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8800051001764/thumbnail/c708062e-2b32-4e37-9813-3eb49d570361.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Skincare",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA86586522",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3736",
+    "slug": "narka-core-rebuild-hair-mascara",
+    "brand": "narka",
+    "name": "Core Rebuild Hair Mascara",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/GA251134984/thumbnail/08b9bbd8-01f8-4a03-a827-c260bf881346.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Hair",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA81711402",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3737",
+    "slug": "numbuzin-no-5--glutathione-vitamin-concentrated-serum",
+    "brand": "numbuzin",
+    "name": "No.5+ Glutathione Vitamin Concentrated Serum",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809652581774/thumbnail/f3e2f8eb-2b27-4a5e-b0ff-3f875e8393c5.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Skincare",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA24650998",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3738",
+    "slug": "nutseline-aroma-nut-slimfit-body-guasha-serum",
+    "brand": "nutseline",
+    "name": "Aroma Nut Slimfit Body Guasha Serum",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809290730237/thumbnail/ae8e05bc-f628-41c1-a851-2ae71d241298.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Body",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA40084237",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3739",
+    "slug": "dr-forhair-folligen-thickening-shampoo",
+    "brand": "Dr.FORHAIR",
+    "name": "Folligen Thickening Shampoo",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809669507163/thumbnail/1150c1b2-10e8-477c-b182-51e6e106192e.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Hair",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA73403998",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3740",
+    "slug": "the-tool-lab-all-day-aqua-duo",
+    "brand": "THE TOOL LAB",
+    "name": "All Day Aqua Duo",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809485356099/thumbnail/c0c11fad-5b12-4118-9686-348e6a75d630.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Tools & Devices",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA60997622",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3741",
+    "slug": "melamate-melatonin-gummy",
+    "brand": "MelaMate",
+    "name": "Melatonin Gummy",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8801392186349/thumbnail/76a87fbf-f1c9-4710-9b24-a7d64128544f.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Wellness",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA96107842",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3742",
+    "slug": "beyond-classic-hand-cream",
+    "brand": "BEYOND",
+    "name": "Classic Hand Cream",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8801051404524/thumbnail/4d231678-cbe6-475a-9cfc-1ad9994215fc.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Body",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA60922328",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3743",
+    "slug": "celimax-the-vita-a-retinal-shot-tightening-booster",
+    "brand": "celimax",
+    "name": "The Vita-A Retinal Shot Tightening Booster",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809700320812/thumbnail/7eef52a5-7950-4bff-b715-b8ac9353a02f.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Skincare",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA98410192",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3744",
+    "slug": "iope-expert-retinol-rx-1--super-bounce-serum",
+    "brand": "IOPE",
+    "name": "Expert Retinol RX 1% Super Bounce Serum",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/temp-aa33610b-f51b-4662-b708-71e42552ac2c/thumbnail/de610e55-689d-4710-9ad8-45a79a428e38.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Skincare",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA34210924",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3745",
+    "slug": "ownist-triple-collagen-orange",
+    "brand": "OWNIST",
+    "name": "Triple Collagen Orange",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809990416004/thumbnail/045032f2-3aba-4bef-ba27-f4baa10f1616.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Wellness",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA63939615",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3746",
+    "slug": "euthymol-regular-toothbrush",
+    "brand": "EUTHYMOL",
+    "name": "Regular Toothbrush",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8801051109986/thumbnail/87256c71-9342-4c59-9620-15cb2e9add82.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Wellness",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA37892190",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3747",
+    "slug": "coringco-toktokhara-no-glue-eyelash",
+    "brand": "CORINGCO",
+    "name": "Toktokhara No Glue Eyelash",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/GA241227536/thumbnail/5cdf1dc3-e47a-42f5-98dc-caf43c1bf054.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Makeup",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA29855490",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3748",
+    "slug": "primera-vitatinol-bouncy-lift-serum",
+    "brand": "primera",
+    "name": "Vitatinol Bouncy Lift Serum",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8800283641974/thumbnail/3871739c-2d03-4272-8c1b-d58faad29f88.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Skincare",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA89024479",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3749",
+    "slug": "fillimilli-heating-eyelash-curler",
+    "brand": "fillimilli",
+    "name": "Heating Eyelash Curler",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809203661764/thumbnail/3d3dcbea-dd56-487b-b089-04d46adf31af.jpg",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Tools & Devices",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA36258453",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3750",
+    "slug": "fillimilli-eye-brush-pro-collection-set",
+    "brand": "fillimilli",
+    "name": "Eye Brush Pro Collection Set",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809865770385/thumbnail/fac5dd2b-7772-4823-bb45-bac1485060e3.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Tools & Devices",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA53308551",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3751",
+    "slug": "hetras-mango-seed-butter-hand-cream",
+    "brand": "hetras",
+    "name": "Mango Seed Butter Hand Cream",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809922133665/thumbnail/e111ec58-37b2-4bb7-aa80-3a6ebc0758a9.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Body",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA12008393",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
+  },
+  {
+    "id": "prod-3752",
+    "slug": "health-helper-maxcut-pro-cr",
+    "brand": "HEALTH HELPER",
+    "name": "MAXCUT PRO Cr",
+    "price": null,
+    "image": "https://use-image.oliveyoung.com/images/prd/8809726681966/thumbnail/db845a9b-617f-4119-9100-6d8aecb399d5.png",
+    "topAward": "Olive Young Awards (2026)",
+    "awardCount": 1,
+    "category": "Wellness",
+    "subcategory": "",
+    "year": 2026,
+    "region": "US",
+    "hasPhoto": true,
+    "linkType": "exact",
+    "buyLink": "https://us.oliveyoung.com/products/UA87713722",
+    "awardsWon": [
+      "Olive Young Awards (2026)"
+    ]
   }
 ]
