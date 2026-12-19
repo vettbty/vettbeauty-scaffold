@@ -1,0 +1,257 @@
+{
+ "_README": "First date each product (by slug) was seen discounted, and the price then. scripts/check-prices.mjs drops rows older than MAX_SALE_DAYS. Do not delete: without it every everyday-low price returns as a new sale.",
+ "seen": {
+  "it-s-a-10-haircare-clear-miracle-leave-in": {
+   "since": "2026-08-24",
+   "price": 11
+  },
+  "aveeno-daily-moisturizing-lotion": {
+   "since": "2026-11-23",
+   "price": 7.79
+  },
+  "l-or-al-paris-elnett-hairspray": {
+   "since": "2026-08-24",
+   "price": 7.99
+  },
+  "infinitipro-by-conair-hair-steamer-styler": {
+   "since": "2026-11-30",
+   "price": 87.49
+  },
+  "voesh-hand-balm": {
+   "since": "2026-10-25",
+   "price": 8.4
+  },
+  "aveeno-skin-relief-healing-ointment": {
+   "since": "2026-11-23",
+   "price": 4.79
+  },
+  "supergoop-play-everyday-sunscreen-stick-spf-50": {
+   "since": "2026-11-30",
+   "price": 17.6
+  },
+  "vichy-dercos-selenium-sulfide-anti-dandruff-shampoo": {
+   "since": "2026-11-23",
+   "price": 13.99
+  },
+  "olehenriksen-sugar-melt-lip-scrub": {
+   "since": "2026-08-24",
+   "price": 15.4
+  },
+  "olive---june-the-gel-mani-system": {
+   "since": "2026-11-23",
+   "price": 44.99
+  },
+  "revlon-one-step-volumizer-hot-air-brush": {
+   "since": "2026-08-24",
+   "price": 49.99
+  },
+  "nassifmd-skin-barrier-protection-cream": {
+   "since": "2026-11-30",
+   "price": 37.5
+  },
+  "differin-adapalene-gel-0-1-": {
+   "since": "2026-11-23",
+   "price": 12.99
+  },
+  "shiseido-ultimune-power-infusing-serum": {
+   "since": "2026-08-28",
+   "price": 80
+  },
+  "eos-super-balm": {
+   "since": "2026-08-28",
+   "price": 4.97
+  },
+  "l-or-al-paris-everpure-iron-sleek-smoothing-shampoo---conditioner": {
+   "since": "2026-08-28",
+   "price": 10.99
+  },
+  "gillette-venus-pubic-hair-and-skin-daily-ingrown-serum": {
+   "since": "2026-08-28",
+   "price": 8.99
+  },
+  "garnier-fructis-curl-knot-melter": {
+   "since": "2026-08-28",
+   "price": 6.97
+  },
+  "dr--scholl-s-dry-cracked-foot-repair-ultra-hydrating-foot-cream": {
+   "since": "2026-08-28",
+   "price": 5.89
+  },
+  "goodal-green-tangerine-niacinamide-10--serum": {
+   "since": "2026-12-19",
+   "price": 16.28
+  },
+  "aprilskin-carrotene-ipmp-clearing-solution": {
+   "since": "2026-12-19",
+   "price": 7.4
+  },
+  "quip-sonic-toothbrush": {
+   "since": "2026-08-29",
+   "price": 27.99
+  },
+  "beautystat-c-lip-serum-spf-30": {
+   "since": "2026-09-14",
+   "price": 3.75
+  },
+  "creme-of-nature-argan-oil-from-morocco-moisture---shine-shampoo": {
+   "since": "2026-09-21",
+   "price": 4.97
+  },
+  "boldify-hairline-powder": {
+   "since": "2026-09-27",
+   "price": 14.99
+  },
+  "tide-free---gentle-liquid-laundry-detergent": {
+   "since": "2026-09-27",
+   "price": 15.35
+  },
+  "no7-hydraluminous--day-gel": {
+   "since": "2026-09-27",
+   "price": 14.98
+  },
+  "e-l-f--skin-bronzing-drops-2": {
+   "since": "2026-09-28",
+   "price": 11
+  },
+  "odele-air-dry-styler": {
+   "since": "2026-09-30",
+   "price": 4.99
+  },
+  "hot-tools-pro-artist-digital-curling-iron": {
+   "since": "2026-09-30",
+   "price": 63.27
+  },
+  "pantene-miracle-rescue-regenerative-hair-oil": {
+   "since": "2026-09-30",
+   "price": 12.97
+  },
+  "olay-super-cream-with-broad-spectrum-spf-30": {
+   "since": "2026-09-30",
+   "price": 34.94
+  },
+  "gold-bond-healing-sensitive-daily-body---face-lotion": {
+   "since": "2026-10-07",
+   "price": 8.02
+  },
+  "billie-revive-body-wash": {
+   "since": "2026-10-11",
+   "price": 4.79
+  },
+  "secret-whole-body-dry-feel-deodorant": {
+   "since": "2026-10-11",
+   "price": 11.06
+  },
+  "st--tropez-self-tan-express-bronzing-mousse": {
+   "since": "2026-10-12",
+   "price": 36
+  },
+  "glasshouse-fragrances-body-bar": {
+   "since": "2026-10-13",
+   "price": 15
+  },
+  "cerave-intensive-moisturizing-cream": {
+   "since": "2026-11-23",
+   "price": 13.49
+  },
+  "dphue-acv-wonderworks-leave-in-conditioner": {
+   "since": "2026-10-15",
+   "price": 14
+  },
+  "dove-aluminum-free-deodorant-spray": {
+   "since": "2026-10-15",
+   "price": 16.19
+  },
+  "proactiv-acne-clearing-body-spray": {
+   "since": "2026-10-22",
+   "price": 20.25
+  },
+  "kristin-ess-peptide-restore-overnight-bond-revitalizing-dry-mask": {
+   "since": "2026-10-31",
+   "price": 14.11
+  },
+  "revair-micro-edge-styler": {
+   "since": "2026-10-25",
+   "price": 69
+  },
+  "essence-makeup-the-slim-stick": {
+   "since": "2026-11-02",
+   "price": 2.49
+  },
+  "cosrx-the-ceramide-skin-barrier-moisturizer": {
+   "since": "2026-11-23",
+   "price": 13.8
+  },
+  "ulike-air-10": {
+   "since": "2026-11-23",
+   "price": 244.3
+  },
+  "panasonic-portable-cordless-water-flosser": {
+   "since": "2026-11-23",
+   "price": 39.99
+  },
+  "onekind-dream-cream-nighttime-moisturizer": {
+   "since": "2026-11-23",
+   "price": 26
+  },
+  "lolavie-restorative-conditioner": {
+   "since": "2026-11-23",
+   "price": 22.4
+  },
+  "cosrx-pdrn-exosome-skinplaning-glaze-mask": {
+   "since": "2026-11-23",
+   "price": 12.75
+  },
+  "kiss-falscara-studio-lash-extension-kit": {
+   "since": "2026-12-19",
+   "price": 15.49
+  },
+  "kiss-looks-so-natural-lashes": {
+   "since": "2026-12-19",
+   "price": 6.49
+  },
+  "morphe-signature-lip-pencil": {
+   "since": "2026-11-30",
+   "price": 4.9
+  },
+  "dphue-gloss-": {
+   "since": "2026-12-19",
+   "price": 27.3
+  },
+  "crest-3d-whitestrips-professional-effects": {
+   "since": "2026-12-19",
+   "price": 32.99
+  },
+  "clio-cosmetics-kill-cover-mesh-glow-essential-cushion": {
+   "since": "2026-12-19",
+   "price": 18.38
+  },
+  "flamingo-tweezers": {
+   "since": "2026-12-19",
+   "price": 11.72
+  },
+  "elasten-elasten": {
+   "since": "2026-12-19",
+   "price": 79.99
+  },
+  "baby-tress-edge-styler": {
+   "since": "2026-12-19",
+   "price": 6.61
+  },
+  "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub": {
+   "since": "2026-12-19",
+   "price": 25.6
+  },
+  "silver-mirror-signature-facial-mask": {
+   "since": "2026-12-19",
+   "price": 27.6
+  },
+  "revitalash-advanced-eyelash-conditioner": {
+   "since": "2026-12-19",
+   "price": 100
+  },
+  "lolavie-exfoliate---detox-scalp-shampoo": {
+   "since": "2026-12-19",
+   "price": 27.3
+  }
+ }
+}

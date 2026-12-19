@@ -1,4 +1,5 @@
 import productsJson from './products.json';
+import { supabaseFetch } from './supabase-fetch';
 import { subcategoryFor } from './taxonomy';
 import { consensusCount } from './consensus';
 import retailPricesJson from './retail-prices.json';
@@ -123,7 +124,7 @@ async function readCatalogue(): Promise<Product[]> {
     const PAGE = 1000;
     const rows: Product[] = [];
     for (let offset = 0; ; offset += PAGE) {
-      const res = await fetch(
+      const res = await supabaseFetch(
         `${url}/rest/v1/site_products?select=${SITE_COLUMNS.map(([col]) => col).join(',')},data&order=slug&limit=${PAGE}&offset=${offset}`,
         // No revalidate of its own: a fetch's revalidate overrides the page's when
         // it is shorter, so a 300 here made every page refresh every 5 minutes.
