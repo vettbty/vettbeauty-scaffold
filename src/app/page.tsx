@@ -7,6 +7,14 @@ import { getFeatureWindow, dayNumber } from "@/lib/featured";
 import FeatureRow from "@/components/FeatureRow";
 import { getProgrammes, getPublications, getKoreanRankings, getCategories } from '@/lib/record';
 import AffiliateNote from '@/components/AffiliateNote';
+import LatestWinners, { type WinnerList } from '@/components/LatestWinners';
+import { editionOf, editionSlug } from '@/lib/record';
+import { CONSUMER_PLATFORMS } from '@/lib/consensus';
+import { priceLabel } from '@/lib/format';
+
+// How many of the newest editorial lists get a tab, and cards per tab.
+const LATEST_LISTS = 3;
+const CARDS_PER_LIST = 8;
 
 /* The front page is an index into the record, not a catalogue: one row of the
    most widely recognised winners, then every way in — by publication, by
@@ -23,11 +31,38 @@ export default async function Home() {
   // Every editorial winner in turn, eight a day (src/lib/featured.ts).
   const { items: featured, total: featuredTotal } = await getFeatureWindow(dayNumber());
 
-  // The newest programme by announcement date; the first entry if none is dated.
-  const dated = programmes.filter(p => p.announcedDate && !Number.isNaN(Date.parse(p.announcedDate)));
-  const newest = dated.length
-    ? dated.reduce((a, b) => (Date.parse(b.announcedDate!) > Date.parse(a.announcedDate!) ? b : a))
-    : programmes[0];
+  // The newest editorial lists by announcement date (Korean consumer rankings
+  // are never featured as winners), each with its best-recognised buyable
+  // winners: most publications first, photos only.
+  const dated = programmes
+    .filter(p => p.announcedDate && !Number.isNaN(Date.parse(p.announcedDate)))
+    .filter(p => !(p.publication && (CONSUMER_PLATFORMS as readonly string[]).includes(p.publication)))
+    .sort((a, b) => Date.parse(b.announcedDate!) - Date.parse(a.announcedDate!));
+  const latest: WinnerList[] = dated
+    .map(prog => {
+      const awardIn = (p: typeof shoppable[number]) => p.awardsWon.find(a => editionSlug(editionOf(a)) === prog.slug);
+      const items = shoppable
+        .filter(p => p.image && p.hasPhoto && awardIn(p))
+        .sort((a, b) => b.consensusCount - a.consensusCount || a.slug.localeCompare(b.slug))
+        .slice(0, CARDS_PER_LIST)
+        .map(p => ({
+          slug: p.slug,
+          brand: p.brand,
+          name: p.name,
+          image: p.image,
+          cutout: !!p.imageCutout,
+          award: (awardIn(p) ?? '').split(' — ').slice(1).join(' — ').replace(/\s*\(\d{4}\)\s*$/, ''),
+          price: priceLabel(p),
+          buyLink: p.buyLink,
+        }));
+      const d = new Date(Date.parse(prog.announcedDate!));
+      const date = /^\d/.test(prog.announcedDate!)
+        ? d.toLocaleDateString('en-US', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+        : d.toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' });
+      return { slug: prog.slug, title: prog.name, short: prog.name.replace(/\s+Awards$/, ''), date, winnerCount: prog.winnerCount, items };
+    })
+    .filter(l => l.items.length >= 4)
+    .slice(0, LATEST_LISTS);
 
   const pubHref = (slugs: string[]) => `/browse?pub=${slugs.join(',')}`;
 
@@ -49,31 +84,17 @@ export default async function Home() {
       </header>
 
       <main className="max-w-6xl mx-auto px-4">
-        {/* 1. Hero */}
-        <section className="text-center pt-[48px] max-w-3xl mx-auto">
-          <p className="eyebrow text-xs text-gold mb-4">The verified record of beauty</p>
-          <h1 className="font-serif text-4xl sm:text-6xl font-bold text-charcoal mb-4 leading-tight">Only the Vetted</h1>
-          <p className="text-[15px] leading-[1.55] text-charcoal-light mb-7">
-            Every product here won a named award from a major beauty publication.
+        {/* 1. Newest award winners, shoppable (layout A, 2026-12-19) */}
+        <section className="pt-5 sm:pt-12">
+                    <h1 className="font-serif text-[28px] sm:text-5xl font-bold text-charcoal leading-tight">This season&rsquo;s award winners</h1>
+          <p className="text-sm sm:text-[15px] leading-[1.5] text-charcoal-light mt-1.5 mb-4">
+            Every product won a named award from a major beauty publication.
           </p>
-          <Link
-            href="/browse"
-            className="inline-flex items-center gap-2 bg-charcoal text-white px-7 py-3 rounded-md font-semibold text-sm hover:bg-charcoal-light transition-colors"
-          >
-            Browse {shoppable.length.toLocaleString()} winners →
-          </Link>
+          <LatestWinners lists={latest} />
+          <p className="text-xs text-charcoal-light mt-4">
+            Or <Link href="/browse" className="text-gold hover:text-gold-dark font-medium">browse all {shoppable.length.toLocaleString()} winners →</Link>
+          </p>
         </section>
-
-        {/* 2. Newest programme */}
-        {newest && (
-          <p className="mt-[48px] text-center text-[15px] leading-[1.55]">
-            <Link href={pubHref([newest.slug])} className="text-charcoal hover:text-gold transition-colors">
-              Just announced: <span className="font-semibold">{newest.name} {newest.edition}</span>
-              {' · '}{newest.winnerCount.toLocaleString()} winners
-              {newest.announcedDate && <>{' · '}{newest.announcedDate}</>} →
-            </Link>
-          </p>
-        )}
 
         {/* 3. From the Record — the only imagery on the page */}
         <section className="mt-[48px]">

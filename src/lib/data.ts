@@ -197,6 +197,12 @@ const awardProgramsRaw: AwardProgram[] = [
   // programmes were live on product pages but invisible here. Counts below are
   // the award rows actually in the database, not a publication's headline claim
   // — see the Allure 319-vs-307 and Cosmo 151-vs-134 notes in data/awards.
+  // Olive Young Awards 2026: announced 29 Nov 2026 (corp.oliveyoung.com
+  // press 388), 158 products / 38 categories from Olive Young purchase data
+  // (1 Jul 2025 - 30 Jun 2026). A Korean platform ranking: shown, never scored.
+  // 107 held (2026-12-19): those with a US seller; food, home goods and
+  // Korean pharmacy creams are left out. The count shown is computed.
+  { id: '20', name: 'Olive Young Awards', edition: '2026', winnerCount: 158, announcedDate: '29 Nov 2026', region: 'Korea', recordName: 'Olive Young Awards', justAdded: true },
   // ELLE (US) Future of Beauty Awards: 83 winners, published 9 Nov 2026, all 83
   // held in the database. 82 show here: "Kiss Press-On Nails" names no single
   // Kiss product and its slug is already dropped by the 2026-09-26 ruling in
