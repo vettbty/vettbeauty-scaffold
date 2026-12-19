@@ -122,6 +122,47 @@
    ]
   },
   {
+   "brand": "RevitaLash",
+   "product": "Advanced Eyelash Conditioner",
+   "retailer": "Dermstore",
+   "was": 152,
+   "now": 100,
+   "percentOff": 34,
+   "url": "https://go.shopmy.us/p-88345776",
+   "size": "2ml",
+   "slug": "revitalash-advanced-eyelash-conditioner",
+   "image": "/levelled/revitalash-advanced-eyelash-conditioner.webp",
+   "imageCutout": false,
+   "topAward": "Cosmopolitan Beauty Awards — Best Eyelash Serum (2026)",
+   "category": "Skincare",
+   "subcategory": "Serum",
+   "awardCount": 2,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Eyelash Serum (2026)",
+    "InStyle Best Beauty Buys — Best Lash Serum (2026)"
+   ]
+  },
+  {
+   "brand": "LolaVie",
+   "product": "Exfoliate & Detox Scalp Shampoo",
+   "retailer": "Ulta",
+   "was": 39,
+   "now": 27.3,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-89623094",
+   "size": null,
+   "slug": "lolavie-exfoliate---detox-scalp-shampoo",
+   "image": "/levelled/lolavie-exfoliate---detox-scalp-shampoo.webp",
+   "imageCutout": false,
+   "topAward": "Allure Best of Beauty — Best Clean Hair-Care (2025)",
+   "category": "Skincare",
+   "subcategory": "",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Best Clean Hair-Care (2025)"
+   ]
+  },
+  {
    "brand": "DpHue",
    "product": "Gloss+",
    "retailer": "Ulta",
@@ -142,26 +183,6 @@
    ]
   },
   {
-   "brand": "ELASTEN",
-   "product": "ELASTEN",
-   "retailer": "Amazon",
-   "was": 100,
-   "now": 79.99,
-   "percentOff": 20,
-   "url": "https://www.amazon.com/dp/B00FGIL23K?tag=vettbeauty-20",
-   "size": null,
-   "slug": "elasten-elasten",
-   "image": "/cutouts/elasten-elasten.webp",
-   "imageCutout": true,
-   "topAward": "NewBeauty Annual Awards — Best Collagen Supplement (2026)",
-   "category": "Wellness",
-   "subcategory": "Supplement",
-   "awardCount": 1,
-   "awardsWon": [
-    "NewBeauty Annual Awards — Best Collagen Supplement (2026)"
-   ]
-  },
-  {
    "brand": "Paul Mitchell",
    "product": "Tea Tree Special Detox Foaming Salt Scrub",
    "retailer": "Ulta",
@@ -179,6 +200,26 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Readers Choice — Favorite Scalp Scrub (2025)"
+   ]
+  },
+  {
+   "brand": "ELASTEN",
+   "product": "ELASTEN",
+   "retailer": "Amazon",
+   "was": 100,
+   "now": 79.99,
+   "percentOff": 20,
+   "url": "https://www.amazon.com/dp/B00FGIL23K?tag=vettbeauty-20",
+   "size": null,
+   "slug": "elasten-elasten",
+   "image": "/cutouts/elasten-elasten.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Annual Awards — Best Collagen Supplement (2026)",
+   "category": "Wellness",
+   "subcategory": "Supplement",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Collagen Supplement (2026)"
    ]
   },
   {
