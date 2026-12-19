@@ -1,0 +1,54 @@
+# Re-prices the award winners every morning and publishes the sale page.
+#
+# check-prices.mjs reads Ulta / Amazon / Dermstore pages and writes
+# src/lib/deals-src.json; build-sale.mjs turns that into src/lib/sale.json.
+# If the deals changed, the bot commits to main and Vercel deploys it.
+# Amazon walls GitHub's servers, so Amazon deals are carried over from the
+# last run that could read them and drop off after the 14-day rule.
+name: Update sale page
+
+on:
+  schedule:
+    - cron: "0 11 * * *" # 6 AM Eastern (7 AM in summer)
+  workflow_dispatch: {}
+  push: # TEMPORARY: test run on the PR branch, removed before merge
+    branches: [claude/project-thread-j37osh]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sale
+  cancel-in-progress: false
+
+jobs:
+  sale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TARGET: ${{ github.event_name == 'push' && github.ref_name || 'main' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TARGET }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check prices
+        run: node scripts/check-prices.mjs
+      - name: Build sale.json
+        run: node scripts/build-sale.mjs
+      - name: Commit and publish
+        run: |
+          if git diff --quiet -- src/lib/sale.json; then
+            echo "sale.json unchanged; nothing to publish."
+            exit 0
+          fi
+          before=$(git show HEAD:src/lib/sale.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).items.length))')
+          after=$(node -e 'console.log(require("./src/lib/sale.json").items.length)')
+          git config user.name "vett-sale-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/lib/sale.json src/lib/deals-src.json src/lib/sale-first-seen.json src/lib/shopmy-destinations.json
+          git commit -m "Sale $(date -u +%F): $before -> $after deals (automatic daily check)"
+          git pull --rebase origin "$TARGET"
+          git push origin "HEAD:$TARGET"
