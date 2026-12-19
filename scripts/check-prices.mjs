@@ -85,6 +85,9 @@ const onlyArg = String(arg("--only") || "").toLowerCase();
 const partial = Boolean(limitArg || onlyArg);
 const CHECKABLE = /ulta\.com|amazon\.com|dermstore\.com/i;
 const shopOf = (u) => String(u || "").toLowerCase().match(/ulta|amazon|dermstore/)?.[0] || "other";
+// A ShopMy link not yet resolved is bucketed by the retailer ShopMy names, so an
+// Amazon lock also stops it from following ShopMy links into Amazon.
+const shopKey = (t) => shopOf(t.pageUrl || dest.links[t.buyLink]?.via || "");
 
 const products = JSON.parse(readFileSync("src/lib/products.json", "utf8"));
 const DEST = "src/lib/shopmy-destinations.json";
@@ -265,7 +268,7 @@ function extractSize(title) {
 }
 
 const deals = [];
-const scoped = onlyArg ? targets.filter((t) => shopOf(t.pageUrl || "") === onlyArg) : targets;
+const scoped = onlyArg ? targets.filter((t) => shopKey(t) === onlyArg) : targets;
 const list = limitArg ? scoped.slice(0, limitArg) : scoped;
 let checked = 0, expired = 0;
 
@@ -278,7 +281,7 @@ const sleep = (ms) => new Promise((s) => setTimeout(s, ms));
 
 async function warmAmazon() {
   try {
-    const warm = await fetch("https://www.amazon.com/", { headers: HEADERS, redirect: "follow", signal: AbortSignal.timeout(25000) });
+    const warm = await fetch("https://www.amazon.com/", { headers: HEADERS, redirect: "follow", signal: AbortSignal.timeout(15000) });
     amazonCookies = (warm.headers.getSetCookie?.() ?? []).map((c) => c.split(";")[0]).join("; ");
   } catch { /* keep whatever jar we had */ }
 }
@@ -292,7 +295,7 @@ async function getPage(url) {
     headers.Cookie = amazonCookies;
     headers["Sec-Fetch-Site"] = "same-origin";
   }
-  const r = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(25000) });
+  const r = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(15000) });
   return { r, html: r.ok ? await r.text() : "" };
 }
 
@@ -312,6 +315,9 @@ async function priceOne(t) {
       if (!CHECKABLE.test(landed)) return { status: "elsewhere" };
       t.pageUrl = landed;
     }
+    // 403 / 429 / 503 is a shop refusing us, not a missing page: count it as a
+    // wall so the shop gets locked instead of being asked hundreds more times.
+    if ([403, 429, 503].includes(r.status)) return { status: "blocked" };
     if (!r.ok) return { status: "unreachable" };
     if (isBlocked(html)) return { status: "blocked" };
     const now = extractPrice(html, r.url || t.pageUrl);
@@ -336,6 +342,8 @@ const pause = (shop) => sleep(shop === "amazon" ? 2600 + Math.random() * 2400 : 
  * from 16 blocked to 159. Once a shop is locked its unread deals are carried
  * over from the last run, so there is nothing left to gain by continuing.
  */
+// Timeouts count too: from GitHub/cloud IPs Amazon mostly just hangs (20/20
+// pages timed out from a datacenter on 2026-12-19, 4m38s for 20 pages).
 const WALL_STREAK = 8;
 const streak = {};
 const locked = new Set();
@@ -385,6 +393,14 @@ function record(t, shop, out) {
   s.deals++;
 }
 
+/**
+ * Stop starting new pages after RUN_BUDGET_MS. The first Actions run sat past
+ * 47 minutes; whatever is left is treated as unread, so its deals carry over.
+ */
+const RUN_BUDGET_MS = 30 * 60_000;
+const startedAt = Date.now();
+const outOfTime = () => Date.now() - startedAt > RUN_BUDGET_MS;
+
 await warmAmazon();
 
 // First pass. Anything that did not come back with a price is parked, not
@@ -392,12 +408,12 @@ await warmAmazon();
 // is on sale.
 let queue = [];
 for (const t of list) {
-  const shop = shopOf(t.pageUrl || "");
+  const shop = shopKey(t);
   tally(shop).attempted++;
-  if (locked.has(shop)) { record(t, shop, { status: "blocked" }); continue; }
+  if (locked.has(shop) || outOfTime()) { record(t, shop, { status: "blocked" }); continue; }
   const out = await priceOne(t);
-  const s2 = shopOf(t.pageUrl || "");
-  noteWall(s2, out.status === "blocked");
+  const s2 = shopKey(t);
+  noteWall(s2, out.status === "blocked" || out.status === "unreachable");
   if (out.status === "priced" || out.status === "elsewhere") record(t, s2, out);
   else queue.push({ t, shop: s2 });
   await pause(s2);
@@ -406,17 +422,17 @@ for (const t of list) {
 // Retry passes: on 2026-09-01 a single missed read per page was being
 // published as "this sale ended" for seven live offers.
 for (let round = 1; round <= 2 && queue.length; round++) {
-  const retryable = queue.filter(({ shop }) => !locked.has(shop));
-  for (const { t, shop } of queue) if (locked.has(shop)) record(t, shop, { status: "blocked" });
+  const retryable = outOfTime() ? [] : queue.filter(({ shop }) => !locked.has(shop));
+  for (const { t, shop } of queue) if (locked.has(shop) || outOfTime()) record(t, shop, { status: "blocked" });
   if (!retryable.length) { queue = []; break; }
   console.log(`retry ${round}: ${retryable.length} unread`);
   await sleep(20000);
   await warmAmazon();
   const still = [];
   for (const { t, shop } of retryable) {
-    if (locked.has(shop)) { record(t, shop, { status: "blocked" }); continue; }
+    if (locked.has(shop) || outOfTime()) { record(t, shop, { status: "blocked" }); continue; }
     const out = await priceOne(t);
-    noteWall(shop, out.status === "blocked");
+    noteWall(shop, out.status === "blocked" || out.status === "unreachable");
     if (out.status === "priced" || out.status === "elsewhere" || round === 2) record(t, shop, out);
     else still.push({ t, shop });
     await pause(shop);
