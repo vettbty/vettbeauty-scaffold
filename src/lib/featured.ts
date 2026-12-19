@@ -15,6 +15,7 @@
  * serves the local window, never a broken homepage build.
  */
 import { createHash } from "node:crypto";
+import { supabaseFetch } from "./supabase-fetch";
 import { enrichProducts, getProducts, type Product } from "./data";
 import { CONSUMER_PLATFORMS, publicationOf } from "./consensus";
 
@@ -75,7 +76,7 @@ function supabase() {
 }
 
 async function poolSize(url: string, headers: Record<string, string>) {
-  const res = await fetch(`${url}/rest/v1/site_products?select=slug&${FILTER}${NOT_IN}`, {
+  const res = await supabaseFetch(`${url}/rest/v1/site_products?select=slug&${FILTER}${NOT_IN}`, {
     method: "HEAD",
     headers: { ...headers, Prefer: "count=exact" },
     next: { revalidate: 3600, tags: ["catalogue"] },
@@ -89,7 +90,7 @@ async function slice(
   offset: number,
   limit: number,
 ): Promise<Product[]> {
-  const res = await fetch(
+  const res = await supabaseFetch(
     `${url}/rest/v1/site_products?select=data&${FILTER}${NOT_IN}` +
       `&order=sort_key&limit=${limit}&offset=${offset}`,
     { headers, next: { revalidate: 3600, tags: ["catalogue"] } },

@@ -1,5 +1,6 @@
 // Private. Gated by src/proxy.ts — never rely on obscurity.
 import type { Metadata } from "next";
+import { supabaseFetch } from "@/lib/supabase-fetch";
 
 export const metadata: Metadata = { robots: { index: false, follow: false } };
 export const revalidate = 60;
@@ -21,7 +22,7 @@ const STALE_MS = 3 * 3600_000;
 function svc(path: string, init?: RequestInit) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY!;
-  return fetch(`${url}/rest/v1/${path}`, {
+  return supabaseFetch(`${url}/rest/v1/${path}`, {
     ...init,
     headers: { apikey: key, Authorization: `Bearer ${key}`, ...(init?.headers ?? {}) },
     next: { revalidate: 60 },
