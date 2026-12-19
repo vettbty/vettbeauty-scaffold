@@ -1,0 +1,4 @@
+{
+ "_README": "Products scripts/check-prices.mjs must never list on /sale, keyed by slug -> reason. Not for size differences: a different size of the same product is fine (Sascha, 2026-10-12).",
+ "exclude": {}
+}
