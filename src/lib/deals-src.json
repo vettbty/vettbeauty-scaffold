@@ -1,5 +1,5 @@
 {
- "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that. Review before deploying.",
+ "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
  "generated": "2026-12-19",
  "items": [
   {
@@ -10,7 +10,7 @@
    "was": 69,
    "now": 27.6,
    "percentOff": 60,
-   "url": "https://www.amazon.com/dp/B0DT9Z7CGT",
+   "url": "https://www.amazon.com/dp/B0DT9Z7CGT?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: Silver Mirror Everyday Cream Moisturizer, Cleanser, Serum (Facial Mask) : Beauty & Personal Care"
   },
@@ -22,7 +22,7 @@
    "was": 15,
    "now": 7.4,
    "percentOff": 51,
-   "url": "https://www.amazon.com/dp/B0B565BHXK",
+   "url": "https://www.amazon.com/dp/B0B565BHXK?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: APRILSKIN Carrotene IPMP Clearing Solution | Spot Treatment for Blemishes - BHA, AHA, Niacinamide & Zinc Oxi"
   },
@@ -30,7 +30,7 @@
    "productId": "kiss-falscara-studio-lash-extension-kit",
    "brand": "KISS",
    "product": "Falscara Studio Lash Extension Kit",
-   "retailer": "Ulta",
+   "retailer": "ulta",
    "was": 30.99,
    "now": 15.49,
    "percentOff": 50,
@@ -46,7 +46,7 @@
    "was": 32,
    "now": 16.28,
    "percentOff": 49,
-   "url": "https://www.amazon.com/dp/B0F3CF8FL5",
+   "url": "https://www.amazon.com/dp/B0F3CF8FL5?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: GOODAL Green Tangerine Vita C Niacinamide 10 Toning Ampoule - Facial Serum for Natural Glow, Daily Use, Pore"
   },
@@ -54,7 +54,7 @@
    "productId": "kiss-looks-so-natural-lashes",
    "brand": "KISS",
    "product": "Looks So Natural Lashes",
-   "retailer": "Ulta",
+   "retailer": "ulta",
    "was": 12,
    "now": 6.49,
    "percentOff": 46,
@@ -70,9 +70,33 @@
    "was": 29,
    "now": 18.38,
    "percentOff": 37,
-   "url": "https://www.amazon.com/dp/B0FT28XTZ1",
+   "url": "https://www.amazon.com/dp/B0FT28XTZ1?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com : CLIO Kill Cover Mesh Glow Essential Cushion Foundation, Buildable Ultra-Fit Coverage with Glow Finish, Long"
+  },
+  {
+   "productId": "revitalash-advanced-eyelash-conditioner",
+   "brand": "RevitaLash",
+   "product": "Advanced Eyelash Conditioner",
+   "retailer": "dermstore",
+   "was": 152,
+   "now": 100,
+   "percentOff": 34,
+   "url": "https://go.shopmy.us/p-88345776",
+   "size": "2ml",
+   "listing": "RevitaLash Advanced Eyelash Conditioner 2ml (3 Month Supply)"
+  },
+  {
+   "productId": "lolavie-exfoliate---detox-scalp-shampoo",
+   "brand": "LolaVie",
+   "product": "Exfoliate & Detox Scalp Shampoo",
+   "retailer": "ulta",
+   "was": 39,
+   "now": 27.3,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-89623094",
+   "size": null,
+   "listing": "Exfoliate & Detox Scalp Shampoo - LolaVie"
   },
   {
    "productId": "dphue-gloss-",
@@ -87,6 +111,18 @@
    "listing": "Color Boosting Gloss+ Deep Conditioning Treatment - dpHUE"
   },
   {
+   "productId": "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub",
+   "brand": "Paul Mitchell",
+   "product": "Tea Tree Special Detox Foaming Salt Scrub",
+   "retailer": "ulta",
+   "was": 32,
+   "now": 25.6,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-80380881",
+   "size": null,
+   "listing": "Tea Tree Special Detox Foaming Salt Scrub - Paul Mitchell"
+  },
+  {
    "productId": "elasten-elasten",
    "brand": "ELASTEN",
    "product": "ELASTEN",
@@ -94,21 +130,9 @@
    "was": 100,
    "now": 79.99,
    "percentOff": 20,
-   "url": "https://www.amazon.com/dp/B00FGIL23K",
+   "url": "https://www.amazon.com/dp/B00FGIL23K?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: ELASTEN Clinically Tested Collagen Complex for Radiant Skin from Within – Reduces Fine Lines – Supports Heal"
-  },
-  {
-   "productId": "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub",
-   "brand": "Paul Mitchell",
-   "product": "Tea Tree Special Detox Foaming Salt Scrub",
-   "retailer": "Ulta",
-   "was": 32,
-   "now": 25.6,
-   "percentOff": 20,
-   "url": "https://go.shopmy.us/p-80380881",
-   "size": null,
-   "listing": "Tea Tree Special Detox Foaming Salt Scrub - Paul Mitchell"
   },
   {
    "productId": "baby-tress-edge-styler",
@@ -118,7 +142,7 @@
    "was": 8,
    "now": 6.61,
    "percentOff": 17,
-   "url": "https://www.amazon.com/dp/B0BM2LD4WY",
+   "url": "https://www.amazon.com/dp/B0BM2LD4WY?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com : Baby Tress Hair Brush 3-in-1 Edge Styler for Styling and Taming Flyaways and Brows. Ash Grey : Beauty & Per"
   },
@@ -130,7 +154,7 @@
    "was": 14,
    "now": 11.72,
    "percentOff": 16,
-   "url": "https://www.amazon.com/dp/B0BJMTLFLS",
+   "url": "https://www.amazon.com/dp/B0BJMTLFLS?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com : Flamingo Tweezers for Women Facial Hair | Stainless Steel Slanted Tip for Precision Hair Removal - Made in "
   },
@@ -142,7 +166,7 @@
    "was": 39,
    "now": 32.99,
    "percentOff": 15,
-   "url": "https://www.amazon.com/dp/B00AHAWWO0",
+   "url": "https://www.amazon.com/dp/B00AHAWWO0?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: Crest Teeth Whitening Strips, Crest 3D Whitestrips Professional Effects, Enamel Safe Teeth Whitening Kit, 22"
   }
