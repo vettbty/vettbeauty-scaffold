@@ -9,7 +9,6 @@ import { getProgrammes, getPublications, getKoreanRankings, getCategories } from
 import AffiliateNote from '@/components/AffiliateNote';
 import LatestWinners, { type WinnerList } from '@/components/LatestWinners';
 import { editionOf, editionSlug } from '@/lib/record';
-import { CONSUMER_PLATFORMS } from '@/lib/consensus';
 import { priceLabel } from '@/lib/format';
 
 // How many of the newest editorial lists get a tab, and cards per tab.
@@ -31,12 +30,13 @@ export default async function Home() {
   // Every editorial winner in turn, eight a day (src/lib/featured.ts).
   const { items: featured, total: featuredTotal } = await getFeatureWindow(dayNumber());
 
-  // The newest editorial lists by announcement date (Korean consumer rankings
-  // are never featured as winners), each with its best-recognised buyable
-  // winners: most publications first, photos only.
+  // The newest award lists by announcement date, each with its best-recognised
+  // buyable winners: most publications first, photos only. Korean rankings
+  // (Olive Young etc.) take a tab too when they are among the newest drops
+  // (Sascha, 2026-12-19: Olive Young "should be the latest drop headline");
+  // they are still never scored (consensus.ts).
   const dated = programmes
     .filter(p => p.announcedDate && !Number.isNaN(Date.parse(p.announcedDate)))
-    .filter(p => !(p.publication && (CONSUMER_PLATFORMS as readonly string[]).includes(p.publication)))
     .sort((a, b) => Date.parse(b.announcedDate!) - Date.parse(a.announcedDate!));
   const latest: WinnerList[] = dated
     .map(prog => {
