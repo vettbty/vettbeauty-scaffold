@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "items": [
   {
    "brand": "Silver Mirror",
@@ -143,6 +143,26 @@
    ]
   },
   {
+   "brand": "NatureLab. TOKYO",
+   "product": "Kiseki Molecular Repair Mizu Hair Oil",
+   "retailer": "Ulta",
+   "was": 32,
+   "now": 22.4,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-80279334",
+   "size": null,
+   "slug": "naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil",
+   "image": "/cutouts/naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Annual Awards — Best Hair Oil for Damaged Hair (2026)",
+   "category": "Hair",
+   "subcategory": "Hair Oil",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Hair Oil for Damaged Hair (2026)"
+   ]
+  },
+  {
    "brand": "LolaVie",
    "product": "Exfoliate & Detox Scalp Shampoo",
    "retailer": "Ulta",
@@ -220,6 +240,26 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Annual Awards — Best Collagen Supplement (2026)"
+   ]
+  },
+  {
+   "brand": "Juvia’s Place",
+   "product": "I Am Magic Silky Finishing Powder",
+   "retailer": "Ulta",
+   "was": 18,
+   "now": 15,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-78563043",
+   "size": null,
+   "slug": "juvia-s-place-i-am-magic-silky-finishing-powder",
+   "image": "/cutouts/juvia-s-place-i-am-magic-silky-finishing-powder.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Loose Setting Powder (2026)",
+   "category": "Makeup",
+   "subcategory": "Powder",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Loose Setting Powder (2026)"
    ]
   },
   {

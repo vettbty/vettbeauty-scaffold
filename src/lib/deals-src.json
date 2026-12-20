@@ -1,6 +1,6 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "items": [
   {
    "productId": "silver-mirror-signature-facial-mask",
@@ -87,6 +87,18 @@
    "listing": "RevitaLash Advanced Eyelash Conditioner 2ml (3 Month Supply)"
   },
   {
+   "productId": "naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil",
+   "brand": "NatureLab. TOKYO",
+   "product": "Kiseki Molecular Repair Mizu Hair Oil",
+   "retailer": "ulta",
+   "was": 32,
+   "now": 22.4,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-80279334",
+   "size": null,
+   "listing": "Kiseki Molecular Repair Mizu Hair Oil - NatureLab. Tokyo"
+  },
+  {
    "productId": "lolavie-exfoliate---detox-scalp-shampoo",
    "brand": "LolaVie",
    "product": "Exfoliate & Detox Scalp Shampoo",
@@ -133,6 +145,18 @@
    "url": "https://www.amazon.com/dp/B00FGIL23K?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: ELASTEN Clinically Tested Collagen Complex for Radiant Skin from Within – Reduces Fine Lines – Supports Heal"
+  },
+  {
+   "productId": "juvia-s-place-i-am-magic-silky-finishing-powder",
+   "brand": "Juvia’s Place",
+   "product": "I Am Magic Silky Finishing Powder",
+   "retailer": "ulta",
+   "was": 18,
+   "now": 15,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-78563043",
+   "size": null,
+   "listing": "Coconut Flakes I am Magic Silky Finishing Powder (Talc Free) - Juvia&#x27;s Place"
   },
   {
    "productId": "baby-tress-edge-styler",

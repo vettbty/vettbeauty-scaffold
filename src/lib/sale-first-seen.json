@@ -1,10 +1,6 @@
 {
  "_README": "First date each product (by slug) was seen discounted, and the price then. scripts/check-prices.mjs drops rows older than MAX_SALE_DAYS. Do not delete: without it every everyday-low price returns as a new sale.",
  "seen": {
-  "it-s-a-10-haircare-clear-miracle-leave-in": {
-   "since": "2026-08-24",
-   "price": 11
-  },
   "aveeno-daily-moisturizing-lotion": {
    "since": "2026-11-23",
    "price": 7.79
@@ -177,10 +173,6 @@
    "since": "2026-11-02",
    "price": 2.49
   },
-  "cosrx-the-ceramide-skin-barrier-moisturizer": {
-   "since": "2026-11-23",
-   "price": 13.8
-  },
   "ulike-air-10": {
    "since": "2026-11-23",
    "price": 244.3
@@ -197,10 +189,6 @@
    "since": "2026-11-23",
    "price": 22.4
   },
-  "cosrx-pdrn-exosome-skinplaning-glaze-mask": {
-   "since": "2026-11-23",
-   "price": 12.75
-  },
   "kiss-falscara-studio-lash-extension-kit": {
    "since": "2026-12-19",
    "price": 15.49
@@ -208,10 +196,6 @@
   "kiss-looks-so-natural-lashes": {
    "since": "2026-12-19",
    "price": 6.49
-  },
-  "morphe-signature-lip-pencil": {
-   "since": "2026-11-30",
-   "price": 4.9
   },
   "dphue-gloss-": {
    "since": "2026-12-19",
@@ -252,6 +236,14 @@
   "lolavie-exfoliate---detox-scalp-shampoo": {
    "since": "2026-12-19",
    "price": 27.3
+  },
+  "naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil": {
+   "since": "2026-12-20",
+   "price": 22.4
+  },
+  "juvia-s-place-i-am-magic-silky-finishing-powder": {
+   "since": "2026-12-20",
+   "price": 15
   }
  }
 }
