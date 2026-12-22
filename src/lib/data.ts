@@ -276,6 +276,14 @@ export async function getAwardPrograms(): Promise<AwardProgram[]> {
 
 export const pressArticles: PressArticle[] = [
   {
+    id: '7',
+    title: '12 Hours With the Prada Beauty Touch Cream-to-Powder Blush',
+    source: 'Vogue',
+    sourceUrl: 'https://www.vogue.com/article/prada-beauty-touch-blush',
+    productName: 'Prada Touch Blush',
+    productSlug: 'prada-touch-blush',
+  },
+  {
     id: '5',
     title: 'Three Editors Test the Viral Medicube PDRN Serum—and It’s 20% Off for Prime Day',
     source: 'Glamour',
