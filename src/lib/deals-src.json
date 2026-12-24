@@ -1,6 +1,6 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "items": [
   {
    "productId": "silver-mirror-signature-facial-mask",
@@ -121,6 +121,18 @@
    "url": "https://go.shopmy.us/p-89627097",
    "size": null,
    "listing": "Color Boosting Gloss+ Deep Conditioning Treatment - dpHUE"
+  },
+  {
+   "productId": "clinique-high-impact-gel-tech-eyeliner",
+   "brand": "Clinique",
+   "product": "High Impact Gel Tech Eyeliner",
+   "retailer": "ulta",
+   "was": 28,
+   "now": 21.75,
+   "percentOff": 22,
+   "url": "https://go.shopmy.us/p-89622037",
+   "size": null,
+   "listing": "High Impact Gel Tech Eyeliner - Clinique"
   },
   {
    "productId": "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub",

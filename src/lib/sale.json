@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "items": [
   {
    "brand": "Silver Mirror",
@@ -200,6 +200,26 @@
    "awardCount": 1,
    "awardsWon": [
     "InStyle Best Beauty Buys — Best At-Home Gloss (2026)"
+   ]
+  },
+  {
+   "brand": "Clinique",
+   "product": "High Impact Gel Tech Eyeliner",
+   "retailer": "Ulta",
+   "was": 28,
+   "now": 21.75,
+   "percentOff": 22,
+   "url": "https://go.shopmy.us/p-89622037",
+   "size": null,
+   "slug": "clinique-high-impact-gel-tech-eyeliner",
+   "image": "/levelled/clinique-high-impact-gel-tech-eyeliner.webp",
+   "imageCutout": false,
+   "topAward": "Allure Best of Beauty — Best Gel Eyeliner (2025)",
+   "category": "Makeup",
+   "subcategory": "Eyeliner",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Best Gel Eyeliner (2025)"
    ]
   },
   {
