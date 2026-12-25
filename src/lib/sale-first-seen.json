@@ -165,10 +165,6 @@
    "since": "2026-10-31",
    "price": 14.11
   },
-  "revair-micro-edge-styler": {
-   "since": "2026-10-25",
-   "price": 69
-  },
   "essence-makeup-the-slim-stick": {
    "since": "2026-11-02",
    "price": 2.49
@@ -180,14 +176,6 @@
   "panasonic-portable-cordless-water-flosser": {
    "since": "2026-11-23",
    "price": 39.99
-  },
-  "onekind-dream-cream-nighttime-moisturizer": {
-   "since": "2026-11-23",
-   "price": 26
-  },
-  "lolavie-restorative-conditioner": {
-   "since": "2026-11-23",
-   "price": 22.4
   },
   "kiss-falscara-studio-lash-extension-kit": {
    "since": "2026-12-19",
@@ -221,10 +209,6 @@
    "since": "2026-12-19",
    "price": 6.61
   },
-  "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub": {
-   "since": "2026-12-19",
-   "price": 25.6
-  },
   "silver-mirror-signature-facial-mask": {
    "since": "2026-12-19",
    "price": 27.6
@@ -233,21 +217,21 @@
    "since": "2026-12-19",
    "price": 100
   },
-  "lolavie-exfoliate---detox-scalp-shampoo": {
-   "since": "2026-12-19",
-   "price": 27.3
-  },
-  "naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil": {
-   "since": "2026-12-20",
-   "price": 22.4
-  },
-  "juvia-s-place-i-am-magic-silky-finishing-powder": {
-   "since": "2026-12-20",
-   "price": 15
-  },
   "clinique-high-impact-gel-tech-eyeliner": {
    "since": "2026-12-24",
    "price": 21.75
+  },
+  "ulta-beauty-collection-dual-ended-finishing-powder-brush-144": {
+   "since": "2026-12-25",
+   "price": 14
+  },
+  "ulta-beauty-collection-too-cheeky-lip---cheek-color-stick": {
+   "since": "2026-12-25",
+   "price": 9.1
+  },
+  "dyson-supersonic-travel-hair-dryer": {
+   "since": "2026-12-25",
+   "price": 249.99
   }
  }
 }

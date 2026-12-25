@@ -1,6 +1,6 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "items": [
   {
    "productId": "silver-mirror-signature-facial-mask",
@@ -87,28 +87,16 @@
    "listing": "RevitaLash Advanced Eyelash Conditioner 2ml (3 Month Supply)"
   },
   {
-   "productId": "naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil",
-   "brand": "NatureLab. TOKYO",
-   "product": "Kiseki Molecular Repair Mizu Hair Oil",
+   "productId": "ulta-beauty-collection-dual-ended-finishing-powder-brush-144",
+   "brand": "Ulta Beauty Collection",
+   "product": "Dual Ended Finishing Powder Brush 144",
    "retailer": "ulta",
-   "was": 32,
-   "now": 22.4,
+   "was": 20,
+   "now": 14,
    "percentOff": 30,
-   "url": "https://go.shopmy.us/p-80279334",
+   "url": "https://go.shopmy.us/p-89844520",
    "size": null,
-   "listing": "Kiseki Molecular Repair Mizu Hair Oil - NatureLab. Tokyo"
-  },
-  {
-   "productId": "lolavie-exfoliate---detox-scalp-shampoo",
-   "brand": "LolaVie",
-   "product": "Exfoliate & Detox Scalp Shampoo",
-   "retailer": "ulta",
-   "was": 39,
-   "now": 27.3,
-   "percentOff": 30,
-   "url": "https://go.shopmy.us/p-89623094",
-   "size": null,
-   "listing": "Exfoliate & Detox Scalp Shampoo - LolaVie"
+   "listing": "Dual Ended Finishing Powder Brush 144"
   },
   {
    "productId": "dphue-gloss-",
@@ -123,6 +111,18 @@
    "listing": "Color Boosting Gloss+ Deep Conditioning Treatment - dpHUE"
   },
   {
+   "productId": "ulta-beauty-collection-too-cheeky-lip---cheek-color-stick",
+   "brand": "Ulta Beauty Collection",
+   "product": "Too Cheeky Lip & Cheek Color Stick",
+   "retailer": "ulta",
+   "was": 12,
+   "now": 9.1,
+   "percentOff": 24,
+   "url": "https://go.shopmy.us/p-89844578",
+   "size": null,
+   "listing": "Too Cheeky Lip & Cheek Color Stick"
+  },
+  {
    "productId": "clinique-high-impact-gel-tech-eyeliner",
    "brand": "Clinique",
    "product": "High Impact Gel Tech Eyeliner",
@@ -133,18 +133,6 @@
    "url": "https://go.shopmy.us/p-89622037",
    "size": null,
    "listing": "High Impact Gel Tech Eyeliner - Clinique"
-  },
-  {
-   "productId": "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub",
-   "brand": "Paul Mitchell",
-   "product": "Tea Tree Special Detox Foaming Salt Scrub",
-   "retailer": "ulta",
-   "was": 32,
-   "now": 25.6,
-   "percentOff": 20,
-   "url": "https://go.shopmy.us/p-80380881",
-   "size": null,
-   "listing": "Tea Tree Special Detox Foaming Salt Scrub - Paul Mitchell"
   },
   {
    "productId": "elasten-elasten",
@@ -159,16 +147,16 @@
    "listing": "Amazon.com: ELASTEN Clinically Tested Collagen Complex for Radiant Skin from Within – Reduces Fine Lines – Supports Heal"
   },
   {
-   "productId": "juvia-s-place-i-am-magic-silky-finishing-powder",
-   "brand": "Juvia’s Place",
-   "product": "I Am Magic Silky Finishing Powder",
+   "productId": "dyson-supersonic-travel-hair-dryer",
+   "brand": "Dyson",
+   "product": "Supersonic Travel Hair Dryer",
    "retailer": "ulta",
-   "was": 18,
-   "now": 15,
+   "was": 299.99,
+   "now": 249.99,
    "percentOff": 17,
-   "url": "https://go.shopmy.us/p-78563043",
+   "url": "https://go.shopmy.us/p-78303093",
    "size": null,
-   "listing": "Coconut Flakes I am Magic Silky Finishing Powder (Talc Free) - Juvia&#x27;s Place"
+   "listing": "Supersonic Travel Hair Dryer - Dyson"
   },
   {
    "productId": "baby-tress-edge-styler",

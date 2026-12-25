@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "items": [
   {
    "brand": "Silver Mirror",
@@ -143,43 +143,23 @@
    ]
   },
   {
-   "brand": "NatureLab. TOKYO",
-   "product": "Kiseki Molecular Repair Mizu Hair Oil",
+   "brand": "Ulta Beauty Collection",
+   "product": "Dual Ended Finishing Powder Brush 144",
    "retailer": "Ulta",
-   "was": 32,
-   "now": 22.4,
+   "was": 20,
+   "now": 14,
    "percentOff": 30,
-   "url": "https://go.shopmy.us/p-80279334",
+   "url": "https://go.shopmy.us/p-89844520",
    "size": null,
-   "slug": "naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil",
-   "image": "/cutouts/naturelab--tokyo-kiseki-molecular-repair-mizu-hair-oil.webp",
-   "imageCutout": true,
-   "topAward": "NewBeauty Annual Awards — Best Hair Oil for Damaged Hair (2026)",
-   "category": "Hair",
-   "subcategory": "Hair Oil",
-   "awardCount": 1,
-   "awardsWon": [
-    "NewBeauty Annual Awards — Best Hair Oil for Damaged Hair (2026)"
-   ]
-  },
-  {
-   "brand": "LolaVie",
-   "product": "Exfoliate & Detox Scalp Shampoo",
-   "retailer": "Ulta",
-   "was": 39,
-   "now": 27.3,
-   "percentOff": 30,
-   "url": "https://go.shopmy.us/p-89623094",
-   "size": null,
-   "slug": "lolavie-exfoliate---detox-scalp-shampoo",
-   "image": "/levelled/lolavie-exfoliate---detox-scalp-shampoo.webp",
+   "slug": "ulta-beauty-collection-dual-ended-finishing-powder-brush-144",
+   "image": "/levelled/ulta-beauty-collection-dual-ended-finishing-powder-brush-144.webp",
    "imageCutout": false,
-   "topAward": "Allure Best of Beauty — Best Clean Hair-Care (2025)",
-   "category": "Skincare",
-   "subcategory": "",
+   "topAward": "Allure Best of Beauty — Best Powder Brush (2025)",
+   "category": "Tools & Devices",
+   "subcategory": "Brush",
    "awardCount": 1,
    "awardsWon": [
-    "Allure Best of Beauty — Best Clean Hair-Care (2025)"
+    "Allure Best of Beauty — Best Powder Brush (2025)"
    ]
   },
   {
@@ -203,6 +183,26 @@
    ]
   },
   {
+   "brand": "Ulta Beauty Collection",
+   "product": "Too Cheeky Lip & Cheek Color Stick",
+   "retailer": "Ulta",
+   "was": 12,
+   "now": 9.1,
+   "percentOff": 24,
+   "url": "https://go.shopmy.us/p-89844578",
+   "size": null,
+   "slug": "ulta-beauty-collection-too-cheeky-lip---cheek-color-stick",
+   "image": "/cutouts/ulta-beauty-collection-too-cheeky-lip---cheek-color-stick.webp",
+   "imageCutout": true,
+   "topAward": "Allure Best of Beauty — Best Makeup Steals (2025)",
+   "category": "Makeup",
+   "subcategory": "",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Best Makeup Steals (2025)"
+   ]
+  },
+  {
    "brand": "Clinique",
    "product": "High Impact Gel Tech Eyeliner",
    "retailer": "Ulta",
@@ -220,26 +220,6 @@
    "awardCount": 1,
    "awardsWon": [
     "Allure Best of Beauty — Best Gel Eyeliner (2025)"
-   ]
-  },
-  {
-   "brand": "Paul Mitchell",
-   "product": "Tea Tree Special Detox Foaming Salt Scrub",
-   "retailer": "Ulta",
-   "was": 32,
-   "now": 25.6,
-   "percentOff": 20,
-   "url": "https://go.shopmy.us/p-80380881",
-   "size": null,
-   "slug": "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub",
-   "image": "/cutouts/paul-mitchell-tea-tree-special-detox-foaming-salt-scrub.webp",
-   "imageCutout": true,
-   "topAward": "NewBeauty Readers Choice — Favorite Scalp Scrub (2025)",
-   "category": "Hair",
-   "subcategory": "Scalp Treatment",
-   "awardCount": 1,
-   "awardsWon": [
-    "NewBeauty Readers Choice — Favorite Scalp Scrub (2025)"
    ]
   },
   {
@@ -263,23 +243,23 @@
    ]
   },
   {
-   "brand": "Juvia’s Place",
-   "product": "I Am Magic Silky Finishing Powder",
+   "brand": "Dyson",
+   "product": "Supersonic Travel Hair Dryer",
    "retailer": "Ulta",
-   "was": 18,
-   "now": 15,
+   "was": 299.99,
+   "now": 249.99,
    "percentOff": 17,
-   "url": "https://go.shopmy.us/p-78563043",
+   "url": "https://go.shopmy.us/p-78303093",
    "size": null,
-   "slug": "juvia-s-place-i-am-magic-silky-finishing-powder",
-   "image": "/cutouts/juvia-s-place-i-am-magic-silky-finishing-powder.webp",
+   "slug": "dyson-supersonic-travel-hair-dryer",
+   "image": "/cutouts/dyson-supersonic-travel-hair-dryer.webp",
    "imageCutout": true,
-   "topAward": "Cosmopolitan Beauty Awards — Best Loose Setting Powder (2026)",
-   "category": "Makeup",
-   "subcategory": "Powder",
+   "topAward": "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)",
+   "category": "Tools & Devices",
+   "subcategory": "Hair Tool",
    "awardCount": 1,
    "awardsWon": [
-    "Cosmopolitan Beauty Awards — Best Loose Setting Powder (2026)"
+    "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)"
    ]
   },
   {
