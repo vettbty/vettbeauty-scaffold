@@ -1,6 +1,6 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "items": [
   {
    "productId": "silver-mirror-signature-facial-mask",
@@ -25,6 +25,18 @@
    "url": "https://www.amazon.com/dp/B0B565BHXK?tag=vettbeauty-20",
    "size": null,
    "listing": "Amazon.com: APRILSKIN Carrotene IPMP Clearing Solution | Spot Treatment for Blemishes - BHA, AHA, Niacinamide & Zinc Oxi"
+  },
+  {
+   "productId": "onekind-dream-cream-nighttime-moisturizer",
+   "brand": "Onekind",
+   "product": "Dream Cream Nighttime Moisturizer",
+   "retailer": "ulta",
+   "was": 42,
+   "now": 21,
+   "percentOff": 50,
+   "url": "https://go.shopmy.us/p-80382851",
+   "size": null,
+   "listing": "Dream Cream Hydrating Anti-Aging Night Cream for Sensitive Skin - Onekind"
   },
   {
    "productId": "kiss-falscara-studio-lash-extension-kit",
@@ -75,6 +87,18 @@
    "listing": "Amazon.com : CLIO Kill Cover Mesh Glow Essential Cushion Foundation, Buildable Ultra-Fit Coverage with Glow Finish, Long"
   },
   {
+   "productId": "vacation-orange-gel-e-spf-30-sunscreen-gel",
+   "brand": "Vacation",
+   "product": "Orange Gelée SPF 30 Sunscreen Gel",
+   "retailer": "ulta",
+   "was": 25,
+   "now": 16.1,
+   "percentOff": 36,
+   "url": "https://go.shopmy.us/p-77174161",
+   "size": null,
+   "listing": "Orange Gelée SPF 30 Sunscreen Gel - Vacation"
+  },
+  {
    "productId": "revitalash-advanced-eyelash-conditioner",
    "brand": "RevitaLash",
    "product": "Advanced Eyelash Conditioner",
@@ -97,6 +121,42 @@
    "url": "https://go.shopmy.us/p-89844520",
    "size": null,
    "listing": "Dual Ended Finishing Powder Brush 144"
+  },
+  {
+   "productId": "apothekary-take-the-edge-off-tincture",
+   "brand": "Apothekary",
+   "product": "Take the Edge Off Tincture",
+   "retailer": "ulta",
+   "was": 39,
+   "now": 27.3,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-78142351",
+   "size": "1.0 oz",
+   "listing": "1.0 oz Take the Edge Off Stress Relief Tincture - Apothékary"
+  },
+  {
+   "productId": "naked-sundays-beautyscreen-peptide-foundation-tint-spf-50",
+   "brand": "Naked Sundays",
+   "product": "BeautyScreen Peptide Foundation Tint SPF 50",
+   "retailer": "ulta",
+   "was": 38,
+   "now": 26.6,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-81538445",
+   "size": null,
+   "listing": "Shade 5 BeautyScreen Peptide Foundation Tint SPF 50 - Naked Sundays"
+  },
+  {
+   "productId": "esker-body-plane",
+   "brand": "Esker",
+   "product": "Body Plane",
+   "retailer": "ulta",
+   "was": 45,
+   "now": 31.5,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-89623918",
+   "size": null,
+   "listing": "Body Plane Massager - Esker Beauty"
   },
   {
    "productId": "dphue-gloss-",

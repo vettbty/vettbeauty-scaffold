@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "items": [
   {
    "brand": "Silver Mirror",
@@ -39,6 +39,26 @@
    "awardCount": 1,
    "awardsWon": [
     "Allure Best of Beauty — Best Acne Spot Treatment Gel (2025)"
+   ]
+  },
+  {
+   "brand": "Onekind",
+   "product": "Dream Cream Nighttime Moisturizer",
+   "retailer": "Ulta",
+   "was": 42,
+   "now": 21,
+   "percentOff": 50,
+   "url": "https://go.shopmy.us/p-80382851",
+   "size": null,
+   "slug": "onekind-dream-cream-nighttime-moisturizer",
+   "image": "/cutouts/onekind-dream-cream-nighttime-moisturizer.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Readers Choice — Favorite Moisturizing Night Cream (2025)",
+   "category": "Skincare",
+   "subcategory": "Moisturizer",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Readers Choice — Favorite Moisturizing Night Cream (2025)"
    ]
   },
   {
@@ -122,6 +142,26 @@
    ]
   },
   {
+   "brand": "Vacation",
+   "product": "Orange Gelée SPF 30 Sunscreen Gel",
+   "retailer": "Ulta",
+   "was": 25,
+   "now": 16.1,
+   "percentOff": 36,
+   "url": "https://go.shopmy.us/p-77174161",
+   "size": null,
+   "slug": "vacation-orange-gel-e-spf-30-sunscreen-gel",
+   "image": "/cutouts/vacation-orange-gel-e-spf-30-sunscreen-gel.webp",
+   "imageCutout": true,
+   "topAward": "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)",
+   "category": "Body",
+   "subcategory": "SPF",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)"
+   ]
+  },
+  {
    "brand": "RevitaLash",
    "product": "Advanced Eyelash Conditioner",
    "retailer": "Dermstore",
@@ -160,6 +200,66 @@
    "awardCount": 1,
    "awardsWon": [
     "Allure Best of Beauty — Best Powder Brush (2025)"
+   ]
+  },
+  {
+   "brand": "Apothekary",
+   "product": "Take the Edge Off Tincture",
+   "retailer": "Ulta",
+   "was": 39,
+   "now": 27.3,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-78142351",
+   "size": "1.0 oz",
+   "slug": "apothekary-take-the-edge-off-tincture",
+   "image": "/levelled/apothekary-take-the-edge-off-tincture.webp",
+   "imageCutout": false,
+   "topAward": "NewBeauty Annual Awards — Best De-Stress Supplement (2026)",
+   "category": "Wellness",
+   "subcategory": "Supplement",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best De-Stress Supplement (2026)"
+   ]
+  },
+  {
+   "brand": "Naked Sundays",
+   "product": "BeautyScreen Peptide Foundation Tint SPF 50",
+   "retailer": "Ulta",
+   "was": 38,
+   "now": 26.6,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-81538445",
+   "size": null,
+   "slug": "naked-sundays-beautyscreen-peptide-foundation-tint-spf-50",
+   "image": "/levelled/naked-sundays-beautyscreen-peptide-foundation-tint-spf-50.webp",
+   "imageCutout": false,
+   "topAward": "Glamour Beauty Awards — Beauty Innovators — Best Tinted SPF (2026)",
+   "category": "Makeup",
+   "subcategory": "Tinted Moisturizer",
+   "awardCount": 1,
+   "awardsWon": [
+    "Glamour Beauty Awards — Beauty Innovators — Best Tinted SPF (2026)"
+   ]
+  },
+  {
+   "brand": "Esker",
+   "product": "Body Plane",
+   "retailer": "Ulta",
+   "was": 45,
+   "now": 31.5,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-89623918",
+   "size": null,
+   "slug": "esker-body-plane",
+   "image": "/cutouts/esker-body-plane.webp",
+   "imageCutout": true,
+   "topAward": "InStyle Best Beauty Buys — Best Body Tool (2026)",
+   "category": "Tools & Devices",
+   "subcategory": "Body Tool",
+   "awardCount": 1,
+   "awardsWon": [
+    "InStyle Best Beauty Buys — Best Body Tool (2026)"
    ]
   },
   {

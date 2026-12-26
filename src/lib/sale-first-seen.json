@@ -232,6 +232,26 @@
   "dyson-supersonic-travel-hair-dryer": {
    "since": "2026-12-25",
    "price": 249.99
+  },
+  "vacation-orange-gel-e-spf-30-sunscreen-gel": {
+   "since": "2026-12-26",
+   "price": 16.1
+  },
+  "apothekary-take-the-edge-off-tincture": {
+   "since": "2026-12-26",
+   "price": 27.3
+  },
+  "onekind-dream-cream-nighttime-moisturizer": {
+   "since": "2026-12-26",
+   "price": 21
+  },
+  "naked-sundays-beautyscreen-peptide-foundation-tint-spf-50": {
+   "since": "2026-12-26",
+   "price": 26.6
+  },
+  "esker-body-plane": {
+   "since": "2026-12-26",
+   "price": 31.5
   }
  }
 }
