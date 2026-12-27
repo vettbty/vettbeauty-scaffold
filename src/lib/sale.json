@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "items": [
   {
    "brand": "Silver Mirror",
@@ -39,6 +39,26 @@
    "awardCount": 1,
    "awardsWon": [
     "Allure Best of Beauty — Best Acne Spot Treatment Gel (2025)"
+   ]
+  },
+  {
+   "brand": "CeraVe",
+   "product": "Gentle Hydrating Conditioner",
+   "retailer": "Ulta",
+   "was": 10.99,
+   "now": 5.49,
+   "percentOff": 50,
+   "url": "https://go.shopmy.us/p-88567102",
+   "size": null,
+   "slug": "cerave-gentle-hydrating-conditioner",
+   "image": "/levelled/cerave-gentle-hydrating-conditioner.webp",
+   "imageCutout": false,
+   "topAward": "Allure Best of Beauty — Hair (2025)",
+   "category": "Skincare",
+   "subcategory": "",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Hair (2025)"
    ]
   },
   {
@@ -82,6 +102,26 @@
    ]
   },
   {
+   "brand": "CeraVe",
+   "product": "Gentle Hydrating Shampoo",
+   "retailer": "Ulta",
+   "was": 10.99,
+   "now": 5.49,
+   "percentOff": 50,
+   "url": "https://go.shopmy.us/p-88566988",
+   "size": null,
+   "slug": "cerave-gentle-hydrating-shampoo",
+   "image": "/levelled/cerave-gentle-hydrating-shampoo.webp",
+   "imageCutout": false,
+   "topAward": "Allure Best of Beauty — Hair (2025)",
+   "category": "Skincare",
+   "subcategory": "",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Hair (2025)"
+   ]
+  },
+  {
    "brand": "Goodal",
    "product": "Green Tangerine Niacinamide 10% Serum",
    "retailer": "Amazon",
@@ -119,6 +159,26 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Annual Awards — Best Faux Lashes (2026)"
+   ]
+  },
+  {
+   "brand": "CeraVe",
+   "product": "Oil Control Balancing Shampoo & Conditioner",
+   "retailer": "Ulta",
+   "was": 8.97,
+   "now": 5.49,
+   "percentOff": 39,
+   "url": "https://go.shopmy.us/p-82386824",
+   "size": null,
+   "slug": "cerave-oil-control-balancing-shampoo---conditioner",
+   "image": "/cutouts/cerave-oil-control-balancing-shampoo---conditioner.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Shampoo and Conditioner for Oily Scalps (2026)",
+   "category": "Hair",
+   "subcategory": "Shampoo",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Shampoo and Conditioner for Oily Scalps (2026)"
    ]
   },
   {
@@ -263,6 +323,26 @@
    ]
   },
   {
+   "brand": "Essie",
+   "product": "Expressie Quick-Dry Nail Polish",
+   "retailer": "Ulta",
+   "was": 10,
+   "now": 7,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-78425026",
+   "size": null,
+   "slug": "essie-expressie-quick-dry-nail-polish",
+   "image": "/levelled/essie-expressie-quick-dry-nail-polish.webp",
+   "imageCutout": false,
+   "topAward": "NewBeauty Annual Awards — Best Quick-Dry Nail Polish (2026)",
+   "category": "Nails",
+   "subcategory": "Nail Polish",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Quick-Dry Nail Polish (2026)"
+   ]
+  },
+  {
    "brand": "DpHue",
    "product": "Gloss+",
    "retailer": "Ulta",
@@ -300,26 +380,6 @@
    "awardCount": 1,
    "awardsWon": [
     "Allure Best of Beauty — Best Makeup Steals (2025)"
-   ]
-  },
-  {
-   "brand": "Clinique",
-   "product": "High Impact Gel Tech Eyeliner",
-   "retailer": "Ulta",
-   "was": 28,
-   "now": 21.75,
-   "percentOff": 22,
-   "url": "https://go.shopmy.us/p-89622037",
-   "size": null,
-   "slug": "clinique-high-impact-gel-tech-eyeliner",
-   "image": "/levelled/clinique-high-impact-gel-tech-eyeliner.webp",
-   "imageCutout": false,
-   "topAward": "Allure Best of Beauty — Best Gel Eyeliner (2025)",
-   "category": "Makeup",
-   "subcategory": "Eyeliner",
-   "awardCount": 1,
-   "awardsWon": [
-    "Allure Best of Beauty — Best Gel Eyeliner (2025)"
    ]
   },
   {

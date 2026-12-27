@@ -169,10 +169,6 @@
    "since": "2026-11-02",
    "price": 2.49
   },
-  "ulike-air-10": {
-   "since": "2026-11-23",
-   "price": 244.3
-  },
   "panasonic-portable-cordless-water-flosser": {
    "since": "2026-11-23",
    "price": 39.99
@@ -217,10 +213,6 @@
    "since": "2026-12-19",
    "price": 100
   },
-  "clinique-high-impact-gel-tech-eyeliner": {
-   "since": "2026-12-24",
-   "price": 21.75
-  },
   "ulta-beauty-collection-dual-ended-finishing-powder-brush-144": {
    "since": "2026-12-25",
    "price": 14
@@ -252,6 +244,22 @@
   "esker-body-plane": {
    "since": "2026-12-26",
    "price": 31.5
+  },
+  "cerave-gentle-hydrating-conditioner": {
+   "since": "2026-12-27",
+   "price": 5.49
+  },
+  "cerave-oil-control-balancing-shampoo---conditioner": {
+   "since": "2026-12-27",
+   "price": 5.49
+  },
+  "essie-expressie-quick-dry-nail-polish": {
+   "since": "2026-12-27",
+   "price": 7
+  },
+  "cerave-gentle-hydrating-shampoo": {
+   "since": "2026-12-27",
+   "price": 5.49
   }
  }
 }
