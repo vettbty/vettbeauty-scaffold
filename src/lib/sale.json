@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "items": [
   {
    "brand": "Silver Mirror",
@@ -99,6 +99,26 @@
    "awardCount": 1,
    "awardsWon": [
     "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)"
+   ]
+  },
+  {
+   "brand": "COSRX",
+   "product": "The Ceramide Skin Barrier Moisturizer",
+   "retailer": "Ulta",
+   "was": 23,
+   "now": 11.5,
+   "percentOff": 50,
+   "url": "https://go.shopmy.us/p-91576964",
+   "size": "2.7 oz",
+   "slug": "cosrx-the-ceramide-skin-barrier-moisturizer",
+   "image": "/cutouts/cosrx-the-ceramide-skin-barrier-moisturizer.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Annual Awards — Best Barrier Repair Cream (2026)",
+   "category": "Skincare",
+   "subcategory": "Moisturizer",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Barrier Repair Cream (2026)"
    ]
   },
   {
