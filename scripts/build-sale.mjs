@@ -22,9 +22,23 @@ const bySlug = new Map(products.map(p => [p.slug, p]));
 // ("ulta" and "Ulta" both occur), which splits one retailer into two buckets
 // the moment anything groups by it. Canonicalise on the way in.
 const RETAILERS = { amazon: 'Amazon', ulta: 'Ulta', dermstore: 'Dermstore', sephora: 'Sephora' };
-const retailerName = (r) => {
+// check-prices.mjs files every shop it has no reader name for under "other",
+// and /sale printed that as the retailer ("Other" on 10 of 35 cards on
+// 2026-12-30). The ShopMy destination map says where the link lands; every one
+// of those 10 was the brand's own store.
+const destinations = JSON.parse(fs.readFileSync('./src/lib/shopmy-destinations.json', 'utf-8')).links;
+const letters = (s) => norm(s).replace(/ /g, '');
+const retailerName = (r, d) => {
   if (!r) return null;
   const key = r.trim().toLowerCase();
+  if (key === 'other') {
+    const dest = destinations[d.url]?.url;
+    let host = null;
+    try { host = dest ? new URL(dest).hostname.replace(/^www\./, '') : null; } catch {}
+    const b = letters(d.brand).slice(0, 6);
+    if (host && b.length >= 3 && letters(host).includes(b)) return 'Brand site';
+    return host ?? 'Other';
+  }
   return RETAILERS[key] ?? key.replace(/\b[a-z]/g, c => c.toUpperCase());
 };
 
@@ -41,7 +55,7 @@ const items = deals.items.map(d => {
   const p = bySlug.get(d.productId) ?? bySig.get(norm(d.brand + ' ' + d.product));
   if (!p) unmatched.push(`${d.brand} ${d.product}`);
   return {
-    brand: d.brand, product: d.product, retailer: retailerName(d.retailer),
+    brand: d.brand, product: d.product, retailer: retailerName(d.retailer, d),
     was: d.was, now: d.now, percentOff: d.percentOff, url: buyUrl(d.url),
     size: d.size ?? null,
     slug: p?.slug ?? null, image: p?.image ?? null,
