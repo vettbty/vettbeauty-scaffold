@@ -1,7 +1,19 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "items": [
+  {
+   "productId": "mnqa-butter--cloud-sealing-water",
+   "brand": "MNQA",
+   "product": "Butter+ Cloud Sealing Water",
+   "retailer": "other",
+   "was": 36,
+   "now": 12,
+   "percentOff": 67,
+   "url": "https://go.shopmy.us/p-122225951",
+   "size": "100ml",
+   "listing": "Heat & UV Protection Hair Spray 100ml | MNQA"
+  },
   {
    "productId": "silver-mirror-signature-facial-mask",
    "brand": "Silver Mirror",
@@ -10,9 +22,33 @@
    "was": 69,
    "now": 27.6,
    "percentOff": 60,
-   "url": "https://www.amazon.com/dp/B0DT9Z7CGT?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122233810",
    "size": null,
    "listing": "Amazon.com: Silver Mirror Everyday Cream Moisturizer, Cleanser, Serum (Facial Mask) : Beauty & Personal Care"
+  },
+  {
+   "productId": "apr-s-gel-couleur",
+   "brand": "Aprés",
+   "product": "Gel Couleur",
+   "retailer": "other",
+   "was": 35,
+   "now": 14.99,
+   "percentOff": 57,
+   "url": "https://go.shopmy.us/p-122210596",
+   "size": null,
+   "listing": "Oh For Shore 293 – Blush Nude Gel Nail Color, Gel Polish"
+  },
+  {
+   "productId": "lisa-eldridge-pinpoint-concealer-micro-correcting-pencil",
+   "brand": "Lisa Eldridge",
+   "product": "Pinpoint Concealer Micro Correcting Pencil",
+   "retailer": "other",
+   "was": 74,
+   "now": 34,
+   "percentOff": 54,
+   "url": "https://go.shopmy.us/p-122224422",
+   "size": null,
+   "listing": "Pinpoint® Concealer Pencil | Lisa Eldridge Beauty"
   },
   {
    "productId": "aprilskin-carrotene-ipmp-clearing-solution",
@@ -22,7 +58,7 @@
    "was": 15,
    "now": 7.4,
    "percentOff": 51,
-   "url": "https://www.amazon.com/dp/B0B565BHXK?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-104421491",
    "size": null,
    "listing": "Amazon.com: APRILSKIN Carrotene IPMP Clearing Solution | Spot Treatment for Blemishes - BHA, AHA, Niacinamide & Zinc Oxi"
   },
@@ -94,7 +130,7 @@
    "was": 32,
    "now": 16.28,
    "percentOff": 49,
-   "url": "https://www.amazon.com/dp/B0F3CF8FL5?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122231926",
    "size": null,
    "listing": "Amazon.com: GOODAL Green Tangerine Vita C Niacinamide 10 Toning Ampoule - Facial Serum for Natural Glow, Daily Use, Pore"
   },
@@ -123,6 +159,18 @@
    "listing": "Oil Control Balancing Shampoo - CeraVe"
   },
   {
+   "productId": "the-doux-one-love-co-wash-16-oz-",
+   "brand": "The Doux",
+   "product": "One Love Co-Wash 16 oz.",
+   "retailer": "other",
+   "was": 24,
+   "now": 14.99,
+   "percentOff": 38,
+   "url": "https://go.shopmy.us/p-122225252",
+   "size": null,
+   "listing": "One LoveONE LOVE Co-Wash: Cleansing Conditioner for Curls | The DouxCo-Wash | Curly Hair Moisturizer"
+  },
+  {
    "productId": "clio-cosmetics-kill-cover-mesh-glow-essential-cushion",
    "brand": "Clio Cosmetics",
    "product": "Kill Cover Mesh Glow Essential Cushion",
@@ -130,7 +178,7 @@
    "was": 29,
    "now": 18.38,
    "percentOff": 37,
-   "url": "https://www.amazon.com/dp/B0FT28XTZ1?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122232088",
    "size": null,
    "listing": "Amazon.com : CLIO Kill Cover Mesh Glow Essential Cushion Foundation, Buildable Ultra-Fit Coverage with Glow Finish, Long"
   },
@@ -145,6 +193,18 @@
    "url": "https://go.shopmy.us/p-77174161",
    "size": null,
    "listing": "Orange Gelée SPF 30 Sunscreen Gel - Vacation"
+  },
+  {
+   "productId": "quickies-press-on-nails",
+   "brand": "Quickies",
+   "product": "Press-On Nails",
+   "retailer": "other",
+   "was": 23,
+   "now": 15,
+   "percentOff": 35,
+   "url": "https://go.shopmy.us/p-122225790",
+   "size": null,
+   "listing": "Glazed Donut Press-On Nails | Salon Quality, No Damage | Quickies"
   },
   {
    "productId": "revitalash-advanced-eyelash-conditioner",
@@ -243,6 +303,42 @@
    "listing": "Too Cheeky Lip & Cheek Color Stick"
   },
   {
+   "productId": "alumiermd-hydrarescue-biocellulose-mask",
+   "brand": "AlumierMD",
+   "product": "HydraRescue BioCellulose Mask",
+   "retailer": "other",
+   "was": 90,
+   "now": 68,
+   "percentOff": 24,
+   "url": "https://go.shopmy.us/p-122223888",
+   "size": null,
+   "listing": "HydraRescue BioCellulose Face Mask | Post-Treatment Mask"
+  },
+  {
+   "productId": "mantle-the-dream-mask",
+   "brand": "Mantle",
+   "product": "The Dream Mask",
+   "retailer": "other",
+   "was": 79,
+   "now": 63,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-122231606",
+   "size": null,
+   "listing": "The Dream Mask"
+  },
+  {
+   "productId": "belnu-chai-fleur-eau-de-parfum",
+   "brand": "Belnu",
+   "product": "Chai Fleur Eau de Parfum",
+   "retailer": "other",
+   "was": 170,
+   "now": 136,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-122232452",
+   "size": null,
+   "listing": "Chai Fleur Eau de Parfum — Spiced Vanilla & Lavender"
+  },
+  {
    "productId": "elasten-elasten",
    "brand": "ELASTEN",
    "product": "ELASTEN",
@@ -250,9 +346,21 @@
    "was": 100,
    "now": 79.99,
    "percentOff": 20,
-   "url": "https://www.amazon.com/dp/B00FGIL23K?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122223669",
    "size": null,
    "listing": "Amazon.com: ELASTEN Clinically Tested Collagen Complex for Radiant Skin from Within – Reduces Fine Lines – Supports Heal"
+  },
+  {
+   "productId": "apr-s-nail-bare-gel-x",
+   "brand": "Aprés Nail",
+   "product": "Bare Gel-X",
+   "retailer": "other",
+   "was": 120,
+   "now": 99.99,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-122230849",
+   "size": null,
+   "listing": "Gel Nail Kit for Nail Extensions – Bare Gel-X® Natural Set"
   },
   {
    "productId": "dyson-supersonic-travel-hair-dryer",
@@ -274,7 +382,7 @@
    "was": 8,
    "now": 6.61,
    "percentOff": 17,
-   "url": "https://www.amazon.com/dp/B0BM2LD4WY?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122213448",
    "size": null,
    "listing": "Amazon.com : Baby Tress Hair Brush 3-in-1 Edge Styler for Styling and Taming Flyaways and Brows. Ash Grey : Beauty & Per"
   },
@@ -286,9 +394,21 @@
    "was": 14,
    "now": 11.72,
    "percentOff": 16,
-   "url": "https://www.amazon.com/dp/B0BJMTLFLS?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122225124",
    "size": null,
    "listing": "Amazon.com : Flamingo Tweezers for Women Facial Hair | Stainless Steel Slanted Tip for Precision Hair Removal - Made in "
+  },
+  {
+   "productId": "team-dr-joseph-golden-glow-body-oil",
+   "brand": "Team Dr Joseph",
+   "product": "Golden Glow Body Oil",
+   "retailer": "other",
+   "was": 59,
+   "now": 49.9,
+   "percentOff": 15,
+   "url": "https://go.shopmy.us/p-122230565",
+   "size": null,
+   "listing": "TEAM DR JOSEPH | Golden Glow Body Oil | firming body oil for soft skin with a gentle glow | certified natural cosmetics"
   },
   {
    "productId": "crest-3d-whitestrips-professional-effects",
@@ -298,7 +418,7 @@
    "was": 39,
    "now": 32.99,
    "percentOff": 15,
-   "url": "https://www.amazon.com/dp/B00AHAWWO0?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122232535",
    "size": null,
    "listing": "Amazon.com: Crest Teeth Whitening Strips, Crest 3D Whitestrips Professional Effects, Enamel Safe Teeth Whitening Kit, 22"
   }
