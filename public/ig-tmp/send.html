@@ -1,4 +1,0 @@
-<!DOCTYPE html><html><head><title>send</title></head><body><p id=s>sending</p><script>
-const N=["01-cover.jpg", "02-cosrx-the-ceramide-skin-barrier-moisturizer.jpg", "03-naked-sundays-beautyscreen-peptide-foundation-tint-spf-50.jpg", "04-apothekary-take-the-edge-off-tincture.jpg", "05-esker-body-plane.jpg", "10-revitalash.jpg", "11-dyson-supersonic-travel.jpg"];(async()=>{const out=[];for(const n of N){out.push({name:n,buf:await (await fetch(n)).arrayBuffer()});}
-window.opener.postMessage({vettImgs:out},'https://www.instagram.com');document.getElementById('s').textContent='sent '+out.length;setTimeout(()=>window.close(),1500);})();
-</script></body></html>
