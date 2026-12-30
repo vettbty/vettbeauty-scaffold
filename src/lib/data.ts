@@ -3,6 +3,7 @@ import { supabaseFetch } from './supabase-fetch';
 import { subcategoryFor } from './taxonomy';
 import { consensusCount } from './consensus';
 import retailPricesJson from './retail-prices.json';
+import overridesJson from './data-overrides.json';
 
 export interface Product {
   id: string;
@@ -62,9 +63,26 @@ export interface PressArticle {
 // Pure: the same raw rows always give the same catalogue. Browse calls it
 // directly on the bundled JSON (see static-catalogue.ts); the server getters
 // below call it through loadProducts.
+// Ten imported names carry raw HTML entities ("( plated )&reg; Skin Science",
+// "Ethereal Eyes&trade;"), which React prints literally. Decode them once here
+// so every page shows the character.
+const ENTITIES: Record<string, string> = {
+  amp: '&', reg: '®', trade: '™', copy: '©', mdash: '—', ndash: '–', middot: '·',
+  deg: '°', ordm: 'º', eacute: 'é', Eacute: 'É', egrave: 'è', nbsp: ' ', rsquo: '’', lsquo: '‘', quot: '"',
+};
+export function decodeEntities(s: string): string {
+  if (!s || !s.includes('&')) return s;
+  return s
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTITIES[n] ?? m);
+}
+
 export function enrichProducts(raw: Product[]): Product[] {
   return raw.map(p => ({
     ...p,
+    brand: decodeEntities(p.brand),
+    name: decodeEntities(p.name),
     subcategory: subcategoryFor(p.category, p.subcategory, p.name),
     consensusCount: consensusCount(p.awardsWon ?? []),
     // Only while the card still points at the link the price was read from.
@@ -106,6 +124,11 @@ function columnsOnly(row: SiteProductRow): Partial<Product> {
   return out as Partial<Product>;
 }
 
+const RETIRED = new Set<string>([
+  ...overridesJson.drops.map(d => d.slug),
+  ...overridesJson.merges.map(m => m.drop),
+]);
+
 async function readCatalogue(): Promise<Product[]> {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
@@ -146,7 +169,10 @@ async function readCatalogue(): Promise<Product[]> {
       console.warn('[data] site_products is empty — using bundled JSON');
       return productsJson as Product[];
     }
-    return rows;
+    // The sync never deletes, so a duplicate merged away in data-overrides.json
+    // keeps its old row in site_products and would still be listed. Leave out
+    // every slug the overrides drop or merge away.
+    return rows.filter(r => !RETIRED.has(r.slug));
   } catch (err) {
     console.warn('[data] catalogue load threw — using bundled JSON:', (err as Error)?.message ?? String(err));
     return productsJson as Product[];
@@ -275,6 +301,14 @@ export async function getAwardPrograms(): Promise<AwardProgram[]> {
 }
 
 export const pressArticles: PressArticle[] = [
+  {
+    id: '7',
+    title: '12 Hours With the Prada Beauty Touch Cream-to-Powder Blush',
+    source: 'Vogue',
+    sourceUrl: 'https://www.vogue.com/article/prada-beauty-touch-blush',
+    productName: 'Prada Touch Blush',
+    productSlug: 'prada-touch-blush',
+  },
   {
     id: '5',
     title: 'Three Editors Test the Viral Medicube PDRN Serum—and It’s 20% Off for Prime Day',

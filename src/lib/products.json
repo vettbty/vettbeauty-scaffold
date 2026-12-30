@@ -30,28 +30,6 @@
     "imageLevelled": true
   },
   {
-    "id": "prod-1",
-    "slug": "stila-stay-all-day-waterproof-liquid-eye-liner",
-    "brand": "Stila",
-    "name": "Stay All Day Waterproof Liquid Eye Liner",
-    "price": null,
-    "image": "/levelled/stila-stay-all-day-waterproof-liquid-eye-liner.webp",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93186355",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s1221084-main-zoom.jpg",
-    "imageLevelled": true
-  },
-  {
     "id": "prod-2",
     "slug": "fenty-beauty-shake--n-play-buildable-liquid-blush",
     "brand": "Fenty Beauty",
@@ -390,28 +368,6 @@
       "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://m.media-amazon.com/images/I/71OlD5viyDL._SL1500_.jpg",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-17",
-    "slug": "gemi-hand-sanitizer---serum--mdash--elysium",
-    "brand": "gemi",
-    "name": "Hand Sanitizer + Serum &mdash; Elysium",
-    "price": null,
-    "image": "/cutouts/gemi-hand-sanitizer---serum--mdash--elysium.webp",
-    "topAward": "Marie Claire Beauty Awards — Body Care (2026)",
-    "awardCount": 1,
-    "category": "Body",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-104419227",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Body Care (2026)"
-    ],
-    "imageOriginal": "https://m.media-amazon.com/images/I/615BRt551KL._SL1500_.jpg",
     "imageCutout": true
   },
   {
@@ -3147,7 +3103,7 @@
     "price": 20,
     "image": "/cutouts/beautyblender-original-makeup-sponge.webp",
     "topAward": "Allure Best of Beauty — Best Makeup Sponge (2025)",
-    "awardCount": 3,
+    "awardCount": 4,
     "category": "Tools & Devices",
     "subcategory": "Sponge",
     "year": 2026,
@@ -3158,7 +3114,8 @@
     "awardsWon": [
       "Allure Best of Beauty — Best Makeup Sponge (2025)",
       "Allure Readers Choice — Makeup Winner (2026)",
-      "Allure Best of Beauty — Tools (2026)"
+      "Allure Best of Beauty — Tools (2026)",
+      "Marie Claire Beauty Awards — Makeup — Complexion (2026)"
     ],
     "imageOriginal": "https://media.ulta.com/i/ulta/2530759",
     "imageCutout": true
@@ -3373,7 +3330,7 @@
     "image": "/cutouts/l-or-al-paris-infallible-3-second-setting-spray.webp",
     "topAward": "Allure Best of Beauty — Best Makeup Steals (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -3733,7 +3690,7 @@
     "image": "/levelled/cerave-gentle-hydrating-conditioner.webp",
     "topAward": "Allure Best of Beauty — Hair (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -4022,7 +3979,7 @@
     "price": 81,
     "image": "/levelled/olive---june-the-gel-mani-system.webp",
     "topAward": "Allure Best of Beauty — Breakthroughs (2025)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Nails",
     "subcategory": "",
     "year": 2026,
@@ -4032,7 +3989,8 @@
     "buyLink": "https://go.shopmy.us/p-88566555",
     "awardsWon": [
       "Allure Best of Beauty — Breakthroughs (2025)",
-      "Allure Best of Beauty — Best At-Home Gel Polish (2026)"
+      "Allure Best of Beauty — Best At-Home Gel Polish (2026)",
+      "Marie Claire Beauty Awards — Nails (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/688a622e9b37558081ff54da/3:4/w_800,c_limit/The%20Gel%20System%20(Olive%20and%20June).jpg",
     "imageLevelled": true
@@ -4268,7 +4226,7 @@
     "image": "/cutouts/milk-makeup-hydro-grip---glow-primer.webp",
     "topAward": "Allure Best of Beauty — Best Clean Makeup (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -4290,7 +4248,7 @@
     "image": "/levelled/sarah-creal-beauty-face-flex-concealer-and-complexion-enhancer.webp",
     "topAward": "Allure Best of Beauty — Best Clean Makeup (2025)",
     "awardCount": 2,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US, UK",
@@ -4359,7 +4317,7 @@
     "image": "/levelled/tilt-beauty-lashscape-mascara.webp",
     "topAward": "Allure Best of Beauty — Best Clean Makeup (2025)",
     "awardCount": 3,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -4405,7 +4363,7 @@
     "image": "/cutouts/reverie-hymn-hair-gel.webp",
     "topAward": "Allure Best of Beauty — Best Clean Hair-Care (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -5509,28 +5467,6 @@
     "imageLevelled": true
   },
   {
-    "id": "prod-245",
-    "slug": "jennifer-behr-amira-jaw-clip",
-    "brand": "Jennifer Behr",
-    "name": "Amira Jaw Clip",
-    "price": 195,
-    "image": "/cutouts/jennifer-behr-amira-jaw-clip.webp",
-    "topAward": "Allure Best of Beauty — Best Splurge Hair Care & Accessories (2025)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-78558396",
-    "awardsWon": [
-      "Allure Best of Beauty — Best Splurge Hair Care & Accessories (2025)"
-    ],
-    "imageOriginal": "https://media.allure.com/photos/687dc39b61bb7b606eeaf192/3:4/w_800,c_limit/Jennifer%20Behr%20Amira%20Jaw%20Clip.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-246",
     "slug": "pattern-hair-steamer",
     "brand": "Pattern",
@@ -6075,7 +6011,7 @@
     "price": 70,
     "image": "/cutouts/charlotte-tilbury-magic-cream.webp",
     "topAward": "Harper's Bazaar Skincare Awards — Best Face and Body Moisturizers (2026)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Skincare",
     "subcategory": "Moisturizer",
     "year": 2026,
@@ -6085,7 +6021,8 @@
     "buyLink": "https://go.shopmy.us/p-77343406",
     "awardsWon": [
       "Harper's Bazaar Skincare Awards — Best Face and Body Moisturizers (2026)",
-      "Cosmopolitan Readers Choice — Best Wrinkle Cream (2026)"
+      "Cosmopolitan Readers Choice — Best Wrinkle Cream (2026)",
+      "ELLE UK Future of Beauty Awards — Best Rich Moisturiser (2026)"
     ],
     "imageOriginal": "https://images.ctfassets.net/wlke2cbybljx/23rB75ulm58tirnkCOX995/538a58394c515e05b4932d46ff2c0e28/MC-50ml.png?bg=rgb%3Affffff&fm=png",
     "imageCutout": true
@@ -6388,7 +6325,7 @@
     "price": 58,
     "image": "/cutouts/crown-affair-the-overnight-repair-serum-treatment.webp",
     "topAward": "Marie Claire Prix d'Excellence — US Winner – Hair Care (2026)",
-    "awardCount": 4,
+    "awardCount": 5,
     "category": "Hair",
     "subcategory": "Leave-In",
     "year": 2026,
@@ -6400,7 +6337,8 @@
       "Marie Claire Prix d'Excellence — US Winner – Hair Care (2026)",
       "NewBeauty Annual Awards — Best Overnight Hair Treatment (2026)",
       "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Hair (2025)",
-      "Harper's Bazaar Hair Awards — Super Stylers and Serums (2026)"
+      "Harper's Bazaar Hair Awards — Super Stylers and Serums (2026)",
+      "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://www.crownaffair.com/cdn/shop/files/TheORS-Grey01.jpg?v=1753979924",
     "imageCutout": true,
@@ -7306,28 +7244,6 @@
     "imageResolvedFrom": "glowtrend.co.uk"
   },
   {
-    "id": "prod-325",
-    "slug": "bobbi-brown-long-wear-waterproof-cream-eyeshadow-stick",
-    "brand": "Bobbi Brown",
-    "name": "Long-Wear Waterproof Cream Eyeshadow Stick",
-    "price": null,
-    "image": "/cutouts/bobbi-brown-long-wear-waterproof-cream-eyeshadow-stick.webp",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93524563",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
-    ],
-    "imageOriginal": "https://n.nordstrommedia.com/it/3b51d929-fe60-4e8d-b558-fa8c2b62264f.jpeg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-326",
     "slug": "shark-beauty-cryoglow--cooling---led-anti-aging---skin-clearing-mask",
     "brand": "Shark Beauty",
@@ -7401,7 +7317,7 @@
     "price": 258,
     "image": "/cutouts/--plated----skin-science-intense-serum.webp",
     "topAward": "Marie Claire Skin & Hair Awards — Best Serum for Mature Skin (2025)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Skincare",
     "subcategory": "Serum",
     "year": 2026,
@@ -7410,7 +7326,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-78051542",
     "awardsWon": [
-      "Marie Claire Skin & Hair Awards — Best Serum for Mature Skin (2025)"
+      "Marie Claire Skin & Hair Awards — Best Serum for Mature Skin (2025)",
+      "Marie Claire Beauty Awards — Skincare — Serums (2026)"
     ],
     "imageOriginal": "https://cdn.shopify.com/s/files/1/0486/1562/0774/files/INTENSE_Serum_2025.jpg?v=1772568899",
     "imageCutout": true
@@ -8486,28 +8403,6 @@
     ],
     "imageOriginal": "https://cdn.mos.cms.futurecdn.net/cGxq6UAanTLAXNehSrXzjf.jpg",
     "imageCutout": true
-  },
-  {
-    "id": "prod-378",
-    "slug": "nexxus-air-shape-workable-hold-texture-spray",
-    "brand": "Nexxus",
-    "name": "Air Shape Workable Hold Texture Spray",
-    "price": null,
-    "image": "/levelled/nexxus-air-shape-workable-hold-texture-spray.webp",
-    "topAward": "Marie Claire Beauty Awards — Hair Care (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-122127069",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Hair Care (2026)"
-    ],
-    "imageOriginal": "https://cdn.mos.cms.futurecdn.net/fj3XZqboNroFXG6QrMxkbJ.jpg",
-    "imageLevelled": true
   },
   {
     "id": "prod-379",
@@ -12589,7 +12484,7 @@
     "region": "US",
     "hasPhoto": true,
     "linkType": "exact",
-    "buyLink": "https://www.amazon.com/dp/B09TW29ZKD?tag=vettbeauty-20",
+    "buyLink": "https://go.shopmy.us/p-125531017",
     "awardsWon": [
       "Glamour Beauty Awards — Luxury Makeup — Best Lip Treatment/Balm (2026)"
     ],
@@ -13096,7 +12991,7 @@
     "price": null,
     "image": "/levelled/urban-decay-tube-job-lash-augmenting-tubing-mascara.webp",
     "topAward": "Allure Best of Beauty — Best Tubing Mascara (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Makeup",
     "subcategory": "",
     "year": 2026,
@@ -13105,7 +13000,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-88309482",
     "awardsWon": [
-      "Allure Best of Beauty — Best Tubing Mascara (2026)"
+      "Allure Best of Beauty — Best Tubing Mascara (2026)",
+      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a95b57f76861e65a53ae181/1:1/w_1600,c_limit/undefined",
     "imageLevelled": true
@@ -14592,7 +14488,7 @@
     "price": 12,
     "image": "/levelled/gemi-hand-sanitizer---serum.webp",
     "topAward": "NewBeauty Annual Awards — Best Hand Sanitizer (2026)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Body",
     "subcategory": "",
     "year": 2026,
@@ -14602,7 +14498,8 @@
     "buyLink": "https://go.shopmy.us/p-78457370",
     "awardsWon": [
       "NewBeauty Annual Awards — Best Hand Sanitizer (2026)",
-      "Elle Future of Beauty Awards — Best Hand Sanitizer (2026)"
+      "Elle Future of Beauty Awards — Best Hand Sanitizer (2026)",
+      "Marie Claire Beauty Awards — Body Care (2026)"
     ],
     "imageOriginal": "https://cdn.sanity.io/images/0vv8moc6/newbeauty/0b159991211375a9344d4364fab29870b2bf7e0e-2400x3000.tif?w=900&fit=max&auto=format",
     "imageLevelled": true
@@ -15161,7 +15058,7 @@
     "region": "US",
     "hasPhoto": true,
     "linkType": "exact",
-    "buyLink": "https://www.walmart.com/ip/Gruns-Immun-12ct/19252450440",
+    "buyLink": "https://go.shopmy.us/p-125530958",
     "awardsWon": [
       "NewBeauty Annual Awards — Best Immune Support Supplement (2026)"
     ],
@@ -15275,28 +15172,6 @@
     "awardsWon": [
       "ELLE UK Future of Beauty Awards — Best Hairdryer (2026)"
     ]
-  },
-  {
-    "id": "prod-682",
-    "slug": "living-proof-moisture-rescue-mask",
-    "brand": "Living Proof",
-    "name": "Moisture Rescue Mask",
-    "price": null,
-    "image": "/cutouts/living-proof-moisture-rescue-mask.webp",
-    "topAward": "ELLE UK Future of Beauty Awards — Best Hair Mask (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "UK",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-101116252",
-    "awardsWon": [
-      "ELLE UK Future of Beauty Awards — Best Hair Mask (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s2944395-main-zoom.jpg",
-    "imageCutout": true
   },
   {
     "id": "prod-683",
@@ -17326,7 +17201,7 @@
     "image": "/cutouts/k18-airwash-dry-shampoo.webp",
     "topAward": "ELLE UK Future of Beauty Awards — Chriselle's Pick (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "UK",
@@ -18893,28 +18768,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-845",
-    "slug": "charlotte-tilbury-charlotte-s-magic-cream",
-    "brand": "Charlotte Tilbury",
-    "name": "Charlotte's Magic Cream",
-    "price": null,
-    "image": "/cutouts/charlotte-tilbury-charlotte-s-magic-cream.webp",
-    "topAward": "ELLE UK Future of Beauty Awards — Best Rich Moisturiser (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "",
-    "year": 2026,
-    "region": "UK",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-104418977",
-    "awardsWon": [
-      "ELLE UK Future of Beauty Awards — Best Rich Moisturiser (2026)"
-    ],
-    "imageOriginal": "https://vader-prod.s3.amazonaws.com/1778497137-MC-50ml.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-846",
     "slug": "d-alba-vita-toning-serum-lotion",
     "brand": "d'Alba",
@@ -19295,28 +19148,6 @@
       "Marie Claire Reader's Choice — Lip Gloss (2026)"
     ],
     "imageOriginal": "https://media.glamour.com/photos/69ab2fedfad480191ac7a0f5/3:4/w_800,c_limit/Fenty%20Beauty%20Gloss%20Bomb%20Universal%20Lip%20Luminizer%20in%20Fu%EF%BF%BD%EF%BF%BDy.jpg",
-    "imageLevelled": true
-  },
-  {
-    "id": "prod-863",
-    "slug": "olive---june-nail-polish",
-    "brand": "Olive & June",
-    "name": "Nail Polish",
-    "price": 10,
-    "image": "/levelled/olive---june-nail-polish.webp",
-    "topAward": "Glamour Beauty Awards — Readers' Choice — Best Nail Polish (2026)",
-    "awardCount": 1,
-    "category": "Nails",
-    "subcategory": "Nail Polish",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-81251635",
-    "awardsWon": [
-      "Glamour Beauty Awards — Readers' Choice — Best Nail Polish (2026)"
-    ],
-    "imageOriginal": "https://media.glamour.com/photos/69b18a46b47af442cda0af35/3:4/w_800,c_limit/OLIVE_JUNE%20(1).jpg",
     "imageLevelled": true
   },
   {
@@ -20530,7 +20361,7 @@
     "image": "/cutouts/k18-hair-triplebright-oxidation-defense-purple-shampoo.webp",
     "topAward": "ELLE UK Future of Beauty Awards — Best for Blondes (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "UK",
@@ -21892,28 +21723,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-980",
-    "slug": "est-e-lauder-double-wear-stay-in-place-makeup",
-    "brand": "Estée Lauder",
-    "name": "Double Wear Stay-In-Place Makeup",
-    "price": null,
-    "image": "/cutouts/est-e-lauder-double-wear-stay-in-place-makeup.webp",
-    "topAward": "ELLE UK Future of Beauty Awards — Bernicia's Pick (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "",
-    "year": 2026,
-    "region": "UK",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-104419065",
-    "awardsWon": [
-      "ELLE UK Future of Beauty Awards — Bernicia's Pick (2026)"
-    ],
-    "imageOriginal": "https://vader-prod.s3.amazonaws.com/1778584669-28189140-b607-4676-9fc2-6acb58428f0d.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-981",
     "slug": "leaders-pdrn-0-5--ampoule-mist",
     "brand": "LEADERS",
@@ -22099,7 +21908,7 @@
     "price": null,
     "image": "/levelled/davines-love-smoothing-lightweight-milk.webp",
     "topAward": "Allure Best of Beauty — Best Straight Hair Leave-In Conditioner (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Hair",
     "subcategory": "",
     "year": 2026,
@@ -22108,7 +21917,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-88322707",
     "awardsWon": [
-      "Allure Best of Beauty — Best Straight Hair Leave-In Conditioner (2026)"
+      "Allure Best of Beauty — Best Straight Hair Leave-In Conditioner (2026)",
+      "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a8a5f45c5273bca4bd47672/1:1/w_1600,c_limit/undefined",
     "imageLevelled": true
@@ -22143,7 +21953,7 @@
     "price": 34,
     "image": "/levelled/victoria-beckham-beauty-satin-kajal-liner.webp",
     "topAward": "ELLE International Beauty Awards — Best Eye Colour (2026)",
-    "awardCount": 3,
+    "awardCount": 4,
     "category": "Makeup",
     "subcategory": "Eyeliner",
     "year": 2026,
@@ -22154,7 +21964,8 @@
     "awardsWon": [
       "ELLE International Beauty Awards — Best Eye Colour (2026)",
       "InStyle Best Beauty Buys — Best Pencil Eyeliner (2025)",
-      "InStyle Best Beauty Buys — Best Pencil Eyeliner (2026)"
+      "InStyle Best Beauty Buys — Best Pencil Eyeliner (2026)",
+      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
     ],
     "imageOriginal": "https://cdn.shopify.com/s/files/1/0250/7587/5874/files/25_VBB_PDP_Packshot_SKL_Cocoa-Pave_Transparent.png?v=1761936036",
     "imageLevelled": true
@@ -22636,7 +22447,7 @@
     "price": 35,
     "image": "/levelled/prada-beauty-pradascope-lash-lengthening-mascara.webp",
     "topAward": "Glamour Beauty Awards — Global Editors — Best Mascara (2026)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Makeup",
     "subcategory": "Mascara",
     "year": 2026,
@@ -22646,7 +22457,8 @@
     "buyLink": "https://go.shopmy.us/p-89618903",
     "awardsWon": [
       "Glamour Beauty Awards — Global Editors — Best Mascara (2026)",
-      "InStyle Best Beauty Buys — Best Lengthening Mascara (2025)"
+      "InStyle Best Beauty Buys — Best Lengthening Mascara (2025)",
+      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
     ],
     "imageOriginal": "https://www.prada.com/content/dam/pradabkg_products/1/1A4/1A4601/2I05FBM01/1A4601_2I05_FBM01_P_ML0085_SLF.jpg",
     "imageLevelled": true
@@ -22969,7 +22781,7 @@
     "price": 34,
     "image": "/levelled/redken-acidic-bonding-concentrate-leave-in-treatment.webp",
     "topAward": "InStyle Best Beauty Buys — Best Leave-In Cream (2025)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Hair",
     "subcategory": "Leave-In",
     "year": 2026,
@@ -22978,7 +22790,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-81020232",
     "awardsWon": [
-      "InStyle Best Beauty Buys — Best Leave-In Cream (2025)"
+      "InStyle Best Beauty Buys — Best Leave-In Cream (2025)",
+      "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://media.ulta.com/i/ulta/2578817?w=900",
     "imageLevelled": true
@@ -24827,7 +24640,7 @@
     "price": 27,
     "image": "/cutouts/mac-cosmetics-powder-kiss-hazy-matte-lipstick.webp",
     "topAward": "Glowpick Awards (2026)",
-    "awardCount": 3,
+    "awardCount": 4,
     "category": "Makeup",
     "subcategory": "Lipstick",
     "year": 2026,
@@ -24838,7 +24651,8 @@
     "awardsWon": [
       "Glowpick Awards (2026)",
       "Cosmopolitan Beauty Awards — Best Matte Lipstick (2026)",
-      "Cosmopolitan Korea Beauty Awards — Best Hard Lip (2026)"
+      "Cosmopolitan Korea Beauty Awards — Best Hard Lip (2026)",
+      "Glowpick Awards (2025)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/cde/cde6ed60-dcb5-11f0-9c5c-cdf30463786b.jpeg",
     "imageCutout": true
@@ -30110,7 +29924,7 @@
     "price": 35,
     "image": "/levelled/charlotte-tilbury-matte-revolution.webp",
     "topAward": "InStyle Best Beauty Buys — Best Lipstick (2025)",
-    "awardCount": 5,
+    "awardCount": 6,
     "category": "Makeup",
     "subcategory": "Lipstick",
     "year": 2026,
@@ -30123,7 +29937,8 @@
       "Glamour Beauty Awards — Readers' Choice — Best Lipstick (2026)",
       "Allure Best of Beauty — Best Matte Lipstick (2025)",
       "InStyle Best Beauty Buys — Best Lipstick (2026)",
-      "Marie Claire Reader's Choice — Lipstick (2026)"
+      "Marie Claire Reader's Choice — Lipstick (2026)",
+      "Marie Claire Beauty Awards — Makeup — Lips (2026)"
     ],
     "imageOriginal": "https://images.ctfassets.net/wlke2cbybljx/6QLItVWaR3INrE5B8MMObK/26b202e539ef21b432b9336e6300c986/039_220108_PILLOW_TALK_PLUMP_P_MATTE_REV_ORIGINAL_OPEN_RJ_2402.png?w=512&h=512&fit=pad&q=80&fm=png",
     "imageLevelled": true
@@ -30163,7 +29978,7 @@
     "price": 85,
     "image": "/cutouts/est-e-lauder-advanced-night-repair-eye-lift---sculpt.webp",
     "topAward": "NewBeauty Annual Awards — Best Firming Eye Cream (2026)",
-    "awardCount": 3,
+    "awardCount": 4,
     "category": "Skincare",
     "subcategory": "Eye Cream",
     "year": 2026,
@@ -30174,7 +29989,8 @@
     "awardsWon": [
       "NewBeauty Annual Awards — Best Firming Eye Cream (2026)",
       "Vogue UK Beauty Awards — Vogue's Breakout Beauty Stars — Winner (2025)",
-      "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Skin (2025)"
+      "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Skin (2025)",
+      "Marie Claire Beauty Awards — Skincare — Eyes (2026)"
     ],
     "imageOriginal": "https://n.nordstrommedia.com/it/f6b0e038-9299-4f2f-8ebf-43f6872812a6.jpeg?w=780&h=1170&crop=pad",
     "imageCutout": true
@@ -30564,7 +30380,7 @@
     "image": "/cutouts/fable---mane-holiroots-hair-oil.webp",
     "topAward": "Allure Best of Beauty — Best Clean Hair-Care (2025)",
     "awardCount": 2,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -32283,28 +32099,6 @@
       "Elle Future of Beauty Awards — Best Self-Tanner (2026)"
     ],
     "imageOriginal": "https://vader-prod.s3.amazonaws.com/product-images/53ec5349-8e9a-4022-bcd0-46d9f88bce4c/b71c0d91-360c-4781-9bc9-80e861326e44.jpg",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-1444",
-    "slug": "knock-melt-in-body-toner",
-    "brand": "Knock",
-    "name": "Melt-In Body Toner",
-    "price": 26,
-    "image": "/cutouts/knock-melt-in-body-toner.webp",
-    "topAward": "Elle Future of Beauty Awards — Best Body Toner (2026)",
-    "awardCount": 1,
-    "category": "Body",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-122225977",
-    "awardsWon": [
-      "Elle Future of Beauty Awards — Best Body Toner (2026)"
-    ],
-    "imageOriginal": "https://vader-prod.s3.amazonaws.com/product-images/3b72f929-5a5e-4d58-bb6f-df3ab4590a84/32439354-5c5f-448d-9a42-6fe5abd7ba01.jpg",
     "imageCutout": true
   },
   {
@@ -37583,30 +37377,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-1679",
-    "slug": "peripera-speedy-skinny-brow-mascara",
-    "brand": "peripera",
-    "name": "Speedy Skinny Brow Mascara",
-    "price": null,
-    "image": "/levelled/peripera-speedy-skinny-brow-mascara.webp",
-    "topAward": "Glowpick Awards (2025)",
-    "awardCount": 3,
-    "category": "Makeup",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-83934462",
-    "awardsWon": [
-      "Glowpick Awards (2025)",
-      "Glowpick Awards (2026)",
-      "Hwahae Beauty Awards (2026)"
-    ],
-    "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/4d0/4d02f970-8516-11ef-8d76-29e896b8f162.jpeg",
-    "imageLevelled": true
-  },
-  {
     "id": "prod-1680",
     "slug": "tag-air-fixing-brow-cara",
     "brand": "TAG",
@@ -39665,7 +39435,7 @@
     "price": null,
     "image": "/cutouts/bioderma-sensibio-h2o.webp",
     "topAward": "Glowpick Awards (2025)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Skincare",
     "subcategory": "",
     "year": 2026,
@@ -39675,7 +39445,8 @@
     "buyLink": "https://go.shopmy.us/p-83357286",
     "awardsWon": [
       "Glowpick Awards (2025)",
-      "Olive Young Awards (2025)"
+      "Olive Young Awards (2025)",
+      "ELLE International Beauty Awards — Best Cleanser (2026)"
     ],
     "imageOriginal": "https://back-ac-prod.bioderma.com/media/catalog/product/cache/b443460c314aa18d2c50e93a48ddeb50/3/0/30c5d09da935f00100bc4f1c55858200203cb418ee331a179f6ff0116baa406a-_7b151402_7d__7b_7d__7b28709a_7d.jpg",
     "imageCutout": true
@@ -39833,7 +39604,7 @@
     "region": "US",
     "hasPhoto": true,
     "linkType": "exact",
-    "buyLink": "https://manyo.us/products/blackhead-pure-cleansing-oil-killpad",
+    "buyLink": "https://go.shopmy.us/p-125531091",
     "awardsWon": [
       "Glowpick Awards (2025)"
     ],
@@ -43338,7 +43109,7 @@
     "price": null,
     "image": "/cutouts/est-e-lauder-double-wear-stay-in-place-makeup--spf10-pa---.webp",
     "topAward": "Glowpick Awards (2025)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Makeup",
     "subcategory": "",
     "year": 2026,
@@ -43348,7 +43119,8 @@
     "buyLink": "https://go.shopmy.us/p-95578453",
     "awardsWon": [
       "Glowpick Awards (2025)",
-      "Allure Best of Beauty — Best Matte Liquid Foundation (2026)"
+      "Allure Best of Beauty — Best Matte Liquid Foundation (2026)",
+      "ELLE UK Future of Beauty Awards — Bernicia's Pick (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/df5/df5ef810-5ff6-11ed-80ed-59b297a1c159.jpeg",
     "imageCutout": true
@@ -47489,28 +47261,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-2119",
-    "slug": "peripera-all-take-mood-palette",
-    "brand": "peripera",
-    "name": "All Take Mood Palette",
-    "price": null,
-    "image": "/cutouts/peripera-all-take-mood-palette.webp",
-    "topAward": "Glowpick Awards (2025)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93195689",
-    "awardsWon": [
-      "Glowpick Awards (2025)"
-    ],
-    "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/cba/cba44e60-4aa8-11f1-b199-c11f03e22822.png",
-    "imageCutout": true
-  },
-  {
     "id": "prod-2120",
     "slug": "merzy-the-first-slim-gel-eyeliner",
     "brand": "merzy",
@@ -51202,10 +50952,10 @@
     "slug": "knock-melt-in-body-toner--pistachio-",
     "brand": "Knock",
     "name": "Melt In Body Toner [Pistachio]",
-    "price": null,
+    "price": 26,
     "image": "/cutouts/knock-melt-in-body-toner--pistachio-.webp",
     "topAward": "Glowpick Awards (2026)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Body",
     "subcategory": "",
     "year": 2026,
@@ -51215,7 +50965,8 @@
     "buyLink": "https://go.shopmy.us/p-104421407",
     "awardsWon": [
       "Glowpick Awards (2026)",
-      "Hwahae Beauty Awards (2026)"
+      "Hwahae Beauty Awards (2026)",
+      "Elle Future of Beauty Awards — Best Body Toner (2026)"
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/e0f/e0f9af70-4cd9-11f1-a59a-6f0f2b976be4.jpeg",
     "imageCutout": true
@@ -52644,28 +52395,6 @@
     ],
     "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/de3/de33d2e0-f933-11ed-b841-2d41fc597225.jpeg",
     "imageLevelled": true
-  },
-  {
-    "id": "prod-2351",
-    "slug": "etude-dr-mascara-fixer-for-perfect-lash",
-    "brand": "ETUDE",
-    "name": "Dr.Mascara Fixer For Perfect Lash",
-    "price": null,
-    "image": "/cutouts/etude-dr-mascara-fixer-for-perfect-lash.webp",
-    "topAward": "Glowpick Awards (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-84130058",
-    "awardsWon": [
-      "Glowpick Awards (2026)"
-    ],
-    "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/d8a/d8aca8a0-17dd-11ef-9548-75194b161adf.jpeg",
-    "imageCutout": true
   },
   {
     "id": "prod-2352",
@@ -56934,7 +56663,7 @@
     "price": 10,
     "image": "/cutouts/olive---june-long-lasting-nail-polish.webp",
     "topAward": "InStyle Best Beauty Buys — Best Nail Polish (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Nails",
     "subcategory": "Nail Polish",
     "year": 2026,
@@ -56943,7 +56672,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-81022967",
     "awardsWon": [
-      "InStyle Best Beauty Buys — Best Nail Polish (2026)"
+      "InStyle Best Beauty Buys — Best Nail Polish (2026)",
+      "Glamour Beauty Awards — Readers' Choice — Best Nail Polish (2026)"
     ],
     "imageOriginal": "https://cdn.shopify.com/s/files/1/2665/7478/files/BlackberryJamLL_5e73b51f-62e2-4208-a533-06e08e9db7c3.png?v=1791290404",
     "imageCutout": true
@@ -57267,7 +56997,7 @@
     "price": 54,
     "image": "/cutouts/sofie-pavitt-face-mandelic-clearing-serum.webp",
     "topAward": "InStyle Best Beauty Buys — Best Balancing Serum (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Skincare",
     "subcategory": "Balancing Serum",
     "year": 2026,
@@ -57276,7 +57006,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-77358334",
     "awardsWon": [
-      "InStyle Best Beauty Buys — Best Balancing Serum (2026)"
+      "InStyle Best Beauty Buys — Best Balancing Serum (2026)",
+      "Marie Claire Beauty Awards — Skincare — Acne (2026)"
     ],
     "imageOriginal": "https://www.sofiepavittface.com/cdn/shop/files/SPF_DTC_PDP_Mandelic.png?v=1774372343",
     "imageCutout": true
@@ -57645,7 +57376,7 @@
     "price": 21,
     "image": "/cutouts/nexxus-air-shape-texture-spray.webp",
     "topAward": "Cosmopolitan Beauty Awards — Best Texturizing Spray (2026)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Hair",
     "subcategory": "Texture Spray",
     "year": 2026,
@@ -57655,7 +57386,8 @@
     "buyLink": "https://go.shopmy.us/p-122127069",
     "awardsWon": [
       "Cosmopolitan Beauty Awards — Best Texturizing Spray (2026)",
-      "InStyle Best Beauty Buys — Best Texture Spray (2026)"
+      "InStyle Best Beauty Buys — Best Texture Spray (2026)",
+      "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://target.scene7.com/is/image/Target/GUEST_7afea5a0-4e7c-4d19-b668-e493d63a5427",
     "imageCutout": true
@@ -58312,7 +58044,7 @@
     "image": "/cutouts/not-your-mother-s-curl-talk-lasting-definition-flash-freeze-gel.webp",
     "topAward": "Cosmopolitan Readers Choice — Best Styler for Curls (2026)",
     "awardCount": 1,
-    "category": "Tools & Devices",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -58334,7 +58066,7 @@
     "image": "/cutouts/dae-cactus-fruit-3-in-1-styling-cream.webp",
     "topAward": "Cosmopolitan Readers Choice — Best Styling Cream (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -58641,7 +58373,7 @@
     "price": 249.99,
     "image": "/levelled/shark-silkipro-straight-wet-to-dry-straightener---rapid-blow-dryer.webp",
     "topAward": "Marie Claire Prix d'Excellence — US Winner – Beauty Tool (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Tools & Devices",
     "subcategory": "Hair Tool",
     "year": 2026,
@@ -58650,7 +58382,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-82586179",
     "awardsWon": [
-      "Marie Claire Prix d'Excellence — US Winner – Beauty Tool (2026)"
+      "Marie Claire Prix d'Excellence — US Winner – Beauty Tool (2026)",
+      "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://assets.sharkninja.com/image/upload/f_auto/q_auto/SharkNinja-NA/HT400PU_01.jpg",
     "imageLevelled": true
@@ -59359,28 +59092,6 @@
       "InStyle Best Beauty Buys — Best Multitasking Palette (2026)"
     ],
     "imageOriginal": "https://media.ulta.com/i/ulta/2643046?w=500&h=500",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-2653",
-    "slug": "sheamoisture-silk-press-in-a-bottle-prep-cream",
-    "brand": "SheaMoisture",
-    "name": "Silk Press In A Bottle Prep Cream",
-    "price": 14,
-    "image": "/cutouts/sheamoisture-silk-press-in-a-bottle-prep-cream.webp",
-    "topAward": "InStyle Best Beauty Buys — Best Heat Protectant Cream (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "Heat Protectant Cream",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-88567780",
-    "awardsWon": [
-      "InStyle Best Beauty Buys — Best Heat Protectant Cream (2026)"
-    ],
-    "imageOriginal": "https://m.media-amazon.com/images/I/71AZe0tqtCL._SL1500_.jpg",
     "imageCutout": true
   },
   {
@@ -61286,28 +60997,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-2738",
-    "slug": "medicube-age-r-booster-pro-2",
-    "brand": "medicube",
-    "name": "AGE-R Booster Pro",
-    "price": null,
-    "image": "/cutouts/medicube-age-r-booster-pro-2.webp",
-    "topAward": "Glowpick Awards (2025)",
-    "awardCount": 1,
-    "category": "Tools & Devices",
-    "subcategory": "Skin Tool",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-91829587",
-    "awardsWon": [
-      "Glowpick Awards (2025)"
-    ],
-    "imageOriginal": "https://use-image.oliveyoung.com/images/prd/temp-107c0714-4dcb-46d2-bd18-e30b6fd05549/thumbnail/80ac96ee-6771-4e2b-9138-893b62b41b8a.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-2739",
     "slug": "vussen-new-28-extra-whitening-paste",
     "brand": "VUSSEN",
@@ -62413,7 +62102,7 @@
     "price": 15.99,
     "image": "/cutouts/sheamoisture-silk-press-in-a-bottle.webp",
     "topAward": "Marie Claire Prix d'Excellence — US Winner – Hair Care (2026)",
-    "awardCount": 3,
+    "awardCount": 4,
     "category": "Hair",
     "subcategory": "Heat Protectant",
     "year": 2026,
@@ -62424,7 +62113,8 @@
     "awardsWon": [
       "Marie Claire Prix d'Excellence — US Winner – Hair Care (2026)",
       "NewBeauty Annual Awards — Best At-Home Silk Press Treatment (2026)",
-      "Elle Future of Beauty Awards — Best Smoothing Treatment for Curly Hair (2026)"
+      "Elle Future of Beauty Awards — Best Smoothing Treatment for Curly Hair (2026)",
+      "InStyle Best Beauty Buys — Best Heat Protectant Cream (2026)"
     ],
     "imageOriginal": "https://cdn.sanity.io/images/0vv8moc6/newbeauty/1b76e8a444e9ba6d14e4b94fee29e589812df96f-3000x3000.tif?w=900&fit=max&auto=format",
     "imageCutout": true
@@ -64741,7 +64431,7 @@
     "price": null,
     "image": "/cutouts/makeup-by-mario-ethereal-eyes-eyeshadow-palette--the-original.webp",
     "topAward": "Allure Best of Beauty — Best 12-Pan Eye Shadow Palette (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Makeup",
     "subcategory": "",
     "year": 2026,
@@ -64750,7 +64440,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-88310160",
     "awardsWon": [
-      "Allure Best of Beauty — Best 12-Pan Eye Shadow Palette (2026)"
+      "Allure Best of Beauty — Best 12-Pan Eye Shadow Palette (2026)",
+      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a984c1b6d2eea79274108a9/1:1/w_1600,c_limit/undefined",
     "imageCutout": true
@@ -65636,29 +65327,6 @@
       "NewBeauty Annual Awards — Best Soothing Cream for Irritated Skin (2026)"
     ],
     "imageOriginal": "https://cdn.sanity.io/images/0vv8moc6/newbeauty/37ba4cd1aa4b0dc34294f54489cc4ff2616f4951-2500x2500.tif?w=900&fit=max&auto=format",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-2933",
-    "slug": "mac-cosmetics-powder-kiss-lipstick",
-    "brand": "MAC Cosmetics",
-    "name": "Powder Kiss Lipstick",
-    "price": null,
-    "image": "/cutouts/mac-cosmetics-powder-kiss-lipstick.webp",
-    "topAward": "Glowpick Awards (2025)",
-    "awardCount": 2,
-    "category": "Makeup",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-83758109",
-    "awardsWon": [
-      "Glowpick Awards (2025)",
-      "Glowpick Awards (2026)"
-    ],
-    "imageOriginal": "https://dn5hzapyfrpio.cloudfront.net/product/8a5/8a5777f0-1816-11ef-a8b5-9f06ceab0c30.jpeg",
     "imageCutout": true
   },
   {
@@ -67512,7 +67180,7 @@
     "price": null,
     "image": "/cutouts/cetaphil-nourishing-oil-to-foam-cleanser.webp",
     "topAward": "Allure Best of Beauty — Steals (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Skincare",
     "subcategory": "",
     "year": 2026,
@@ -67521,7 +67189,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-88968577",
     "awardsWon": [
-      "Allure Best of Beauty — Steals (2026)"
+      "Allure Best of Beauty — Steals (2026)",
+      "Marie Claire Beauty Awards — Drugstore (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a8e4dccda6b919cdb9a1430/1:1/w_1600,c_limit/undefined",
     "imageCutout": true
@@ -67821,7 +67490,7 @@
     "price": null,
     "image": "/cutouts/jennifer-behr-tortoise-amira-jaw-clip.webp",
     "topAward": "Allure Best of Beauty — Best Hair Splurges (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Tools & Devices",
     "subcategory": "",
     "year": 2026,
@@ -67830,7 +67499,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-89539884",
     "awardsWon": [
-      "Allure Best of Beauty — Best Hair Splurges (2026)"
+      "Allure Best of Beauty — Best Hair Splurges (2026)",
+      "Allure Best of Beauty — Best Splurge Hair Care & Accessories (2025)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a8e06c4da6b919cdb9a1262/1:1/w_1600,c_limit/undefined",
     "imageCutout": true
@@ -69551,7 +69221,7 @@
     "price": 24,
     "image": "/levelled/stila-cosmetics-stay-all-day--waterproof-liquid-eye-liner.webp",
     "topAward": "InStyle Best Beauty Buys — Best Liquid Eyeliner (2025)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Makeup",
     "subcategory": "Eyeliner",
     "year": 2026,
@@ -69561,7 +69231,8 @@
     "buyLink": "https://go.shopmy.us/p-77807999",
     "awardsWon": [
       "InStyle Best Beauty Buys — Best Liquid Eyeliner (2025)",
-      "Cosmopolitan Beauty Awards — Best Liquid Eyeliner (2026)"
+      "Cosmopolitan Beauty Awards — Best Liquid Eyeliner (2026)",
+      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
     ],
     "imageOriginal": "https://vader-prod.s3.amazonaws.com/product-images/bebb0724-d171-45fd-b2b3-0075585e20e3/5e3294d0-20dd-41db-aa41-62040504081e.jpg",
     "imageLevelled": true
@@ -72182,7 +71853,7 @@
     "price": null,
     "image": "/cutouts/bobbi-brown-cosmetics-long-wear-cream-eyeshadow-stick.webp",
     "topAward": "Allure Best of Beauty — Best Matte Eye Shadow Stick (2026)",
-    "awardCount": 2,
+    "awardCount": 3,
     "category": "Makeup",
     "subcategory": "",
     "year": 2026,
@@ -72192,7 +71863,8 @@
     "buyLink": "https://go.shopmy.us/p-88310336",
     "awardsWon": [
       "Allure Best of Beauty — Best Matte Eye Shadow Stick (2026)",
-      "NewBeauty Readers Choice — Favorite Eyeshadow (2026)"
+      "NewBeauty Readers Choice — Favorite Eyeshadow (2026)",
+      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a984f25d202f4dd607f48e0/1:1/w_1600,c_limit/undefined",
     "imageCutout": true
@@ -73756,7 +73428,7 @@
     "image": "/levelled/squigs-gooseberry-delight-hydrating-shampoo-and-conditioner-with-shineshield-com.webp",
     "topAward": "Allure Best of Beauty — Best Clean Hair-Care (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -74219,7 +73891,7 @@
     "price": null,
     "image": "/levelled/charlotte-tilbury-airbrush-flawless-setting-spray.webp",
     "topAward": "Allure Best of Beauty — Best Dewy Setting Spray (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Makeup",
     "subcategory": "",
     "year": 2026,
@@ -74228,7 +73900,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-88318495",
     "awardsWon": [
-      "Allure Best of Beauty — Best Dewy Setting Spray (2026)"
+      "Allure Best of Beauty — Best Dewy Setting Spray (2026)",
+      "ELLE International Beauty Awards — Best Skin Finish (2026)"
     ],
     "imageOriginal": "https://media.allure.com/photos/6a88a7600d790e406622429d/1:1/w_1600,c_limit/undefined",
     "imageLevelled": true
@@ -74704,7 +74377,7 @@
     "image": "/levelled/lolavie-exfoliate---detox-scalp-shampoo.webp",
     "topAward": "Allure Best of Beauty — Best Clean Hair-Care (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -75587,7 +75260,7 @@
     "image": "/levelled/cerave-gentle-hydrating-shampoo.webp",
     "topAward": "Allure Best of Beauty — Hair (2025)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -76593,28 +76266,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3426",
-    "slug": "higherdose-red-light-shower-filter",
-    "brand": "Higherdose",
-    "name": "Red Light Shower Filter",
-    "price": null,
-    "image": "/cutouts/higherdose-red-light-shower-filter.webp",
-    "topAward": "Harper's Bazaar Hair Awards — Tools and Style Extenders (2026)",
-    "awardCount": 1,
-    "category": "Tools & Devices",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-122233272",
-    "awardsWon": [
-      "Harper's Bazaar Hair Awards — Tools and Style Extenders (2026)"
-    ],
-    "imageOriginal": "https://vader-prod.s3.amazonaws.com/1770412797-screenshot-2026-02-06-at-4-19-39-pm-69865af06675d.png",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3427",
     "slug": "sisley-paris-hair-rituel-le-parfum",
     "brand": "Sisley Paris",
@@ -76767,26 +76418,6 @@
     ],
     "imageOriginal": "https://vader-prod.s3.amazonaws.com/1769495874-61xpexCVd5L.jpg",
     "imageCutout": true
-  },
-  {
-    "id": "prod-3434",
-    "slug": "bumble-and-bumble-thickening-high-drama-styling-hair-foam-for-thinning-hair",
-    "brand": "Bumble and bumble",
-    "name": "Thickening High Drama Styling Hair Foam for Thinning Hair",
-    "price": null,
-    "image": "https://vader-prod.s3.amazonaws.com/1770413084-bumble-and-bumble-69865bf03f777.png",
-    "topAward": "Harper's Bazaar Hair Awards — Super Stylers and Serums (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94240619",
-    "awardsWon": [
-      "Harper's Bazaar Hair Awards — Super Stylers and Serums (2026)"
-    ]
   },
   {
     "id": "prod-3435",
@@ -76971,7 +76602,7 @@
     "price": null,
     "image": "/cutouts/living-proof-living-proof-moisture-rescue-hair-barrier-mask.webp",
     "topAward": "Harper's Bazaar Hair Awards — Shower Repair (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Hair",
     "subcategory": "",
     "year": 2026,
@@ -76980,7 +76611,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-94240336",
     "awardsWon": [
-      "Harper's Bazaar Hair Awards — Shower Repair (2026)"
+      "Harper's Bazaar Hair Awards — Shower Repair (2026)",
+      "ELLE UK Future of Beauty Awards — Best Hair Mask (2026)"
     ],
     "imageOriginal": "https://vader-prod.s3.amazonaws.com/1770663951-s2944395-main-zoom-698a300688f18.jpg",
     "imageCutout": true
@@ -77786,50 +77418,6 @@
     "imageLevelled": true
   },
   {
-    "id": "prod-3480",
-    "slug": "charlotte-tilbury-airbrush-flawless-finish-setting-spray",
-    "brand": "Charlotte Tilbury",
-    "name": "Airbrush Flawless Finish Setting Spray",
-    "price": null,
-    "image": "/cutouts/charlotte-tilbury-airbrush-flawless-finish-setting-spray.webp",
-    "topAward": "ELLE International Beauty Awards — Best Skin Finish (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "",
-    "year": 2026,
-    "region": "International",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-122233477",
-    "awardsWon": [
-      "ELLE International Beauty Awards — Best Skin Finish (2026)"
-    ],
-    "imageOriginal": "https://images.ctfassets.net/wlke2cbybljx/23p4TKjqpeC3zePOLb2HpY/8f458a41d1c2e7549a59796ad7d658f7/Updated_Settng_Spray.png?bg=rgb%3Affffff&fm=png",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-3481",
-    "slug": "sisley-sisle-a-l-int-gral-anti--ge-longevity-essential-serum",
-    "brand": "Sisley",
-    "name": "Sisleÿa L'Intégral Anti-Âge Longevity Essential Serum",
-    "price": null,
-    "image": "/cutouts/sisley-sisle-a-l-int-gral-anti--ge-longevity-essential-serum.webp",
-    "topAward": "ELLE International Beauty Awards — Best Youth Care (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "",
-    "year": 2026,
-    "region": "International",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94945828",
-    "awardsWon": [
-      "ELLE International Beauty Awards — Best Youth Care (2026)"
-    ],
-    "imageOriginal": "https://www.sisley-paris.com/dw/image/v2/BCXZ_PRD/on/demandware.static/-/Sites-masterCatalog_Sisley/en_US/dwc2c820ad/images/large/150700_01.jpg?sw=1000&sh=1000&q=80",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3482",
     "slug": "aveda-miraculous-oil",
     "brand": "Aveda",
@@ -77934,26 +77522,6 @@
     ],
     "imageOriginal": "http://rahua.com/cdn/shop/files/Aloe_Toner_Packshot.png?v=1790694419",
     "imageCutout": true
-  },
-  {
-    "id": "prod-3487",
-    "slug": "bioderma-sensibio-h2o-2",
-    "brand": "BIODERMA",
-    "name": "Sensibio H2O",
-    "price": null,
-    "image": "https://back-ac-prod.bioderma.com/media/catalog/product/cache/b443460c314aa18d2c50e93a48ddeb50/3/0/30c5d09da935f00100bc4f1c55858200203cb418ee331a179f6ff0116baa406a-_7b151402_7d__7b_7d__7b28709a_7d.jpg",
-    "topAward": "ELLE International Beauty Awards — Best Cleanser (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "",
-    "year": 2026,
-    "region": "International",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-83357286",
-    "awardsWon": [
-      "ELLE International Beauty Awards — Best Cleanser (2026)"
-    ]
   },
   {
     "id": "prod-3488",
@@ -78206,7 +77774,7 @@
     "price": 690,
     "image": "/cutouts/sisley-paris-sisle-a-l-integral-anti-age-longevity-essential-serum.webp",
     "topAward": "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Skin (2025)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Skincare",
     "subcategory": "Serum",
     "year": 2026,
@@ -78215,7 +77783,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-81541627",
     "awardsWon": [
-      "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Skin (2025)"
+      "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Skin (2025)",
+      "ELLE International Beauty Awards — Best Youth Care (2026)"
     ],
     "imageOriginal": "https://vader-prod.s3.amazonaws.com/1756230523-nm-5071473-100000-m-68adf36a59249.jpg",
     "imageCutout": true
@@ -78779,28 +78348,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3525",
-    "slug": "est-e-lauder-advanced-night-repair-eye-lift---sculpt-eye-cream",
-    "brand": "Estée Lauder",
-    "name": "Advanced Night Repair Eye Lift + Sculpt Eye Cream",
-    "price": null,
-    "image": "/cutouts/est-e-lauder-advanced-night-repair-eye-lift---sculpt-eye-cream.webp",
-    "topAward": "Marie Claire Beauty Awards — Skincare — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93528737",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Skincare — Eyes (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s2900322-main-zoom.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3526",
     "slug": "lawless-forget-the-filler-overnight-lip-plumping-mask",
     "brand": "LAWLESS",
@@ -79280,28 +78827,6 @@
       "Marie Claire Beauty Awards — Skincare — Sun (2026)"
     ],
     "imageOriginal": "https://www.sephora.com/productimages/sku/s2935641-main-zoom.jpg",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-3548",
-    "slug": "sofie-pavitt-face-mandelic-acid-exfoliating---clearing-serum",
-    "brand": "Sofie Pavitt Face",
-    "name": "Mandelic Acid Exfoliating & Clearing Serum",
-    "price": null,
-    "image": "/cutouts/sofie-pavitt-face-mandelic-acid-exfoliating---clearing-serum.webp",
-    "topAward": "Marie Claire Beauty Awards — Skincare — Acne (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "Acne",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93529662",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Skincare — Acne (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s2836583-main-zoom.jpg",
     "imageCutout": true
   },
   {
@@ -79791,28 +79316,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3571",
-    "slug": "davines-love-smoothing-lightweight-milk-for-frizzy-hair",
-    "brand": "Davines",
-    "name": "Love Smoothing Lightweight Milk for Frizzy Hair",
-    "price": null,
-    "image": "/cutouts/davines-love-smoothing-lightweight-milk-for-frizzy-hair.webp",
-    "topAward": "Marie Claire Beauty Awards — Hair Care (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-122233754",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Hair Care (2026)"
-    ],
-    "imageOriginal": "https://m.media-amazon.com/images/I/51jB+bHp+sL._SL1500_.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3572",
     "slug": "maria-nila-gloss-coat-leave-in-anti-frizz-treatment",
     "brand": "Maria Nila",
@@ -79962,28 +79465,6 @@
       "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://target.scene7.com/is/image/Target/GUEST_3f9dce31-e91d-45e2-a3bf-8358e53d6cb0",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-3579",
-    "slug": "redken-acidic-bonding-concentrate-leave-in-treatment-for-hair-repair",
-    "brand": "Redken",
-    "name": "Acidic Bonding Concentrate Leave-In Treatment for Hair Repair",
-    "price": null,
-    "image": "/cutouts/redken-acidic-bonding-concentrate-leave-in-treatment-for-hair-repair.webp",
-    "topAward": "Marie Claire Beauty Awards — Hair Care (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93685866",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Hair Care (2026)"
-    ],
-    "imageOriginal": "https://media.ulta.com/i/ulta/2578817?w=1200&h=1200",
     "imageCutout": true
   },
   {
@@ -80139,28 +79620,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3587",
-    "slug": "shark-beauty-shark-silkipro-trade--straight-wet-to-dry-straightener---rapid-blow",
-    "brand": "Shark Beauty",
-    "name": "Shark Silkipro&trade; Straight Wet to Dry Straightener + Rapid Blow Dryer",
-    "price": null,
-    "image": "/levelled/shark-beauty-shark-silkipro-trade--straight-wet-to-dry-straightener---rapid-blow.webp",
-    "topAward": "Marie Claire Beauty Awards — Hair Care (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94236040",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Hair Care (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s3024817-main-zoom.jpg",
-    "imageLevelled": true
-  },
-  {
     "id": "prod-3588",
     "slug": "chris-mcmillan-the-glassy-smooth-hair-oil",
     "brand": "Chris McMillan",
@@ -80202,28 +79661,6 @@
       "Marie Claire Beauty Awards — Hair Care (2026)"
     ],
     "imageOriginal": "https://www.sephora.com/productimages/sku/s2854222-main-zoom.jpg",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-3590",
-    "slug": "crown-affair-the-overnight-repair-serum",
-    "brand": "Crown Affair",
-    "name": "The Overnight Repair Serum",
-    "price": null,
-    "image": "/cutouts/crown-affair-the-overnight-repair-serum.webp",
-    "topAward": "Marie Claire Beauty Awards — Hair Care (2026)",
-    "awardCount": 1,
-    "category": "Hair",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93699185",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Hair Care (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s2894426-main-zoom.jpg",
     "imageCutout": true
   },
   {
@@ -80301,7 +79738,7 @@
     "price": 275,
     "image": "/levelled/braun-skin-i-expert-smart-ipl-device.webp",
     "topAward": "Glamour Beauty Awards — Wellness — Best At-Home Laser Hair Removal (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Tools & Devices",
     "subcategory": "Skin Tool",
     "year": 2026,
@@ -80310,32 +79747,11 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-78490258",
     "awardsWon": [
-      "Glamour Beauty Awards — Wellness — Best At-Home Laser Hair Removal (2026)"
+      "Glamour Beauty Awards — Wellness — Best At-Home Laser Hair Removal (2026)",
+      "Marie Claire Beauty Awards — Body Care (2026)"
     ],
     "imageOriginal": "https://images.ctfassets.net/smfll8aurav0/2qUep0rtRqmvs8osBPXK3U/95383bfad97e57641864f483315fed74/PL7387_PI_128139679_copy_133213254.jpeg",
     "imageLevelled": true
-  },
-  {
-    "id": "prod-3595",
-    "slug": "beautyblender-original-pink-makeup-sponge",
-    "brand": "Beautyblender",
-    "name": "Original Pink Makeup Sponge",
-    "price": null,
-    "image": "/cutouts/beautyblender-original-pink-makeup-sponge.webp",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Complexion (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Complexion",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94685672",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Complexion (2026)"
-    ],
-    "imageOriginal": "https://m.media-amazon.com/images/I/811Q3OCgnjL._SL1500_.jpg",
-    "imageCutout": true
   },
   {
     "id": "prod-3596",
@@ -80512,26 +79928,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3604",
-    "slug": "victoria-beckham-satin-kajal-liner",
-    "brand": "Victoria Beckham",
-    "name": "Satin Kajal Liner",
-    "price": null,
-    "image": "http://bluemercury.com/cdn/shop/files/variant_images-size-NavyNoirPave-810021284699-1_grande.jpg?v=1787114584",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94234413",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
-    ]
-  },
-  {
     "id": "prod-3605",
     "slug": "sarah-creal-face-flex-color-corrector-instant-under-eye-brightener",
     "brand": "Sarah Creal",
@@ -80683,28 +80079,6 @@
       "Marie Claire Beauty Awards — Makeup — Complexion (2026)"
     ],
     "imageOriginal": "https://www.sephora.com/productimages/sku/s2431864-main-zoom.jpg",
-    "imageCutout": true
-  },
-  {
-    "id": "prod-3612",
-    "slug": "makeup-by-mario-ethereal-eyes-trade--eyeshadow-palette",
-    "brand": "Makeup by Mario",
-    "name": "Ethereal Eyes&trade; Eyeshadow Palette",
-    "price": null,
-    "image": "/cutouts/makeup-by-mario-ethereal-eyes-trade--eyeshadow-palette.webp",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93699908",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s2599660-main-zoom.jpg",
     "imageCutout": true
   },
   {
@@ -80929,28 +80303,6 @@
     "imageLevelled": true
   },
   {
-    "id": "prod-3623",
-    "slug": "charlotte-tilbury-matte-revolution-hydrating-lipstick",
-    "brand": "Charlotte Tilbury",
-    "name": "Matte Revolution Hydrating Lipstick",
-    "price": null,
-    "image": "/levelled/charlotte-tilbury-matte-revolution-hydrating-lipstick.webp",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Lips (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Lips",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-95580626",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Lips (2026)"
-    ],
-    "imageOriginal": "https://www.sephora.com/productimages/sku/s2736098-main-zoom.jpg",
-    "imageLevelled": true
-  },
-  {
     "id": "prod-3624",
     "slug": "tarte-maracuja-juicy-lip-gloss",
     "brand": "Tarte",
@@ -81149,28 +80501,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3633",
-    "slug": "braun-skin-i-middot-expert-smart-ipl",
-    "brand": "Braun",
-    "name": "Skin I&middot;expert Smart IPL",
-    "price": null,
-    "image": "/cutouts/braun-skin-i-middot-expert-smart-ipl.webp",
-    "topAward": "Marie Claire Beauty Awards — Body Care (2026)",
-    "awardCount": 1,
-    "category": "Body",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-122233849",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Body Care (2026)"
-    ],
-    "imageOriginal": "https://images.ctfassets.net/smfll8aurav0/2qUep0rtRqmvs8osBPXK3U/f555fb999a312a17321265239135d989/Vogue_New.jpg",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3634",
     "slug": "sliick-pro-wax-warmer",
     "brand": "Sliick",
@@ -81279,26 +80609,6 @@
     ],
     "imageOriginal": "https://www.sephora.com/productimages/sku/s2797801-main-zoom.jpg",
     "imageCutout": true
-  },
-  {
-    "id": "prod-3639",
-    "slug": "prada-pradascope-lash-lifting---lengthening-mascara",
-    "brand": "Prada",
-    "name": "Pradascope Lash Lifting & Lengthening Mascara",
-    "price": null,
-    "image": "https://n.nordstrommedia.com/it/c99681b6-e7be-4495-b270-4e27c7f95582.jpeg",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93700412",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
-    ]
   },
   {
     "id": "prod-3640",
@@ -81441,7 +80751,7 @@
     "image": "/cutouts/catrice-cosmetics-hd-liquid-coverage-foundation.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81484,7 +80794,7 @@
     "price": null,
     "image": "/cutouts/higherdose-red-light-shower-filter---polished-brass.webp",
     "topAward": "Marie Claire Beauty Awards — Body Care (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Body",
     "subcategory": "",
     "year": 2026,
@@ -81493,7 +80803,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-94234887",
     "awardsWon": [
-      "Marie Claire Beauty Awards — Body Care (2026)"
+      "Marie Claire Beauty Awards — Body Care (2026)",
+      "Harper's Bazaar Hair Awards — Tools and Style Extenders (2026)"
     ],
     "imageOriginal": "https://media.ulta.com/i/ulta/2660266?w=1200&h=1200",
     "imageCutout": true
@@ -81529,7 +80840,7 @@
     "image": "/cutouts/physicians-formula-murumuru-butter-bronzer.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81543,28 +80854,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3651",
-    "slug": "cetaphil-nourishing-oil-to-foam-cleanser-face",
-    "brand": "Cetaphil",
-    "name": "Nourishing Oil to Foam Cleanser Face",
-    "price": null,
-    "image": "/cutouts/cetaphil-nourishing-oil-to-foam-cleanser-face.webp",
-    "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93686301",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Drugstore (2026)"
-    ],
-    "imageOriginal": "https://media.ulta.com/i/ulta/2640165?w=1200&h=1200",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3652",
     "slug": "l-or-al-paris-elvive-glycolic-gloss-shine-boosting-conditioner",
     "brand": "L'Oréal Paris",
@@ -81573,7 +80862,7 @@
     "image": "/cutouts/l-or-al-paris-elvive-glycolic-gloss-shine-boosting-conditioner.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81595,7 +80884,7 @@
     "image": "https://media.ulta.com/i/ulta/77016442?w=1200&h=1200",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81657,7 +80946,7 @@
     "image": "https://media.ulta.com/i/ulta/2649193?w=1200&h=1200",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81677,7 +80966,7 @@
     "image": "https://target.scene7.com/is/image/Target/GUEST_7e94f2f2-9694-48a8-af7f-b4f095b963e2",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81719,7 +81008,7 @@
     "image": "/cutouts/carol-s-daughter-goddess-strength-7-oil-blend-hair---scalp-oil.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81741,7 +81030,7 @@
     "image": "/cutouts/-honey-deep-moist-shampoo.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Hair",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -81861,30 +81150,6 @@
     ],
     "imageOriginal": "https://media.ulta.com/i/ulta/77010187?w=1200&h=1200",
     "imageCutout": true
-  },
-  {
-    "id": "prod-3666",
-    "slug": "olive---june-gel-mani-system",
-    "brand": "Olive & June",
-    "name": "Gel Mani System",
-    "price": null,
-    "image": "/levelled/olive---june-gel-mani-system.webp",
-    "topAward": "Marie Claire Beauty Awards — Nails (2026)",
-    "awardCount": 1,
-    "category": "Nails",
-    "subcategory": "",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94235131",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Nails (2026)"
-    ],
-    "imageSource": "image-search",
-    "imageResolvedFrom": "oliveandjune.com",
-    "imageOriginal": "https://oliveandjune.com/cdn/shop/files/Gel-System-Flat-Lay_500x.png?v=1753919591",
-    "imageLevelled": true
   },
   {
     "id": "prod-3667",
@@ -82258,28 +81523,6 @@
     "imageCutout": true
   },
   {
-    "id": "prod-3684",
-    "slug": "--plated---reg--skin-science-intense-serum",
-    "brand": "( plated )&reg; Skin Science",
-    "name": "Intense Serum",
-    "price": null,
-    "image": "/cutouts/--plated---reg--skin-science-intense-serum.webp",
-    "topAward": "Marie Claire Beauty Awards — Skincare — Serums (2026)",
-    "awardCount": 1,
-    "category": "Skincare",
-    "subcategory": "Serums",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-94754283",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Skincare — Serums (2026)"
-    ],
-    "imageOriginal": "http://platedskinscience.com/cdn/shop/files/plated_INTENSE_Serum_Feb26_FINAL.png?v=1785436418&width=2048",
-    "imageCutout": true
-  },
-  {
     "id": "prod-3685",
     "slug": "toty-reversa-retinol-serum",
     "brand": "toty",
@@ -82505,7 +81748,7 @@
     "price": null,
     "image": "/cutouts/bumble-and-bumble-thickening-high-drama-styling-foam.webp",
     "topAward": "Marie Claire Beauty Awards — Hair Care (2026)",
-    "awardCount": 1,
+    "awardCount": 2,
     "category": "Hair",
     "subcategory": "",
     "year": 2026,
@@ -82514,7 +81757,8 @@
     "linkType": "exact",
     "buyLink": "https://go.shopmy.us/p-93686873",
     "awardsWon": [
-      "Marie Claire Beauty Awards — Hair Care (2026)"
+      "Marie Claire Beauty Awards — Hair Care (2026)",
+      "Harper's Bazaar Hair Awards — Super Stylers and Serums (2026)"
     ],
     "imageOriginal": "https://media.ulta.com/i/ulta/2650359?w=1200&h=1200",
     "imageCutout": true
@@ -82584,26 +81828,6 @@
     ],
     "imageOriginal": "http://bluemercury.com/cdn/shop/files/variant_images-size-Translucent-194250047493-1_grande.jpg?v=1775496724",
     "imageCutout": true
-  },
-  {
-    "id": "prod-3699",
-    "slug": "urban-decay-cosmetics-tube-job-lash-augmenting-tubing-mascara",
-    "brand": "Urban Decay Cosmetics",
-    "name": "Tube Job Lash Augmenting Tubing Mascara",
-    "price": null,
-    "image": "https://media.ulta.com/i/ulta/2649985?w=1200&h=1200",
-    "topAward": "Marie Claire Beauty Awards — Makeup — Eyes (2026)",
-    "awardCount": 1,
-    "category": "Makeup",
-    "subcategory": "Eyes",
-    "year": 2026,
-    "region": "US",
-    "hasPhoto": true,
-    "linkType": "exact",
-    "buyLink": "https://go.shopmy.us/p-93700659",
-    "awardsWon": [
-      "Marie Claire Beauty Awards — Makeup — Eyes (2026)"
-    ]
   },
   {
     "id": "prod-3700",
@@ -82680,7 +81904,7 @@
     "image": "/cutouts/covergirl-trublend-skin-enhancer-baked-luminous-blush.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -82702,7 +81926,7 @@
     "image": "/cutouts/kimchi-chic-beauty-give-me-grip-makeup-primer.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 1,
-    "category": "Skincare",
+    "category": "Makeup",
     "subcategory": "",
     "year": 2026,
     "region": "US",
@@ -82768,8 +81992,8 @@
     "image": "/cutouts/tangle-teezer-the-complete-carebrush-for-fine-hair---radiant-teal.webp",
     "topAward": "Marie Claire Beauty Awards — Drugstore (2026)",
     "awardCount": 2,
-    "category": "Skincare",
-    "subcategory": "",
+    "category": "Tools & Devices",
+    "subcategory": "Hair Tool",
     "year": 2026,
     "region": "US",
     "hasPhoto": true,
