@@ -1,4 +1,11 @@
 {
  "_README": "Products scripts/check-prices.mjs must never list on /sale, keyed by slug -> reason. Not for size differences: a different size of the same product is fine (Sascha, 2026-10-12).",
- "exclude": {}
+ "exclude": {
+  "silver-mirror-signature-facial-mask": "Price read from the wrong listing: Silver Mirror Everyday Cream Moisturizer, Cleanser, Serum (Facial Mask) (multi-product Amazon listing; $27.60 may be another item or size). Pulled with Sascha's OK 2026-12-30.",
+  "mnqa-butter--cloud-sealing-water": "Price read from the wrong listing: Heat & UV Protection Hair Spray 100ml (a different MNQA product). Pulled with Sascha's OK 2026-12-30.",
+  "apr-s-gel-couleur": "Price read from the wrong listing: Oh For Shore 293 – Blush Nude Gel Nail Color (one shade vs the award price (likely a set)). Pulled with Sascha's OK 2026-12-30.",
+  "cerave-oil-control-balancing-shampoo---conditioner": "Price read from the wrong listing: Oil Control Balancing Shampoo (shampoo alone vs shampoo + conditioner). Pulled with Sascha's OK 2026-12-30.",
+  "kiss-falscara-studio-lash-extension-kit": "Price read from the wrong listing: Petite Dainty Falscara Studio Lash Extension Kit (a smaller variant). Pulled with Sascha's OK 2026-12-30.",
+  "lisa-eldridge-pinpoint-concealer-micro-correcting-pencil": "Price read from the wrong listing: Pinpoint Concealer Pencil ($74 award price looks like a set or other currency). Pulled with Sascha's OK 2026-12-30."
+ }
 }

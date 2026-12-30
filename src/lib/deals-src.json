@@ -3,54 +3,6 @@
  "generated": "2026-12-30",
  "items": [
   {
-   "productId": "mnqa-butter--cloud-sealing-water",
-   "brand": "MNQA",
-   "product": "Butter+ Cloud Sealing Water",
-   "retailer": "other",
-   "was": 36,
-   "now": 12,
-   "percentOff": 67,
-   "url": "https://go.shopmy.us/p-122225951",
-   "size": "100ml",
-   "listing": "Heat & UV Protection Hair Spray 100ml | MNQA"
-  },
-  {
-   "productId": "silver-mirror-signature-facial-mask",
-   "brand": "Silver Mirror",
-   "product": "Signature Facial Mask",
-   "retailer": "amazon",
-   "was": 69,
-   "now": 27.6,
-   "percentOff": 60,
-   "url": "https://go.shopmy.us/p-122233810",
-   "size": null,
-   "listing": "Amazon.com: Silver Mirror Everyday Cream Moisturizer, Cleanser, Serum (Facial Mask) : Beauty & Personal Care"
-  },
-  {
-   "productId": "apr-s-gel-couleur",
-   "brand": "Aprés",
-   "product": "Gel Couleur",
-   "retailer": "other",
-   "was": 35,
-   "now": 14.99,
-   "percentOff": 57,
-   "url": "https://go.shopmy.us/p-122210596",
-   "size": null,
-   "listing": "Oh For Shore 293 – Blush Nude Gel Nail Color, Gel Polish"
-  },
-  {
-   "productId": "lisa-eldridge-pinpoint-concealer-micro-correcting-pencil",
-   "brand": "Lisa Eldridge",
-   "product": "Pinpoint Concealer Micro Correcting Pencil",
-   "retailer": "other",
-   "was": 74,
-   "now": 34,
-   "percentOff": 54,
-   "url": "https://go.shopmy.us/p-122224422",
-   "size": null,
-   "listing": "Pinpoint® Concealer Pencil | Lisa Eldridge Beauty"
-  },
-  {
    "productId": "aprilskin-carrotene-ipmp-clearing-solution",
    "brand": "Aprilskin",
    "product": "Carrotene IPMP Clearing Solution",
@@ -85,18 +37,6 @@
    "url": "https://go.shopmy.us/p-80382851",
    "size": null,
    "listing": "Dream Cream Hydrating Anti-Aging Night Cream for Sensitive Skin - Onekind"
-  },
-  {
-   "productId": "kiss-falscara-studio-lash-extension-kit",
-   "brand": "KISS",
-   "product": "Falscara Studio Lash Extension Kit",
-   "retailer": "ulta",
-   "was": 30.99,
-   "now": 15.49,
-   "percentOff": 50,
-   "url": "https://go.shopmy.us/p-78566291",
-   "size": null,
-   "listing": "Petite Dainty Falscara Studio Lash Extension Kit - Kiss"
   },
   {
    "productId": "cosrx-the-ceramide-skin-barrier-moisturizer",
@@ -145,18 +85,6 @@
    "url": "https://go.shopmy.us/p-78566332",
    "size": null,
    "listing": "Looks So Natural Lash Shy, Multipack - Kiss"
-  },
-  {
-   "productId": "cerave-oil-control-balancing-shampoo---conditioner",
-   "brand": "CeraVe",
-   "product": "Oil Control Balancing Shampoo & Conditioner",
-   "retailer": "ulta",
-   "was": 8.97,
-   "now": 5.49,
-   "percentOff": 39,
-   "url": "https://go.shopmy.us/p-82386824",
-   "size": null,
-   "listing": "Oil Control Balancing Shampoo - CeraVe"
   },
   {
    "productId": "the-doux-one-love-co-wash-16-oz-",
