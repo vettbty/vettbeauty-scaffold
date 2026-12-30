@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { getProducts, getShoppable } from '@/lib/data';
 import { priceLabel, formatPrice } from '@/lib/format';
 import { saleFor } from '@/lib/sale';
+import { retailLabel } from '@/lib/retail-label';
 import SaveButton from '@/components/SaveButton';
 import { CATEGORIES, OTHER, slugify } from '@/lib/taxonomy';
 import { descriptionFor } from '@/lib/descriptions';
@@ -79,6 +80,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const showingRetail = !!product.retail && (!product.price || product.retail.at === 'Olive Young');
   // On /sale today: quote the sale price here too, with the award price struck.
   const deal = saleFor(product.slug);
+  const retailAt = retailLabel(product.retail, product.brand);
   const categoryKey = CATEGORIES.find(c => c.label === product.category)?.key ?? slugify(product.category);
 
   const parsedAwards = product.awardsWon.map(parseAward);
@@ -245,7 +247,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 ) : (priceLabel(product) ?? 'Price unavailable')}
                 {!deal && showingRetail && product.retail && (
                   <span className="block text-[11px] font-normal text-charcoal-light mt-0.5">
-                    {product.retail.at ? `at ${product.retail.at} · ` : ''}checked {new Date(product.retail.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}
+                    {retailAt ? `at ${retailAt} · ` : ''}checked {new Date(product.retail.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}
                   </span>
                 )}
               </span>
@@ -357,7 +359,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 <p className="text-sm text-charcoal-light">
                   {deal
                     ? `${formatPrice(deal.now)} (was ${formatPrice(deal.was)})${deal.retailer ? ` at ${deal.retailer}` : ''}`
-                    : priceLabel(product) ? `${priceLabel(product)}${showingRetail && product.retail?.at ? ` at ${product.retail.at}` : ''}` : 'Price varies by retailer'}
+                    : priceLabel(product) ? `${priceLabel(product)}${showingRetail && retailAt ? ` at ${retailAt}` : ''}` : 'Price varies by retailer'}
                 </p>
               </div>
               <a
