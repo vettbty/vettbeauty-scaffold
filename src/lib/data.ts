@@ -3,6 +3,7 @@ import { supabaseFetch } from './supabase-fetch';
 import { subcategoryFor } from './taxonomy';
 import { consensusCount } from './consensus';
 import retailPricesJson from './retail-prices.json';
+import overridesJson from './data-overrides.json';
 
 export interface Product {
   id: string;
@@ -123,6 +124,11 @@ function columnsOnly(row: SiteProductRow): Partial<Product> {
   return out as Partial<Product>;
 }
 
+const RETIRED = new Set<string>([
+  ...overridesJson.drops.map(d => d.slug),
+  ...overridesJson.merges.map(m => m.drop),
+]);
+
 async function readCatalogue(): Promise<Product[]> {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
@@ -163,7 +169,10 @@ async function readCatalogue(): Promise<Product[]> {
       console.warn('[data] site_products is empty — using bundled JSON');
       return productsJson as Product[];
     }
-    return rows;
+    // The sync never deletes, so a duplicate merged away in data-overrides.json
+    // keeps its old row in site_products and would still be listed. Leave out
+    // every slug the overrides drop or merge away.
+    return rows.filter(r => !RETIRED.has(r.slug));
   } catch (err) {
     console.warn('[data] catalogue load threw — using bundled JSON:', (err as Error)?.message ?? String(err));
     return productsJson as Product[];
