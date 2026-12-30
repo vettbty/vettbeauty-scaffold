@@ -18,6 +18,12 @@ type Sort = 'auto' | 'relevance' | 'awards' | 'price-asc' | 'price-desc' | 'name
 // Accepted values for the sort= and min= URL parameters; anything else is ignored.
 const SORTS: Sort[] = ['auto', 'relevance', 'awards', 'price-asc', 'price-desc', 'name', 'brand'];
 const MIN_AWARDS = [1, 2, 3, 5];
+// Tiles rendered per batch. Search and filters still run over the whole
+// catalogue; only the grid is drawn in batches, so a phone parses and hydrates
+// 48 tiles on load instead of all ~3,750. More are added as the reader nears
+// the end of the grid (or taps "Show more").
+const BATCH = 48;
+const SHOWN_KEY = 'browse-shown';
 
 export default function Home() {
   const [activeFilter, setActiveFilter] = useState<string>('all');
@@ -181,6 +187,57 @@ export default function Home() {
       }
     });
   }, [base, activeCategory, activeSubLabel, effectiveSort, scores]);
+
+  // How many of filteredProducts the grid draws. Resets to one batch when the
+  // filters change; remembered per filter set for this tab, so the back button
+  // from a product page returns to a grid as long as the one that was left.
+  const filterKey = [searchQuery.trim(), activeFilter, activeSub, brandQuery.trim(), selectedSources.join(','), sourceMode, effectiveSort, selectedYear, minAwards].join('|');
+  // The browser restores scroll before the restored batches render, so the
+  // scroll position saved on a tile tap is re-applied once they have.
+  const [shown, setShown] = useState(BATCH);
+  const pendingScroll = useRef<{ y: number; shown: number } | null>(null);
+  /* eslint-disable react-hooks/set-state-in-effect */
+  useEffect(() => {
+    if (!hydrated) return;
+    let n = BATCH;
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(SHOWN_KEY) ?? 'null');
+      if (saved?.key === filterKey) {
+        if (saved.shown > BATCH) n = saved.shown;
+        if (typeof saved.y === 'number') pendingScroll.current = { y: saved.y, shown: n };
+      }
+    } catch {}
+    setShown(n);
+  }, [hydrated, filterKey]);
+  /* eslint-enable react-hooks/set-state-in-effect */
+  useEffect(() => {
+    if (!hydrated) return;
+    // Wait for the commit that has drawn the restored batches.
+    if (pendingScroll.current && shown >= pendingScroll.current.shown) {
+      window.scrollTo(0, pendingScroll.current.y);
+      pendingScroll.current = null;
+    }
+    try { sessionStorage.setItem(SHOWN_KEY, JSON.stringify({ key: filterKey, shown })); } catch {}
+  }, [hydrated, filterKey, shown]);
+  const rememberScroll = () => {
+    try { sessionStorage.setItem(SHOWN_KEY, JSON.stringify({ key: filterKey, shown, y: window.scrollY })); } catch {}
+  };
+  const visibleProducts = filteredProducts.slice(0, shown);
+  const hasMore = shown < filteredProducts.length;
+  const showMore = () => setShown(s => s + BATCH);
+
+  // Load the next batch while the end of the grid is still ~2 screens away.
+  // Re-created after each batch so a sentinel that is still in range fires again.
+  const sentinelRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = sentinelRef.current;
+    if (!el || !hasMore || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) showMore();
+    }, { rootMargin: '0px 0px 1500px 0px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [hasMore, shown]);
 
   const suggestions = useMemo(() => (searching ? suggest(products2026, searchQuery) : []), [searching, searchQuery]);
 
@@ -456,11 +513,21 @@ export default function Home() {
 
       {/* 2-column grid, no gaps */}
       <div ref={gridRef} className="max-w-6xl mx-auto px-4 pb-10">
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-px bg-cream-dark">
-          {filteredProducts.map(product => (
+        <div onClickCapture={rememberScroll} className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-px bg-cream-dark">
+          {visibleProducts.map(product => (
             <Tile key={product.id} product={product} label={labelFor(product)} />
           ))}
         </div>
+        {hasMore && (
+          <div ref={sentinelRef} className="text-center pt-6">
+            <button onClick={showMore} className="px-4 py-2 rounded-full bg-cream-dark text-xs font-medium text-charcoal hover:bg-warm-beige/30">
+              Show more
+            </button>
+            <p className="text-[11px] text-charcoal-light mt-2">
+              Showing {visibleProducts.length.toLocaleString()} of {filteredProducts.length.toLocaleString()}
+            </p>
+          </div>
+        )}
         {filteredProducts.length === 0 && (
           <div className="text-center py-12">
             <p className="text-sm text-charcoal mb-1">
