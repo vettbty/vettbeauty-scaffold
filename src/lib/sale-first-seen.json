@@ -261,10 +261,6 @@
    "since": "2026-12-27",
    "price": 5.49
   },
-  "cosrx-the-ceramide-skin-barrier-moisturizer": {
-   "since": "2026-12-29",
-   "price": 11.5
-  },
   "alumiermd-hydrarescue-biocellulose-mask": {
    "since": "2026-12-30",
    "price": 68
@@ -304,6 +300,10 @@
   "belnu-chai-fleur-eau-de-parfum": {
    "since": "2026-12-30",
    "price": 136
+  },
+  "gr-ns-imm-n": {
+   "since": "2026-12-30",
+   "price": 23.99
   }
  }
 }
