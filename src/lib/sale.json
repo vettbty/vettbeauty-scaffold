@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "items": [
+  {
+   "brand": "MNQA",
+   "product": "Butter+ Cloud Sealing Water",
+   "retailer": "Other",
+   "was": 36,
+   "now": 12,
+   "percentOff": 67,
+   "url": "https://go.shopmy.us/p-122225951",
+   "size": "100ml",
+   "slug": "mnqa-butter--cloud-sealing-water",
+   "image": "/cutouts/mnqa-butter--cloud-sealing-water.webp",
+   "imageCutout": true,
+   "topAward": "Elle Future of Beauty Awards — Best Heat Protectant (2026)",
+   "category": "Hair",
+   "subcategory": "",
+   "awardCount": 1,
+   "awardsWon": [
+    "Elle Future of Beauty Awards — Best Heat Protectant (2026)"
+   ]
+  },
   {
    "brand": "Silver Mirror",
    "product": "Signature Facial Mask",
@@ -8,7 +28,7 @@
    "was": 69,
    "now": 27.6,
    "percentOff": 60,
-   "url": "https://www.amazon.com/dp/B0DT9Z7CGT?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122233810",
    "size": null,
    "slug": "silver-mirror-signature-facial-mask",
    "image": "/levelled/silver-mirror-signature-facial-mask.webp",
@@ -22,13 +42,54 @@
    ]
   },
   {
+   "brand": "Aprés",
+   "product": "Gel Couleur",
+   "retailer": "Other",
+   "was": 35,
+   "now": 14.99,
+   "percentOff": 57,
+   "url": "https://go.shopmy.us/p-122210596",
+   "size": null,
+   "slug": "apr-s-gel-couleur",
+   "image": "/cutouts/apr-s-gel-couleur.webp",
+   "imageCutout": true,
+   "topAward": "Allure Best of Beauty — Best At-Home Gel Polish (2025)",
+   "category": "Nails",
+   "subcategory": "",
+   "awardCount": 2,
+   "awardsWon": [
+    "Allure Best of Beauty — Best At-Home Gel Polish (2025)",
+    "InStyle Best Beauty Buys — Best Gel Polish (2025)"
+   ]
+  },
+  {
+   "brand": "Lisa Eldridge",
+   "product": "Pinpoint Concealer Micro Correcting Pencil",
+   "retailer": "Other",
+   "was": 74,
+   "now": 34,
+   "percentOff": 54,
+   "url": "https://go.shopmy.us/p-122224422",
+   "size": null,
+   "slug": "lisa-eldridge-pinpoint-concealer-micro-correcting-pencil",
+   "image": "/levelled/lisa-eldridge-pinpoint-concealer-micro-correcting-pencil.webp",
+   "imageCutout": false,
+   "topAward": "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)",
+   "category": "Makeup",
+   "subcategory": "Concealer",
+   "awardCount": 1,
+   "awardsWon": [
+    "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)"
+   ]
+  },
+  {
    "brand": "Aprilskin",
    "product": "Carrotene IPMP Clearing Solution",
    "retailer": "Amazon",
    "was": 15,
    "now": 7.4,
    "percentOff": 51,
-   "url": "https://www.amazon.com/dp/B0B565BHXK?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-104421491",
    "size": null,
    "slug": "aprilskin-carrotene-ipmp-clearing-solution",
    "image": "/cutouts/aprilskin-carrotene-ipmp-clearing-solution.webp",
@@ -148,7 +209,7 @@
    "was": 32,
    "now": 16.28,
    "percentOff": 49,
-   "url": "https://www.amazon.com/dp/B0F3CF8FL5?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122231926",
    "size": null,
    "slug": "goodal-green-tangerine-niacinamide-10--serum",
    "image": "/cutouts/goodal-green-tangerine-niacinamide-10--serum.webp",
@@ -202,13 +263,33 @@
    ]
   },
   {
+   "brand": "The Doux",
+   "product": "One Love Co-Wash 16 oz.",
+   "retailer": "Other",
+   "was": 24,
+   "now": 14.99,
+   "percentOff": 38,
+   "url": "https://go.shopmy.us/p-122225252",
+   "size": null,
+   "slug": "the-doux-one-love-co-wash-16-oz-",
+   "image": "/cutouts/the-doux-one-love-co-wash-16-oz-.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Co-Wash (2026)",
+   "category": "Hair",
+   "subcategory": "Shampoo",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Co-Wash (2026)"
+   ]
+  },
+  {
    "brand": "Clio Cosmetics",
    "product": "Kill Cover Mesh Glow Essential Cushion",
    "retailer": "Amazon",
    "was": 29,
    "now": 18.38,
    "percentOff": 37,
-   "url": "https://www.amazon.com/dp/B0FT28XTZ1?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122232088",
    "size": null,
    "slug": "clio-cosmetics-kill-cover-mesh-glow-essential-cushion",
    "image": "/cutouts/clio-cosmetics-kill-cover-mesh-glow-essential-cushion.webp",
@@ -239,6 +320,26 @@
    "awardCount": 1,
    "awardsWon": [
     "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)"
+   ]
+  },
+  {
+   "brand": "Quickies",
+   "product": "Press-On Nails",
+   "retailer": "Other",
+   "was": 23,
+   "now": 15,
+   "percentOff": 35,
+   "url": "https://go.shopmy.us/p-122225790",
+   "size": null,
+   "slug": "quickies-press-on-nails",
+   "image": "/cutouts/quickies-press-on-nails.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Press-Ons (2026)",
+   "category": "Nails",
+   "subcategory": "Press-On Nails",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Press-Ons (2026)"
    ]
   },
   {
@@ -403,13 +504,73 @@
    ]
   },
   {
+   "brand": "AlumierMD",
+   "product": "HydraRescue BioCellulose Mask",
+   "retailer": "Other",
+   "was": 90,
+   "now": 68,
+   "percentOff": 24,
+   "url": "https://go.shopmy.us/p-122223888",
+   "size": null,
+   "slug": "alumiermd-hydrarescue-biocellulose-mask",
+   "image": "/cutouts/alumiermd-hydrarescue-biocellulose-mask.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Annual Awards — Best Post-Procedure Mask (2026)",
+   "category": "Skincare",
+   "subcategory": "Mask",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Post-Procedure Mask (2026)"
+   ]
+  },
+  {
+   "brand": "Mantle",
+   "product": "The Dream Mask",
+   "retailer": "Other",
+   "was": 79,
+   "now": 63,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-122231606",
+   "size": null,
+   "slug": "mantle-the-dream-mask",
+   "image": "/levelled/mantle-the-dream-mask.webp",
+   "imageCutout": false,
+   "topAward": "NewBeauty Annual Awards — Best Nighttime Face Mask (2026)",
+   "category": "Skincare",
+   "subcategory": "Mask",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Nighttime Face Mask (2026)"
+   ]
+  },
+  {
+   "brand": "Belnu",
+   "product": "Chai Fleur Eau de Parfum",
+   "retailer": "Other",
+   "was": 170,
+   "now": 136,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-122232452",
+   "size": null,
+   "slug": "belnu-chai-fleur-eau-de-parfum",
+   "image": "/cutouts/belnu-chai-fleur-eau-de-parfum.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Niche Perfume (2026)",
+   "category": "Fragrance",
+   "subcategory": "Eau de Parfum",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Niche Perfume (2026)"
+   ]
+  },
+  {
    "brand": "ELASTEN",
    "product": "ELASTEN",
    "retailer": "Amazon",
    "was": 100,
    "now": 79.99,
    "percentOff": 20,
-   "url": "https://www.amazon.com/dp/B00FGIL23K?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122223669",
    "size": null,
    "slug": "elasten-elasten",
    "image": "/cutouts/elasten-elasten.webp",
@@ -420,6 +581,26 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Annual Awards — Best Collagen Supplement (2026)"
+   ]
+  },
+  {
+   "brand": "Aprés Nail",
+   "product": "Bare Gel-X",
+   "retailer": "Other",
+   "was": 120,
+   "now": 99.99,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-122230849",
+   "size": null,
+   "slug": "apr-s-nail-bare-gel-x",
+   "image": "/cutouts/apr-s-nail-bare-gel-x.webp",
+   "imageCutout": true,
+   "topAward": "InStyle Best Beauty Buys — Best Gel Extensions (2026)",
+   "category": "Nails",
+   "subcategory": "Gel Extensions",
+   "awardCount": 1,
+   "awardsWon": [
+    "InStyle Best Beauty Buys — Best Gel Extensions (2026)"
    ]
   },
   {
@@ -449,7 +630,7 @@
    "was": 8,
    "now": 6.61,
    "percentOff": 17,
-   "url": "https://www.amazon.com/dp/B0BM2LD4WY?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122213448",
    "size": null,
    "slug": "baby-tress-edge-styler",
    "image": "/levelled/baby-tress-edge-styler.webp",
@@ -469,7 +650,7 @@
    "was": 14,
    "now": 11.72,
    "percentOff": 16,
-   "url": "https://www.amazon.com/dp/B0BJMTLFLS?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122225124",
    "size": null,
    "slug": "flamingo-tweezers",
    "image": "/cutouts/flamingo-tweezers.webp",
@@ -483,13 +664,33 @@
    ]
   },
   {
+   "brand": "Team Dr Joseph",
+   "product": "Golden Glow Body Oil",
+   "retailer": "Other",
+   "was": 59,
+   "now": 49.9,
+   "percentOff": 15,
+   "url": "https://go.shopmy.us/p-122230565",
+   "size": null,
+   "slug": "team-dr-joseph-golden-glow-body-oil",
+   "image": "/levelled/team-dr-joseph-golden-glow-body-oil.webp",
+   "imageCutout": false,
+   "topAward": "InStyle Best Beauty Buys — Best Body Shimmer (2026)",
+   "category": "Body",
+   "subcategory": "Body Shimmer",
+   "awardCount": 1,
+   "awardsWon": [
+    "InStyle Best Beauty Buys — Best Body Shimmer (2026)"
+   ]
+  },
+  {
    "brand": "Crest",
    "product": "3D Whitestrips Professional Effects",
    "retailer": "Amazon",
    "was": 39,
    "now": 32.99,
    "percentOff": 15,
-   "url": "https://www.amazon.com/dp/B00AHAWWO0?tag=vettbeauty-20",
+   "url": "https://go.shopmy.us/p-122232535",
    "size": null,
    "slug": "crest-3d-whitestrips-professional-effects",
    "image": "/cutouts/crest-3d-whitestrips-professional-effects.webp",
