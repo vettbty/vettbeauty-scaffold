@@ -20,6 +20,7 @@ export interface WinnerCard {
   award: string;
   price: string | null;
   buyLink: string;
+  consensus: number; // distinct editorial publications (consensus.ts)
 }
 
 export interface WinnerList {
@@ -78,12 +79,20 @@ export default function LatestWinners({ lists }: { lists: WinnerList[] }) {
                       loading={i === 0 && j < 2 ? 'eager' : 'lazy'}
                       fetchPriority={i === 0 && j === 0 ? 'high' : undefined}
                     />
+                    {p.consensus > 1 && (
+                      <span className={`absolute top-2 right-2 consensus-badge ${p.consensus >= 3 ? 'consensus-high' : ''} text-[11px] w-6 h-6`} aria-hidden="true">
+                        {p.consensus}
+                      </span>
+                    )}
                   </div>
                   {p.award && (
                     <span className="text-[10px] font-semibold uppercase microcap text-gold line-clamp-1">{p.award}</span>
                   )}
                   <span className="text-xs text-charcoal-light">{p.brand}</span>
                   <span className="text-sm font-semibold text-charcoal leading-snug line-clamp-2">{p.name}</span>
+                  {p.consensus > 1 && (
+                    <span className="text-[11px] text-charcoal-light">Awarded by {p.consensus} publications</span>
+                  )}
                 </Link>
                 <a
                   href={p.buyLink}

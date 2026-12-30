@@ -54,6 +54,7 @@ export default async function Home() {
           award: (awardIn(p) ?? '').split(' — ').slice(1).join(' — ').replace(/\s*\(\d{4}\)\s*$/, ''),
           price: priceLabel(p),
           buyLink: p.buyLink,
+          consensus: p.consensusCount,
         }));
       const d = new Date(Date.parse(prog.announcedDate!));
       const date = /^\d/.test(prog.announcedDate!)
@@ -63,6 +64,9 @@ export default async function Home() {
     })
     .filter(l => l.items.length >= 4)
     .slice(0, LATEST_LISTS);
+
+  // The consensus strip names every scored publication.
+  const publicationNames = publications.map(p => p.title).sort((a, b) => a.localeCompare(b)).join(', ');
 
   const pubHref = (slugs: string[]) => `/browse?pub=${slugs.join(',')}`;
 
@@ -87,9 +91,22 @@ export default async function Home() {
         {/* 1. Newest award winners, shoppable (layout A, 2026-12-19) */}
         <section className="pt-5 sm:pt-12">
                     <h1 className="font-serif text-[28px] sm:text-5xl font-bold text-charcoal leading-tight">This season&rsquo;s award winners</h1>
-          <p className="text-sm sm:text-[15px] leading-[1.5] text-charcoal-light mt-1.5 mb-4">
+          <p className="text-sm sm:text-[15px] leading-[1.5] text-charcoal-light mt-1.5 mb-3">
             Every product won a named award from a major beauty publication.
           </p>
+          {/* The consensus score, said up front: it is the site's one ranking
+              and what no single publication's list can give (review,
+              2026-12-30: "make VETT's independent award consensus more
+              prominent on the homepage"). Names come from consensus.ts via
+              getPublications(), so the list cannot drift from the score. */}
+          <div className="bg-white rounded-xl px-3.5 py-3 mb-4">
+            <p className="eyebrow text-[11px] text-gold mb-1">The Vett consensus score</p>
+            <p className="text-xs sm:text-sm leading-[1.5] text-charcoal-light">
+              The number on each product counts how many of {publications.length} independent publications awarded it:{' '}
+              {publicationNames}. Winners are ranked by it.{' '}
+              <Link href="/about#how-the-score-works" className="text-gold hover:text-gold-dark font-medium whitespace-nowrap">How it works →</Link>
+            </p>
+          </div>
           <LatestWinners lists={latest} />
           <p className="text-xs text-charcoal-light mt-4">
             Or <Link href="/browse" className="text-gold hover:text-gold-dark font-medium">browse all {shoppable.length.toLocaleString()} winners →</Link>

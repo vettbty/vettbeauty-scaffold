@@ -40,7 +40,7 @@ export default function AboutPage() {
             score &mdash; the only ranking we apply.
           </p>
 
-          <h2 className="font-serif text-xl text-charcoal pt-6">How the score works</h2>
+          <h2 id="how-the-score-works" className="font-serif text-xl text-charcoal pt-6 scroll-mt-4">How the score works</h2>
           <p>
             It counts <strong>publications</strong>, not award programs &mdash; a product
             winning two Allure programs still counts Allure once. Marie Claire&rsquo;s French
