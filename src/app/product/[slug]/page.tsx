@@ -7,6 +7,7 @@ import SaveButton from '@/components/SaveButton';
 import { CATEGORIES, OTHER, slugify } from '@/lib/taxonomy';
 import { descriptionFor } from '@/lib/descriptions';
 import { CONSUMER_PLATFORMS, publicationOf } from '@/lib/consensus';
+import { awardSource, sourceHost } from '@/lib/award-sources';
 import AffiliateNote from '@/components/AffiliateNote';
 
 // Every product page is prerendered at build and refreshed daily.
@@ -64,6 +65,45 @@ function parseAward(awardStr: string) {
   };
 }
 
+/* One publication's row on a product page: its name, then each award it gave
+   as a link to the publication's own winners page, newest first. Awards with
+   no recorded page stay plain text. The mechanism note (Korean rankings) is
+   said once per row. */
+type AwardEntry = { source: string; category: string; year: number; url: string | null };
+function AwardRowItem({ pub, awards }: { pub: string; awards: AwardEntry[] }) {
+  const note = awards.map(a => AWARD_MECHANISM[a.source]).find(Boolean);
+  const seen = new Set<string>();
+  const items = [...awards]
+    .sort((a, b) => b.year - a.year)
+    .filter(a => { const k = `${a.year}|${a.category}|${a.url}`; if (seen.has(k)) return false; seen.add(k); return true; });
+  return (
+    <li className="py-2.5">
+      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+        <span className="text-sm font-semibold text-charcoal">{pub}</span>
+        {note && <span className="text-xs italic text-charcoal-light/80">{note}</span>}
+      </div>
+      <ul className="mt-1 space-y-0.5">
+        {items.map(a => {
+          // "Allure Best of Beauty 2026 · Base": the programme and year say which
+          // list the link opens; the category says where on it.
+          const label = `${a.source} ${a.year}${a.category ? ` · ${a.category}` : ''}`;
+          return (
+            <li key={`${a.year}|${a.category}|${a.source}`} className="text-xs text-charcoal-light">
+              {a.url ? (
+                <a href={a.url} target="_blank" rel="noopener noreferrer" className="underline decoration-cream-dark underline-offset-2 hover:text-charcoal hover:decoration-charcoal">
+                  {label}
+                  <span className="sr-only"> (opens the winners list on {sourceHost(a.url)})</span>
+                  <span aria-hidden="true"> ↗</span>
+                </a>
+              ) : label}
+            </li>
+          );
+        })}
+      </ul>
+    </li>
+  );
+}
+
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const product = await getProduct(slug);
@@ -87,6 +127,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     return {
       ...parsedAwards[i],
       pub,
+      // The publication's own winners page (src/lib/award-sources.ts).
+      url: awardSource(raw),
       isConsumer: pub !== null && (CONSUMER_PLATFORMS as readonly string[]).includes(pub),
     };
   });
@@ -281,31 +323,20 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
-      {/* Awards, grouped by publication: one hairline row per publication with
-          its years and categories inline, and a platform's mechanism note said
-          once. Editorial awards first; Korean consumer rankings, which are
+      {/* Awards, grouped by publication: one hairline row per publication, each
+          award under it linked to the publication's own winners page, and a
+          platform's mechanism note said once. Editorial awards first; Korean consumer rankings, which are
           shown but never scored, in their own list. */}
       <section className="bg-white border-t border-cream-dark">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
           {editorialAwards.length > 0 && (
             <section>
-              <h2 className="eyebrow text-base text-gold mb-3">Editorial awards</h2>
+              <h2 className="eyebrow text-base text-gold mb-1">Editorial awards</h2>
+              <p className="text-xs text-charcoal-light mb-3">Each award links to the publication&apos;s own winners list.</p>
               <ul className="divide-y divide-cream-dark border-t border-b border-cream-dark">
-                {groupBy(editorialAwards).map(([pub, awards]) => {
-                  const note = awards.map(a => AWARD_MECHANISM[a.source]).find(Boolean);
-                  return (
-                    <li key={pub} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-2.5">
-                      <span className="text-sm font-semibold text-charcoal">{pub}</span>
-                      <span className="text-xs text-charcoal-light">
-                        {[...new Set(awards.map(a => a.year))].sort((a, b) => b - a).join(' · ')}
-                      </span>
-                      <span className="text-xs text-charcoal-light">
-                        {[...new Set(awards.map(a => a.category).filter(Boolean))].join(' · ')}
-                      </span>
-                      {note && <span className="text-xs italic text-charcoal-light/80">{note}</span>}
-                    </li>
-                  );
-                })}
+                {groupBy(editorialAwards).map(([pub, awards]) => (
+                  <AwardRowItem key={pub} pub={pub} awards={awards} />
+                ))}
               </ul>
             </section>
           )}
@@ -314,21 +345,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <section>
               <h2 className="eyebrow text-base text-gold mb-3">Korean rankings</h2>
               <ul className="divide-y divide-cream-dark border-t border-b border-cream-dark">
-                {groupBy(consumerAwards).map(([pub, awards]) => {
-                  const note = awards.map(a => AWARD_MECHANISM[a.source]).find(Boolean);
-                  return (
-                    <li key={pub} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-2.5">
-                      <span className="text-sm font-semibold text-charcoal">{pub}</span>
-                      <span className="text-xs text-charcoal-light">
-                        {[...new Set(awards.map(a => a.year))].sort((a, b) => b - a).join(' · ')}
-                      </span>
-                      <span className="text-xs text-charcoal-light">
-                        {[...new Set(awards.map(a => a.category).filter(Boolean))].join(' · ')}
-                      </span>
-                      {note && <span className="text-xs italic text-charcoal-light/80">{note}</span>}
-                    </li>
-                  );
-                })}
+                {groupBy(consumerAwards).map(([pub, awards]) => (
+                  <AwardRowItem key={pub} pub={pub} awards={awards} />
+                ))}
               </ul>
             </section>
           )}
