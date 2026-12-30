@@ -30,7 +30,7 @@ const products = JSON.parse(fs.readFileSync('src/lib/products.json', 'utf-8'));
 const bySlug = new Map(products.map(p => [p.slug, p]));
 const font = fs.readFileSync('src/app/fonts/Playfair-SemiBold.ttf').toString('base64');
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const titleCase = s => s.replace(/\b([a-z])/g, m => m.toUpperCase());
+const titleCase = s => s.replace(/(^|[\s/-])(\p{Ll})/gu, (m, a, c) => a + c.toUpperCase());
 
 function load(slug) {
   const p = bySlug.get(slug);
