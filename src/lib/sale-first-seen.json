@@ -1,10 +1,6 @@
 {
  "_README": "First date each product (by slug) was seen discounted, and the price then. scripts/check-prices.mjs drops rows older than MAX_SALE_DAYS. Do not delete: without it every everyday-low price returns as a new sale.",
  "seen": {
-  "it-s-a-10-haircare-clear-miracle-leave-in": {
-   "since": "2026-08-24",
-   "price": 11
-  },
   "aveeno-daily-moisturizing-lotion": {
    "since": "2026-11-23",
    "price": 7.79
@@ -169,37 +165,13 @@
    "since": "2026-10-31",
    "price": 14.11
   },
-  "revair-micro-edge-styler": {
-   "since": "2026-10-25",
-   "price": 69
-  },
   "essence-makeup-the-slim-stick": {
    "since": "2026-11-02",
    "price": 2.49
   },
-  "cosrx-the-ceramide-skin-barrier-moisturizer": {
-   "since": "2026-11-23",
-   "price": 13.8
-  },
-  "ulike-air-10": {
-   "since": "2026-11-23",
-   "price": 244.3
-  },
   "panasonic-portable-cordless-water-flosser": {
    "since": "2026-11-23",
    "price": 39.99
-  },
-  "onekind-dream-cream-nighttime-moisturizer": {
-   "since": "2026-11-23",
-   "price": 26
-  },
-  "lolavie-restorative-conditioner": {
-   "since": "2026-11-23",
-   "price": 22.4
-  },
-  "cosrx-pdrn-exosome-skinplaning-glaze-mask": {
-   "since": "2026-11-23",
-   "price": 12.75
   },
   "kiss-falscara-studio-lash-extension-kit": {
    "since": "2026-12-19",
@@ -208,10 +180,6 @@
   "kiss-looks-so-natural-lashes": {
    "since": "2026-12-19",
    "price": 6.49
-  },
-  "morphe-signature-lip-pencil": {
-   "since": "2026-11-30",
-   "price": 4.9
   },
   "dphue-gloss-": {
    "since": "2026-12-19",
@@ -237,10 +205,6 @@
    "since": "2026-12-19",
    "price": 6.61
   },
-  "paul-mitchell-tea-tree-special-detox-foaming-salt-scrub": {
-   "since": "2026-12-19",
-   "price": 25.6
-  },
   "silver-mirror-signature-facial-mask": {
    "since": "2026-12-19",
    "price": 27.6
@@ -249,9 +213,57 @@
    "since": "2026-12-19",
    "price": 100
   },
-  "lolavie-exfoliate---detox-scalp-shampoo": {
-   "since": "2026-12-19",
+  "ulta-beauty-collection-dual-ended-finishing-powder-brush-144": {
+   "since": "2026-12-25",
+   "price": 14
+  },
+  "ulta-beauty-collection-too-cheeky-lip---cheek-color-stick": {
+   "since": "2026-12-25",
+   "price": 9.1
+  },
+  "dyson-supersonic-travel-hair-dryer": {
+   "since": "2026-12-25",
+   "price": 249.99
+  },
+  "vacation-orange-gel-e-spf-30-sunscreen-gel": {
+   "since": "2026-12-26",
+   "price": 16.1
+  },
+  "apothekary-take-the-edge-off-tincture": {
+   "since": "2026-12-26",
    "price": 27.3
+  },
+  "onekind-dream-cream-nighttime-moisturizer": {
+   "since": "2026-12-26",
+   "price": 21
+  },
+  "naked-sundays-beautyscreen-peptide-foundation-tint-spf-50": {
+   "since": "2026-12-26",
+   "price": 26.6
+  },
+  "esker-body-plane": {
+   "since": "2026-12-26",
+   "price": 31.5
+  },
+  "cerave-gentle-hydrating-conditioner": {
+   "since": "2026-12-27",
+   "price": 5.49
+  },
+  "cerave-oil-control-balancing-shampoo---conditioner": {
+   "since": "2026-12-27",
+   "price": 5.49
+  },
+  "essie-expressie-quick-dry-nail-polish": {
+   "since": "2026-12-27",
+   "price": 7
+  },
+  "cerave-gentle-hydrating-shampoo": {
+   "since": "2026-12-27",
+   "price": 5.49
+  },
+  "cosrx-the-ceramide-skin-barrier-moisturizer": {
+   "since": "2026-12-29",
+   "price": 11.5
   }
  }
 }
