@@ -62,9 +62,26 @@ export interface PressArticle {
 // Pure: the same raw rows always give the same catalogue. Browse calls it
 // directly on the bundled JSON (see static-catalogue.ts); the server getters
 // below call it through loadProducts.
+// Ten imported names carry raw HTML entities ("( plated )&reg; Skin Science",
+// "Ethereal Eyes&trade;"), which React prints literally. Decode them once here
+// so every page shows the character.
+const ENTITIES: Record<string, string> = {
+  amp: '&', reg: '®', trade: '™', copy: '©', mdash: '—', ndash: '–', middot: '·',
+  deg: '°', ordm: 'º', eacute: 'é', Eacute: 'É', egrave: 'è', nbsp: ' ', rsquo: '’', lsquo: '‘', quot: '"',
+};
+export function decodeEntities(s: string): string {
+  if (!s || !s.includes('&')) return s;
+  return s
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENTITIES[n] ?? m);
+}
+
 export function enrichProducts(raw: Product[]): Product[] {
   return raw.map(p => ({
     ...p,
+    brand: decodeEntities(p.brand),
+    name: decodeEntities(p.name),
     subcategory: subcategoryFor(p.category, p.subcategory, p.name),
     consensusCount: consensusCount(p.awardsWon ?? []),
     // Only while the card still points at the link the price was read from.
