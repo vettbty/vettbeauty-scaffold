@@ -60,7 +60,7 @@ const css = `
 function consensusSlide(p) {
   return `<!doctype html><html><head><style>${css}
     .ph{flex:1;width:100%;display:flex;align-items:center;justify-content:center;margin:24px 0}
-    .ph img{max-width:760px;max-height:600px}
+    .ph img{width:760px;height:600px}
     .n{font-family:Playfair;font-size:76px;line-height:1.05;text-align:center}
     .brand{margin-top:22px}
     .name{font-family:Playfair;font-size:40px;text-align:center;margin-top:6px;line-height:1.15}
@@ -91,7 +91,7 @@ function versusSlide(post, a, b) {
     .row{flex:1;width:100%;display:flex;gap:28px;margin-top:30px;position:relative}
     .col{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
     .ph{height:560px;width:100%;display:flex;align-items:center;justify-content:center}
-    .ph img{max-width:440px;max-height:540px}
+    .ph img{width:440px;height:540px}
     .brand{margin-top:18px;font-size:20px}
     .name{font-family:Playfair;font-size:30px;margin-top:6px;line-height:1.15;min-height:70px}
     .n{margin-top:14px;font-size:22px;letter-spacing:.12em;text-transform:uppercase}
