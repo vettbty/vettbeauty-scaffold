@@ -2,7 +2,8 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getProducts, getShoppable } from '@/lib/data';
-import { priceLabel } from '@/lib/format';
+import { priceLabel, formatPrice } from '@/lib/format';
+import { saleFor } from '@/lib/sale';
 import SaveButton from '@/components/SaveButton';
 import { CATEGORIES, OTHER, slugify } from '@/lib/taxonomy';
 import { descriptionFor } from '@/lib/descriptions';
@@ -76,6 +77,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   // The shop price is on show when there is no publication price, or always
   // for Korean products priced from Olive Young US.
   const showingRetail = !!product.retail && (!product.price || product.retail.at === 'Olive Young');
+  // On /sale today: quote the sale price here too, with the award price struck.
+  const deal = saleFor(product.slug);
   const categoryKey = CATEGORIES.find(c => c.label === product.category)?.key ?? slugify(product.category);
 
   const parsedAwards = product.awardsWon.map(parseAward);
@@ -231,8 +234,16 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             {/* Price & CTA */}
             <div className="flex items-center gap-4 mb-8">
               <span className="text-2xl sm:text-3xl font-bold text-charcoal">
-                {priceLabel(product) ?? 'Price unavailable'}
-                {showingRetail && product.retail && (
+                {deal ? (
+                  <>
+                    {formatPrice(deal.now)}{' '}
+                    <s className="text-base font-normal text-charcoal-light">{formatPrice(deal.was)}</s>
+                    <span className="block text-[11px] font-normal text-charcoal-light mt-0.5">
+                      {deal.percentOff}% off{deal.retailer ? ` at ${deal.retailer}` : ''} · <Link href="/sale" className="underline">on sale</Link>
+                    </span>
+                  </>
+                ) : (priceLabel(product) ?? 'Price unavailable')}
+                {!deal && showingRetail && product.retail && (
                   <span className="block text-[11px] font-normal text-charcoal-light mt-0.5">
                     {product.retail.at ? `at ${product.retail.at} · ` : ''}checked {new Date(product.retail.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}
                   </span>
@@ -344,7 +355,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <div>
                 <p className="font-semibold text-charcoal">{product.brand} {product.name}</p>
                 <p className="text-sm text-charcoal-light">
-                  {priceLabel(product) ? `${priceLabel(product)}${showingRetail && product.retail?.at ? ` at ${product.retail.at}` : ''}` : 'Price varies by retailer'}
+                  {deal
+                    ? `${formatPrice(deal.now)} (was ${formatPrice(deal.was)})${deal.retailer ? ` at ${deal.retailer}` : ''}`
+                    : priceLabel(product) ? `${priceLabel(product)}${showingRetail && product.retail?.at ? ` at ${product.retail.at}` : ''}` : 'Price varies by retailer'}
                 </p>
               </div>
               <a
