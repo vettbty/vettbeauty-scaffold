@@ -2,87 +2,6 @@
  "generated": "2026-12-30",
  "items": [
   {
-   "brand": "MNQA",
-   "product": "Butter+ Cloud Sealing Water",
-   "retailer": "Brand site",
-   "was": 36,
-   "now": 12,
-   "percentOff": 67,
-   "url": "https://go.shopmy.us/p-122225951",
-   "size": "100ml",
-   "slug": "mnqa-butter--cloud-sealing-water",
-   "image": "/cutouts/mnqa-butter--cloud-sealing-water.webp",
-   "imageCutout": true,
-   "topAward": "Elle Future of Beauty Awards — Best Heat Protectant (2026)",
-   "category": "Hair",
-   "subcategory": "",
-   "awardCount": 1,
-   "awardsWon": [
-    "Elle Future of Beauty Awards — Best Heat Protectant (2026)"
-   ]
-  },
-  {
-   "brand": "Silver Mirror",
-   "product": "Signature Facial Mask",
-   "retailer": "Amazon",
-   "was": 69,
-   "now": 27.6,
-   "percentOff": 60,
-   "url": "https://go.shopmy.us/p-122233810",
-   "size": null,
-   "slug": "silver-mirror-signature-facial-mask",
-   "image": "/levelled/silver-mirror-signature-facial-mask.webp",
-   "imageCutout": false,
-   "topAward": "InStyle Best Beauty Buys — Best Exfoliating Mask (2025)",
-   "category": "Skincare",
-   "subcategory": "Mask",
-   "awardCount": 1,
-   "awardsWon": [
-    "InStyle Best Beauty Buys — Best Exfoliating Mask (2025)"
-   ]
-  },
-  {
-   "brand": "Aprés",
-   "product": "Gel Couleur",
-   "retailer": "Brand site",
-   "was": 35,
-   "now": 14.99,
-   "percentOff": 57,
-   "url": "https://go.shopmy.us/p-122210596",
-   "size": null,
-   "slug": "apr-s-gel-couleur",
-   "image": "/cutouts/apr-s-gel-couleur.webp",
-   "imageCutout": true,
-   "topAward": "Allure Best of Beauty — Best At-Home Gel Polish (2025)",
-   "category": "Nails",
-   "subcategory": "",
-   "awardCount": 2,
-   "awardsWon": [
-    "Allure Best of Beauty — Best At-Home Gel Polish (2025)",
-    "InStyle Best Beauty Buys — Best Gel Polish (2025)"
-   ]
-  },
-  {
-   "brand": "Lisa Eldridge",
-   "product": "Pinpoint Concealer Micro Correcting Pencil",
-   "retailer": "Brand site",
-   "was": 74,
-   "now": 34,
-   "percentOff": 54,
-   "url": "https://go.shopmy.us/p-122224422",
-   "size": null,
-   "slug": "lisa-eldridge-pinpoint-concealer-micro-correcting-pencil",
-   "image": "/levelled/lisa-eldridge-pinpoint-concealer-micro-correcting-pencil.webp",
-   "imageCutout": false,
-   "topAward": "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)",
-   "category": "Makeup",
-   "subcategory": "Concealer",
-   "awardCount": 1,
-   "awardsWon": [
-    "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)"
-   ]
-  },
-  {
    "brand": "Aprilskin",
    "product": "Carrotene IPMP Clearing Solution",
    "retailer": "Amazon",
@@ -115,7 +34,7 @@
    "image": "/levelled/cerave-gentle-hydrating-conditioner.webp",
    "imageCutout": false,
    "topAward": "Allure Best of Beauty — Hair (2025)",
-   "category": "Skincare",
+   "category": "Hair",
    "subcategory": "",
    "awardCount": 1,
    "awardsWon": [
@@ -140,26 +59,6 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Readers Choice — Favorite Moisturizing Night Cream (2025)"
-   ]
-  },
-  {
-   "brand": "KISS",
-   "product": "Falscara Studio Lash Extension Kit",
-   "retailer": "Ulta",
-   "was": 30.99,
-   "now": 15.49,
-   "percentOff": 50,
-   "url": "https://go.shopmy.us/p-78566291",
-   "size": null,
-   "slug": "kiss-falscara-studio-lash-extension-kit",
-   "image": "/cutouts/kiss-falscara-studio-lash-extension-kit.webp",
-   "imageCutout": true,
-   "topAward": "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)",
-   "category": "Makeup",
-   "subcategory": "",
-   "awardCount": 1,
-   "awardsWon": [
-    "Elle Future of Beauty Awards — 2025 Future of Beauty Award — Color Cosmetics (2025)"
    ]
   },
   {
@@ -195,7 +94,7 @@
    "image": "/levelled/cerave-gentle-hydrating-shampoo.webp",
    "imageCutout": false,
    "topAward": "Allure Best of Beauty — Hair (2025)",
-   "category": "Skincare",
+   "category": "Hair",
    "subcategory": "",
    "awardCount": 1,
    "awardsWon": [
@@ -240,26 +139,6 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Annual Awards — Best Faux Lashes (2026)"
-   ]
-  },
-  {
-   "brand": "CeraVe",
-   "product": "Oil Control Balancing Shampoo & Conditioner",
-   "retailer": "Ulta",
-   "was": 8.97,
-   "now": 5.49,
-   "percentOff": 39,
-   "url": "https://go.shopmy.us/p-82386824",
-   "size": null,
-   "slug": "cerave-oil-control-balancing-shampoo---conditioner",
-   "image": "/cutouts/cerave-oil-control-balancing-shampoo---conditioner.webp",
-   "imageCutout": true,
-   "topAward": "Cosmopolitan Beauty Awards — Best Shampoo and Conditioner for Oily Scalps (2026)",
-   "category": "Hair",
-   "subcategory": "Shampoo",
-   "awardCount": 1,
-   "awardsWon": [
-    "Cosmopolitan Beauty Awards — Best Shampoo and Conditioner for Oily Scalps (2026)"
    ]
   },
   {
