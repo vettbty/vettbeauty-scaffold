@@ -1,5 +1,0 @@
-<!DOCTYPE html><html><head><title>send</title></head><body><p id=s>sending</p><script>
-const N=["02-hero-mighty-patch-original.jpg", "03-dyson-airwrap-coanda-2x.jpg", "04-chanel-chance-eau-splendide.jpg", "06-supergoop-unseen-sunscreen-spf-50.jpg", "07-slip-silk-zippered-pillowcase.jpg", "09-tree-hut-shea-sugar-scrub.jpg", "10-color-wow-insta-wow-advanced-dry-shampoo.jpg"];
-(async()=>{const out=[];for(const n of N){const b=await (await fetch(n)).arrayBuffer();out.push({name:n,buf:b});}
-window.opener.postMessage({vettImgs:out},'https://www.instagram.com');document.getElementById('s').textContent='sent '+out.length;setTimeout(()=>window.close(),1500);})().catch(e=>document.getElementById('s').textContent='err '+e);
-</script></body></html>
