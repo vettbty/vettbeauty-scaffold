@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Product } from '@/lib/data';
-import { priceLabel } from '@/lib/format';
+import { priceLabel, formatPrice } from '@/lib/format';
+import { saleFor } from '@/lib/sale';
 
 /* One product tile on /browse. Hook-free and without "use client", so the same
    markup can render from a server component as well as the client page. The
@@ -39,7 +40,16 @@ export default function Tile({ product, label }: { product: Product; label: stri
         </div>
       </Link>
       <div className="px-3 pb-3 mt-auto flex items-center justify-between">
-        <span className="text-xs font-bold text-charcoal">{priceLabel(product) ?? '—'}</span>
+        {(() => {
+          const deal = saleFor(product.slug);
+          return deal ? (
+            <span className="text-xs font-bold text-charcoal">
+              {formatPrice(deal.now)} <s className="font-normal text-charcoal-light">{formatPrice(deal.was)}</s>
+            </span>
+          ) : (
+            <span className="text-xs font-bold text-charcoal">{priceLabel(product) ?? '—'}</span>
+          );
+        })()}
         {product.buyLink && (
           <a
             href={product.buyLink}
