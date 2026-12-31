@@ -2,6 +2,26 @@
  "generated": "2026-12-30",
  "items": [
   {
+   "brand": "Grüns",
+   "product": "Immün",
+   "retailer": "Ulta",
+   "was": 80,
+   "now": 23.99,
+   "percentOff": 70,
+   "url": "https://go.shopmy.us/p-125530958",
+   "size": null,
+   "slug": "gr-ns-imm-n",
+   "image": "/cutouts/gr-ns-imm-n.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Annual Awards — Best Immune Support Supplement (2026)",
+   "category": "Wellness",
+   "subcategory": "Supplement",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Immune Support Supplement (2026)"
+   ]
+  },
+  {
    "brand": "Aprilskin",
    "product": "Carrotene IPMP Clearing Solution",
    "retailer": "Amazon",
@@ -59,26 +79,6 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Readers Choice — Favorite Moisturizing Night Cream (2025)"
-   ]
-  },
-  {
-   "brand": "COSRX",
-   "product": "The Ceramide Skin Barrier Moisturizer",
-   "retailer": "Ulta",
-   "was": 23,
-   "now": 11.5,
-   "percentOff": 50,
-   "url": "https://go.shopmy.us/p-91576964",
-   "size": "2.7 oz",
-   "slug": "cosrx-the-ceramide-skin-barrier-moisturizer",
-   "image": "/cutouts/cosrx-the-ceramide-skin-barrier-moisturizer.webp",
-   "imageCutout": true,
-   "topAward": "NewBeauty Annual Awards — Best Barrier Repair Cream (2026)",
-   "category": "Skincare",
-   "subcategory": "Moisturizer",
-   "awardCount": 1,
-   "awardsWon": [
-    "NewBeauty Annual Awards — Best Barrier Repair Cream (2026)"
    ]
   },
   {

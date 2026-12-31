@@ -3,6 +3,18 @@
  "generated": "2026-12-30",
  "items": [
   {
+   "productId": "gr-ns-imm-n",
+   "brand": "Grüns",
+   "product": "Immün",
+   "retailer": "ulta",
+   "was": 80,
+   "now": 23.99,
+   "percentOff": 70,
+   "url": "https://go.shopmy.us/p-125530958",
+   "size": null,
+   "listing": "Immün Daily Immunity Gummies Supplement - Grüns"
+  },
+  {
    "productId": "aprilskin-carrotene-ipmp-clearing-solution",
    "brand": "Aprilskin",
    "product": "Carrotene IPMP Clearing Solution",
@@ -37,18 +49,6 @@
    "url": "https://go.shopmy.us/p-80382851",
    "size": null,
    "listing": "Dream Cream Hydrating Anti-Aging Night Cream for Sensitive Skin - Onekind"
-  },
-  {
-   "productId": "cosrx-the-ceramide-skin-barrier-moisturizer",
-   "brand": "COSRX",
-   "product": "The Ceramide Skin Barrier Moisturizer",
-   "retailer": "ulta",
-   "was": 23,
-   "now": 11.5,
-   "percentOff": 50,
-   "url": "https://go.shopmy.us/p-91576964",
-   "size": "2.7 oz",
-   "listing": "2.7 oz The Ceramide Skin Barrier Moisturizer For Sensitive Skin - COSRX"
   },
   {
    "productId": "cerave-gentle-hydrating-shampoo",
