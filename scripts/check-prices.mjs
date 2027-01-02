@@ -191,6 +191,22 @@ function ultaPrice(html, url) {
  * the URL, and stop before priceSpecification: that one is Auto-Replenish.
  * No Offer (e.g. the /c/we-dont-stock-this-brand/ landing) means no price.
  */
+/**
+ * Ulta's own list ("was") price for the SKU, e.g. "productListPrice":"$29.99".
+ *
+ * The catalogue price is the award publication's price, which can be a
+ * different pack or size than the Ulta SKU the link lands on. On 2027-01-02
+ * Grüns Immün showed as $80 -> $23.99 (70% off); Ulta's own page said $29.99
+ * -> $23.99 (20%). When Ulta prints a list price below the catalogue price,
+ * that is the honest "was".
+ */
+function ultaListPrice(html, url) {
+  const sku = url.match(/[?&]sku=(\d+)/)?.[1];
+  const near = sku && html.match(new RegExp(`"productSku"\\s*:\\s*"${sku}"[^{}]{0,400}?"productListPrice"\\s*:\\s*"\\$?([\\d,]+\\.\\d{2})"`));
+  const m = near || html.match(/"productListPrice"\s*:\s*"\$?([\d,]+\.\d{2})"/);
+  return m ? num(m[1]) : null;
+}
+
 function dermstorePrice(html, url) {
   const sku = url.match(/\/(\d{6,})\/?(?:[?#]|$)/)?.[1];
   const offer = (id) => html.match(new RegExp(`"@type":"Offer","sku":"${id}"[^{}]*?"price":\\s*"?([\\d,]+(?:\\.\\d+)?)`));
@@ -323,7 +339,8 @@ async function priceOne(t) {
     const now = extractPrice(html, r.url || t.pageUrl);
     if (!now) return { status: "noPrice" };
     const listing = extractTitle(html);
-    return { status: "priced", now, listing, size: extractSize(listing) };
+    const shopList = /ulta\.com/i.test(r.url || t.pageUrl) ? ultaListPrice(html, r.url || t.pageUrl) : null;
+    return { status: "priced", now, listing, size: extractSize(listing), shopList };
   } catch {
     return { status: "unreachable" };
   }
@@ -369,7 +386,9 @@ function record(t, shop, out) {
   }
   checked++;
   s.priced++;
-  const was = Number(t.price);
+  // The shop's own list price wins when it is lower: the award price may be
+  // for a bigger pack than the SKU we read (see ultaListPrice).
+  const was = out.shopList && out.shopList < Number(t.price) ? out.shopList : Number(t.price);
   const off = (was - out.now) / was;
   if (off < MIN_DISCOUNT) { delete firstSeen.seen[t.slug]; return; }
   if (off > MAX_BELIEVABLE) return;
@@ -451,7 +470,8 @@ const fresh = new Set(deals.map((d) => d.productId));
 for (const d of previous.items ?? []) {
   if (fresh.has(d.productId) || !unread.has(d.productId) && list.some((t) => t.slug === d.productId)) continue;
   const p = bySlug.get(d.productId);
-  if (!p || Number(p.price) !== d.was || saleExcluded.has(d.productId)) continue;
+  // d.was is the award price, or a lower shop list price (ultaListPrice).
+  if (!p || d.was > Number(p.price) || saleExcluded.has(d.productId)) continue;
   const seen = firstSeen.seen[d.productId];
   if (!seen || daysSince(seen.since) > MAX_SALE_DAYS) { expired++; continue; }
   deals.push({ ...d, url: p.buyLink });
