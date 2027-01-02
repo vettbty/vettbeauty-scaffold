@@ -5,26 +5,6 @@
    "since": "2026-11-23",
    "price": 7.79
   },
-  "l-or-al-paris-elnett-hairspray": {
-   "since": "2026-08-24",
-   "price": 7.99
-  },
-  "infinitipro-by-conair-hair-steamer-styler": {
-   "since": "2026-11-30",
-   "price": 87.49
-  },
-  "voesh-hand-balm": {
-   "since": "2026-10-25",
-   "price": 8.4
-  },
-  "aveeno-skin-relief-healing-ointment": {
-   "since": "2026-11-23",
-   "price": 4.79
-  },
-  "supergoop-play-everyday-sunscreen-stick-spf-50": {
-   "since": "2026-11-30",
-   "price": 17.6
-  },
   "vichy-dercos-selenium-sulfide-anti-dandruff-shampoo": {
    "since": "2026-11-23",
    "price": 13.99
@@ -33,22 +13,6 @@
    "since": "2026-08-24",
    "price": 15.4
   },
-  "olive---june-the-gel-mani-system": {
-   "since": "2026-11-23",
-   "price": 44.99
-  },
-  "revlon-one-step-volumizer-hot-air-brush": {
-   "since": "2026-08-24",
-   "price": 49.99
-  },
-  "nassifmd-skin-barrier-protection-cream": {
-   "since": "2026-11-30",
-   "price": 37.5
-  },
-  "differin-adapalene-gel-0-1-": {
-   "since": "2026-11-23",
-   "price": 12.99
-  },
   "shiseido-ultimune-power-infusing-serum": {
    "since": "2026-08-28",
    "price": 80
@@ -56,10 +20,6 @@
   "eos-super-balm": {
    "since": "2026-08-28",
    "price": 4.97
-  },
-  "l-or-al-paris-everpure-iron-sleek-smoothing-shampoo---conditioner": {
-   "since": "2026-08-28",
-   "price": 10.99
   },
   "gillette-venus-pubic-hair-and-skin-daily-ingrown-serum": {
    "since": "2026-08-28",
@@ -85,10 +45,6 @@
    "since": "2026-08-29",
    "price": 27.99
   },
-  "beautystat-c-lip-serum-spf-30": {
-   "since": "2026-09-14",
-   "price": 3.75
-  },
   "creme-of-nature-argan-oil-from-morocco-moisture---shine-shampoo": {
    "since": "2026-09-21",
    "price": 4.97
@@ -104,14 +60,6 @@
   "no7-hydraluminous--day-gel": {
    "since": "2026-09-27",
    "price": 14.98
-  },
-  "e-l-f--skin-bronzing-drops-2": {
-   "since": "2026-09-28",
-   "price": 11
-  },
-  "odele-air-dry-styler": {
-   "since": "2026-09-30",
-   "price": 4.99
   },
   "hot-tools-pro-artist-digital-curling-iron": {
    "since": "2026-09-30",
@@ -144,14 +92,6 @@
   "glasshouse-fragrances-body-bar": {
    "since": "2026-10-13",
    "price": 15
-  },
-  "cerave-intensive-moisturizing-cream": {
-   "since": "2026-11-23",
-   "price": 13.49
-  },
-  "dphue-acv-wonderworks-leave-in-conditioner": {
-   "since": "2026-10-15",
-   "price": 14
   },
   "dove-aluminum-free-deodorant-spray": {
    "since": "2026-10-15",
@@ -240,10 +180,6 @@
   "naked-sundays-beautyscreen-peptide-foundation-tint-spf-50": {
    "since": "2026-12-26",
    "price": 26.6
-  },
-  "esker-body-plane": {
-   "since": "2026-12-26",
-   "price": 31.5
   },
   "cerave-gentle-hydrating-conditioner": {
    "since": "2026-12-27",
