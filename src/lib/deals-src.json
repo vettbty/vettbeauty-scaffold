@@ -1,19 +1,7 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "items": [
-  {
-   "productId": "gr-ns-imm-n",
-   "brand": "Grüns",
-   "product": "Immün",
-   "retailer": "ulta",
-   "was": 80,
-   "now": 23.99,
-   "percentOff": 70,
-   "url": "https://go.shopmy.us/p-125530958",
-   "size": null,
-   "listing": "Immün Daily Immunity Gummies Supplement - Grüns"
-  },
   {
    "productId": "aprilskin-carrotene-ipmp-clearing-solution",
    "brand": "Aprilskin",
@@ -111,18 +99,6 @@
    "listing": "Amazon.com : CLIO Kill Cover Mesh Glow Essential Cushion Foundation, Buildable Ultra-Fit Coverage with Glow Finish, Long"
   },
   {
-   "productId": "vacation-orange-gel-e-spf-30-sunscreen-gel",
-   "brand": "Vacation",
-   "product": "Orange Gelée SPF 30 Sunscreen Gel",
-   "retailer": "ulta",
-   "was": 25,
-   "now": 16.1,
-   "percentOff": 36,
-   "url": "https://go.shopmy.us/p-77174161",
-   "size": null,
-   "listing": "Orange Gelée SPF 30 Sunscreen Gel - Vacation"
-  },
-  {
    "productId": "quickies-press-on-nails",
    "brand": "Quickies",
    "product": "Press-On Nails",
@@ -145,6 +121,18 @@
    "url": "https://go.shopmy.us/p-88345776",
    "size": "2ml",
    "listing": "RevitaLash Advanced Eyelash Conditioner 2ml (3 Month Supply)"
+  },
+  {
+   "productId": "vacation-orange-gel-e-spf-30-sunscreen-gel",
+   "brand": "Vacation",
+   "product": "Orange Gelée SPF 30 Sunscreen Gel",
+   "retailer": "ulta",
+   "was": 23,
+   "now": 16.1,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-77174161",
+   "size": null,
+   "listing": "Orange Gelée SPF 30 Sunscreen Gel - Vacation"
   },
   {
    "productId": "ulta-beauty-collection-dual-ended-finishing-powder-brush-144",
@@ -181,18 +169,6 @@
    "url": "https://go.shopmy.us/p-81538445",
    "size": null,
    "listing": "Shade 5 BeautyScreen Peptide Foundation Tint SPF 50 - Naked Sundays"
-  },
-  {
-   "productId": "esker-body-plane",
-   "brand": "Esker",
-   "product": "Body Plane",
-   "retailer": "ulta",
-   "was": 45,
-   "now": 31.5,
-   "percentOff": 30,
-   "url": "https://go.shopmy.us/p-89623918",
-   "size": null,
-   "listing": "Body Plane Massager - Esker Beauty"
   },
   {
    "productId": "essie-expressie-quick-dry-nail-polish",
@@ -255,6 +231,18 @@
    "listing": "Extracts 3-In-1 Soy Nail Polish Remover - Dermelect"
   },
   {
+   "productId": "gr-ns-imm-n",
+   "brand": "Grüns",
+   "product": "Immün",
+   "retailer": "ulta",
+   "was": 29.99,
+   "now": 23.99,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-125530958",
+   "size": null,
+   "listing": "Immün Daily Immunity Gummies Supplement - Grüns"
+  },
+  {
    "productId": "mantle-the-dream-mask",
    "brand": "Mantle",
    "product": "The Dream Mask",
@@ -291,6 +279,18 @@
    "listing": "Amazon.com: ELASTEN Clinically Tested Collagen Complex for Radiant Skin from Within – Reduces Fine Lines – Supports Heal"
   },
   {
+   "productId": "dyson-supersonic-travel-hair-dryer",
+   "brand": "Dyson",
+   "product": "Supersonic Travel Hair Dryer",
+   "retailer": "ulta",
+   "was": 299.99,
+   "now": 249.99,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-78303093",
+   "size": null,
+   "listing": "Supersonic Travel Hair Dryer - Dyson"
+  },
+  {
    "productId": "apr-s-nail-bare-gel-x",
    "brand": "Aprés Nail",
    "product": "Bare Gel-X",
@@ -313,18 +313,6 @@
    "url": "https://go.shopmy.us/p-122230976",
    "size": null,
    "listing": "Cherry Mocha #751"
-  },
-  {
-   "productId": "dyson-supersonic-travel-hair-dryer",
-   "brand": "Dyson",
-   "product": "Supersonic Travel Hair Dryer",
-   "retailer": "ulta",
-   "was": 299.99,
-   "now": 249.99,
-   "percentOff": 17,
-   "url": "https://go.shopmy.us/p-78303093",
-   "size": null,
-   "listing": "Supersonic Travel Hair Dryer - Dyson"
   },
   {
    "productId": "baby-tress-edge-styler",

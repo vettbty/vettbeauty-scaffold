@@ -1,26 +1,6 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "items": [
-  {
-   "brand": "Grüns",
-   "product": "Immün",
-   "retailer": "Ulta",
-   "was": 80,
-   "now": 23.99,
-   "percentOff": 70,
-   "url": "https://go.shopmy.us/p-125530958",
-   "size": null,
-   "slug": "gr-ns-imm-n",
-   "image": "/cutouts/gr-ns-imm-n.webp",
-   "imageCutout": true,
-   "topAward": "NewBeauty Annual Awards — Best Immune Support Supplement (2026)",
-   "category": "Wellness",
-   "subcategory": "Supplement",
-   "awardCount": 1,
-   "awardsWon": [
-    "NewBeauty Annual Awards — Best Immune Support Supplement (2026)"
-   ]
-  },
   {
    "brand": "Aprilskin",
    "product": "Carrotene IPMP Clearing Solution",
@@ -182,26 +162,6 @@
    ]
   },
   {
-   "brand": "Vacation",
-   "product": "Orange Gelée SPF 30 Sunscreen Gel",
-   "retailer": "Ulta",
-   "was": 25,
-   "now": 16.1,
-   "percentOff": 36,
-   "url": "https://go.shopmy.us/p-77174161",
-   "size": null,
-   "slug": "vacation-orange-gel-e-spf-30-sunscreen-gel",
-   "image": "/cutouts/vacation-orange-gel-e-spf-30-sunscreen-gel.webp",
-   "imageCutout": true,
-   "topAward": "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)",
-   "category": "Body",
-   "subcategory": "SPF",
-   "awardCount": 1,
-   "awardsWon": [
-    "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)"
-   ]
-  },
-  {
    "brand": "Quickies",
    "product": "Press-On Nails",
    "retailer": "Brand site",
@@ -240,6 +200,26 @@
    "awardsWon": [
     "Cosmopolitan Beauty Awards — Best Eyelash Serum (2026)",
     "InStyle Best Beauty Buys — Best Lash Serum (2026)"
+   ]
+  },
+  {
+   "brand": "Vacation",
+   "product": "Orange Gelée SPF 30 Sunscreen Gel",
+   "retailer": "Ulta",
+   "was": 23,
+   "now": 16.1,
+   "percentOff": 30,
+   "url": "https://go.shopmy.us/p-77174161",
+   "size": null,
+   "slug": "vacation-orange-gel-e-spf-30-sunscreen-gel",
+   "image": "/cutouts/vacation-orange-gel-e-spf-30-sunscreen-gel.webp",
+   "imageCutout": true,
+   "topAward": "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)",
+   "category": "Body",
+   "subcategory": "SPF",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Best Chemical Gel Sunscreen (2025)"
    ]
   },
   {
@@ -300,26 +280,6 @@
    "awardCount": 1,
    "awardsWon": [
     "Glamour Beauty Awards — Beauty Innovators — Best Tinted SPF (2026)"
-   ]
-  },
-  {
-   "brand": "Esker",
-   "product": "Body Plane",
-   "retailer": "Ulta",
-   "was": 45,
-   "now": 31.5,
-   "percentOff": 30,
-   "url": "https://go.shopmy.us/p-89623918",
-   "size": null,
-   "slug": "esker-body-plane",
-   "image": "/cutouts/esker-body-plane.webp",
-   "imageCutout": true,
-   "topAward": "InStyle Best Beauty Buys — Best Body Tool (2026)",
-   "category": "Tools & Devices",
-   "subcategory": "Body Tool",
-   "awardCount": 1,
-   "awardsWon": [
-    "InStyle Best Beauty Buys — Best Body Tool (2026)"
    ]
   },
   {
@@ -423,6 +383,26 @@
    ]
   },
   {
+   "brand": "Grüns",
+   "product": "Immün",
+   "retailer": "Ulta",
+   "was": 29.99,
+   "now": 23.99,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-125530958",
+   "size": null,
+   "slug": "gr-ns-imm-n",
+   "image": "/cutouts/gr-ns-imm-n.webp",
+   "imageCutout": true,
+   "topAward": "NewBeauty Annual Awards — Best Immune Support Supplement (2026)",
+   "category": "Wellness",
+   "subcategory": "Supplement",
+   "awardCount": 1,
+   "awardsWon": [
+    "NewBeauty Annual Awards — Best Immune Support Supplement (2026)"
+   ]
+  },
+  {
    "brand": "Mantle",
    "product": "The Dream Mask",
    "retailer": "Brand site",
@@ -483,6 +463,26 @@
    ]
   },
   {
+   "brand": "Dyson",
+   "product": "Supersonic Travel Hair Dryer",
+   "retailer": "Ulta",
+   "was": 299.99,
+   "now": 249.99,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-78303093",
+   "size": null,
+   "slug": "dyson-supersonic-travel-hair-dryer",
+   "image": "/cutouts/dyson-supersonic-travel-hair-dryer.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)",
+   "category": "Tools & Devices",
+   "subcategory": "Hair Tool",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)"
+   ]
+  },
+  {
    "brand": "Aprés Nail",
    "product": "Bare Gel-X",
    "retailer": "Brand site",
@@ -520,26 +520,6 @@
    "awardCount": 1,
    "awardsWon": [
     "InStyle Best Beauty Buys — Best Gel Polish (2026)"
-   ]
-  },
-  {
-   "brand": "Dyson",
-   "product": "Supersonic Travel Hair Dryer",
-   "retailer": "Ulta",
-   "was": 299.99,
-   "now": 249.99,
-   "percentOff": 17,
-   "url": "https://go.shopmy.us/p-78303093",
-   "size": null,
-   "slug": "dyson-supersonic-travel-hair-dryer",
-   "image": "/cutouts/dyson-supersonic-travel-hair-dryer.webp",
-   "imageCutout": true,
-   "topAward": "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)",
-   "category": "Tools & Devices",
-   "subcategory": "Hair Tool",
-   "awardCount": 1,
-   "awardsWon": [
-    "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)"
    ]
   },
   {
