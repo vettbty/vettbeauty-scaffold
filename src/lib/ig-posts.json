@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "date": "2027-01-02",
+      "title": "Won 3+ awards: Dove Serum+ Radiance Oil Body Wash",
+      "slugs": [
+        "dove-serum--radiance-oil-body-wash"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "title": "Winner vs. winner: splurge vs. save mascara",
       "slugs": [

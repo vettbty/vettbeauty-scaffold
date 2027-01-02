@@ -1,5 +1,0 @@
-<!doctype html><meta charset="utf-8"><title>send</title><body>sending…<script>
-(async()=>{const b=await (await fetch('post.jpg?'+Date.now())).arrayBuffer();
-window.opener.postMessage({kind:'vett-ig',name:'post.jpg',buf:b},'https://www.instagram.com',[b]);
-document.body.textContent='sent '+b.byteLength;setTimeout(()=>window.close(),1500)})();
-</script>
