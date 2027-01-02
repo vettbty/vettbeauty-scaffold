@@ -1,0 +1,4 @@
+<!DOCTYPE html><html><head><title>send</title></head><body><p id=s>sending</p><script>
+const N=["01-c-luma.jpg"];(async()=>{const out=[];for(const n of N){out.push({name:n,buf:await (await fetch(n)).arrayBuffer()});}
+window.opener.postMessage({vettImgs:out},'https://www.instagram.com');document.getElementById('s').textContent='sent '+out.length;setTimeout(()=>window.close(),1500);})();
+</script></body></html>
