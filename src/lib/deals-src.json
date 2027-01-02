@@ -1,6 +1,6 @@
 {
  "_README": "Award-winning products currently below the price the awarding publication printed. Produced by scripts/check-prices.mjs from Ulta/Amazon/Dermstore product pages. Reference price is the publication's, so it may be months old — the site wording reflects that.",
- "generated": "2026-12-30",
+ "generated": "2027-01-01",
  "items": [
   {
    "productId": "gr-ns-imm-n",
@@ -243,6 +243,18 @@
    "listing": "HydraRescue BioCellulose Face Mask | Post-Treatment Mask"
   },
   {
+   "productId": "dermelect-extracts-3-in-1-soy-nail-polish-remover",
+   "brand": "Dermelect",
+   "product": "Extracts 3-in-1 Soy Nail Polish Remover",
+   "retailer": "ulta",
+   "was": 14,
+   "now": 11.2,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-89622510",
+   "size": null,
+   "listing": "Extracts 3-In-1 Soy Nail Polish Remover - Dermelect"
+  },
+  {
    "productId": "mantle-the-dream-mask",
    "brand": "Mantle",
    "product": "The Dream Mask",
@@ -289,6 +301,18 @@
    "url": "https://go.shopmy.us/p-122230849",
    "size": null,
    "listing": "Gel Nail Kit for Nail Extensions – Bare Gel-X® Natural Set"
+  },
+  {
+   "productId": "dnd-gel-polish",
+   "brand": "DND",
+   "product": "Gel Polish",
+   "retailer": "other",
+   "was": 12,
+   "now": 10,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-122230976",
+   "size": null,
+   "listing": "Cherry Mocha #751"
   },
   {
    "productId": "dyson-supersonic-travel-hair-dryer",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2027-01-01",
  "items": [
   {
    "brand": "Grüns",
@@ -403,6 +403,26 @@
    ]
   },
   {
+   "brand": "Dermelect",
+   "product": "Extracts 3-in-1 Soy Nail Polish Remover",
+   "retailer": "Ulta",
+   "was": 14,
+   "now": 11.2,
+   "percentOff": 20,
+   "url": "https://go.shopmy.us/p-89622510",
+   "size": null,
+   "slug": "dermelect-extracts-3-in-1-soy-nail-polish-remover",
+   "image": "/cutouts/dermelect-extracts-3-in-1-soy-nail-polish-remover.webp",
+   "imageCutout": true,
+   "topAward": "Allure Best of Beauty — Best Wipe Nail Polish Remover (2025)",
+   "category": "Nails",
+   "subcategory": "Nail Polish",
+   "awardCount": 1,
+   "awardsWon": [
+    "Allure Best of Beauty — Best Wipe Nail Polish Remover (2025)"
+   ]
+  },
+  {
    "brand": "Mantle",
    "product": "The Dream Mask",
    "retailer": "Brand site",
@@ -480,6 +500,26 @@
    "awardCount": 1,
    "awardsWon": [
     "InStyle Best Beauty Buys — Best Gel Extensions (2026)"
+   ]
+  },
+  {
+   "brand": "DND",
+   "product": "Gel Polish",
+   "retailer": "Brand site",
+   "was": 12,
+   "now": 10,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-122230976",
+   "size": null,
+   "slug": "dnd-gel-polish",
+   "image": "https://cdn.shopify.com/s/files/1/0695/1583/7721/files/751.webp?v=1776363307&width=1600",
+   "imageCutout": false,
+   "topAward": "InStyle Best Beauty Buys — Best Gel Polish (2026)",
+   "category": "Nails",
+   "subcategory": "Gel Polish",
+   "awardCount": 1,
+   "awardsWon": [
+    "InStyle Best Beauty Buys — Best Gel Polish (2026)"
    ]
   },
   {
