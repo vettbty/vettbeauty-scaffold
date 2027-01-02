@@ -82,26 +82,6 @@
    ]
   },
   {
-   "brand": "Drunk Elephant",
-   "product": "C-Luma Hydrabright Serum",
-   "retailer": "Ulta",
-   "was": 68,
-   "now": 34,
-   "percentOff": 50,
-   "url": "https://go.shopmy.us/p-126566290",
-   "size": null,
-   "slug": "drunk-elephant-c-luma-hydrabright-serum",
-   "image": "/cutouts/drunk-elephant-c-luma-hydrabright-serum.webp",
-   "imageCutout": true,
-   "topAward": "NewBeauty Readers Choice — Favorite Vitamin C Serum (2026)",
-   "category": "Skincare",
-   "subcategory": "",
-   "awardCount": 1,
-   "awardsWon": [
-    "NewBeauty Readers Choice — Favorite Vitamin C Serum (2026)"
-   ]
-  },
-  {
    "brand": "Goodal",
    "product": "Green Tangerine Niacinamide 10% Serum",
    "retailer": "Amazon",
@@ -443,26 +423,6 @@
    ]
   },
   {
-   "brand": "Belnu",
-   "product": "Chai Fleur Eau de Parfum",
-   "retailer": "Brand site",
-   "was": 170,
-   "now": 136,
-   "percentOff": 20,
-   "url": "https://go.shopmy.us/p-122232452",
-   "size": null,
-   "slug": "belnu-chai-fleur-eau-de-parfum",
-   "image": "/cutouts/belnu-chai-fleur-eau-de-parfum.webp",
-   "imageCutout": true,
-   "topAward": "Cosmopolitan Beauty Awards — Best Niche Perfume (2026)",
-   "category": "Fragrance",
-   "subcategory": "Eau de Parfum",
-   "awardCount": 1,
-   "awardsWon": [
-    "Cosmopolitan Beauty Awards — Best Niche Perfume (2026)"
-   ]
-  },
-  {
    "brand": "ELASTEN",
    "product": "ELASTEN",
    "retailer": "Amazon",
@@ -480,26 +440,6 @@
    "awardCount": 1,
    "awardsWon": [
     "NewBeauty Annual Awards — Best Collagen Supplement (2026)"
-   ]
-  },
-  {
-   "brand": "Dyson",
-   "product": "Supersonic Travel Hair Dryer",
-   "retailer": "Ulta",
-   "was": 299.99,
-   "now": 249.99,
-   "percentOff": 17,
-   "url": "https://go.shopmy.us/p-78303093",
-   "size": null,
-   "slug": "dyson-supersonic-travel-hair-dryer",
-   "image": "/cutouts/dyson-supersonic-travel-hair-dryer.webp",
-   "imageCutout": true,
-   "topAward": "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)",
-   "category": "Tools & Devices",
-   "subcategory": "Hair Tool",
-   "awardCount": 1,
-   "awardsWon": [
-    "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)"
    ]
   },
   {
@@ -540,6 +480,26 @@
    "awardCount": 1,
    "awardsWon": [
     "InStyle Best Beauty Buys — Best Gel Polish (2026)"
+   ]
+  },
+  {
+   "brand": "Dyson",
+   "product": "Supersonic Travel Hair Dryer",
+   "retailer": "Ulta",
+   "was": 299.99,
+   "now": 249.99,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-78303093",
+   "size": null,
+   "slug": "dyson-supersonic-travel-hair-dryer",
+   "image": "/cutouts/dyson-supersonic-travel-hair-dryer.webp",
+   "imageCutout": true,
+   "topAward": "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)",
+   "category": "Tools & Devices",
+   "subcategory": "Hair Tool",
+   "awardCount": 1,
+   "awardsWon": [
+    "Cosmopolitan Beauty Awards — Best Haircare Game Changer (2026)"
    ]
   },
   {

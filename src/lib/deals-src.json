@@ -51,18 +51,6 @@
    "listing": "Gentle Hydrating Shampoo - CeraVe"
   },
   {
-   "productId": "drunk-elephant-c-luma-hydrabright-serum",
-   "brand": "Drunk Elephant",
-   "product": "C-Luma Hydrabright Serum",
-   "retailer": "ulta",
-   "was": 68,
-   "now": 34,
-   "percentOff": 50,
-   "url": "https://go.shopmy.us/p-126566290",
-   "size": null,
-   "listing": "Ulta Daily Beauty Steal, Jan 2 only (added by hand; no first-seen entry, so the next daily check drops it)"
-  },
-  {
    "productId": "goodal-green-tangerine-niacinamide-10--serum",
    "brand": "Goodal",
    "product": "Green Tangerine Niacinamide 10% Serum",
@@ -267,18 +255,6 @@
    "listing": "The Dream Mask"
   },
   {
-   "productId": "belnu-chai-fleur-eau-de-parfum",
-   "brand": "Belnu",
-   "product": "Chai Fleur Eau de Parfum",
-   "retailer": "other",
-   "was": 170,
-   "now": 136,
-   "percentOff": 20,
-   "url": "https://go.shopmy.us/p-122232452",
-   "size": null,
-   "listing": "Chai Fleur Eau de Parfum — Spiced Vanilla & Lavender"
-  },
-  {
    "productId": "elasten-elasten",
    "brand": "ELASTEN",
    "product": "ELASTEN",
@@ -289,18 +265,6 @@
    "url": "https://go.shopmy.us/p-122223669",
    "size": null,
    "listing": "Amazon.com: ELASTEN Clinically Tested Collagen Complex for Radiant Skin from Within – Reduces Fine Lines – Supports Heal"
-  },
-  {
-   "productId": "dyson-supersonic-travel-hair-dryer",
-   "brand": "Dyson",
-   "product": "Supersonic Travel Hair Dryer",
-   "retailer": "ulta",
-   "was": 299.99,
-   "now": 249.99,
-   "percentOff": 17,
-   "url": "https://go.shopmy.us/p-78303093",
-   "size": null,
-   "listing": "Supersonic Travel Hair Dryer - Dyson"
   },
   {
    "productId": "apr-s-nail-bare-gel-x",
@@ -325,6 +289,18 @@
    "url": "https://go.shopmy.us/p-122230976",
    "size": null,
    "listing": "Cherry Mocha #751"
+  },
+  {
+   "productId": "dyson-supersonic-travel-hair-dryer",
+   "brand": "Dyson",
+   "product": "Supersonic Travel Hair Dryer",
+   "retailer": "ulta",
+   "was": 299.99,
+   "now": 249.99,
+   "percentOff": 17,
+   "url": "https://go.shopmy.us/p-78303093",
+   "size": null,
+   "listing": "Supersonic Travel Hair Dryer - Dyson"
   },
   {
    "productId": "baby-tress-edge-styler",
